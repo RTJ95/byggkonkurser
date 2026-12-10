@@ -257,7 +257,7 @@
     <div class="grid-2-1">
       <div class="card" data-table-id="size">
         <div class="card-head">
-          <div><h2>Byggkonkurser efter antal anställda</h2><p class="sub">Andel av årets byggkonkurser · <span class="partial"></span></p></div>
+          <div><h2>Byggkonkurser efter antal anställda</h2><p class="sub">Andel av årets byggkonkurser - <span class="partial"></span></p></div>
           <button class="tbl-btn">Visa tabell</button>
         </div>
         <div class="legend" id="size-legend"></div>
@@ -266,7 +266,7 @@
       </div>
       <div class="card" data-table-id="ab">
         <div class="card-head">
-          <div><h2>Andel aktiebolag</h2><p class="sub">Av årets byggkonkurser · <span class="partial"></span></p></div>
+          <div><h2>Andel aktiebolag</h2><p class="sub">Av årets byggkonkurser - <span class="partial"></span></p></div>
           <button class="tbl-btn">Visa tabell</button>
         </div>
         <div class="chart-box h-main"><canvas id="c-ab" aria-label="Andel aktiebolag per år"></canvas></div>
@@ -276,7 +276,7 @@
     <div class="grid-2-1">
       <div class="card" data-table-id="big">
         <div class="card-head">
-          <div><h2>Byggföretag med 20+ anställda som gått i konkurs</h2><p class="sub">Antal per år · <span class="partial"></span></p></div>
+          <div><h2>Byggföretag med 20+ anställda som gått i konkurs</h2><p class="sub">Antal per år - <span class="partial"></span></p></div>
           <button class="tbl-btn">Visa tabell</button>
         </div>
         <div class="chart-box h-mid"><canvas id="c-big" aria-label="Konkurser i företag med 20 eller fler anställda"></canvas></div>
@@ -292,8 +292,8 @@
 </main>
 
 <footer>
-  <span>Källa: Tillväxtanalys, SCB, Riksbanken, Konjunkturinstitutet · Länsgränser: okfse/sweden-geojson · <span id="foot-updated"></span></span>
-  <span>Robin Johansson · <a href="https://github.com/RTJ95/byggkonkurser">Projektet på GitHub</a></span>
+  <span>Källa: Tillväxtanalys, SCB, Riksbanken, Konjunkturinstitutet - Länsgränser: okfse/sweden-geojson - <span id="foot-updated"></span></span>
+  <span>Robin Johansson - <a href="https://github.com/RTJ95/byggkonkurser">Projektet på GitHub</a></span>
 </footer>
 
 <div id="tooltip" role="status"></div>
@@ -455,11 +455,11 @@ function renderKpis() {
   const hs = housingSeries();
   const h12 = sumLast(hs, 4), hPrev = sumLast(hs, 4, 4);
   const lastRate = D.national.rate.at(-1), lastConf = D.national.conf.at(-1);
-  const scope = state.county === "00" ? "" : ` · ${countyByCode[state.county].short}`;
+  const scope = state.county === "00" ? "" : ` - ${countyByCode[state.county].short}`;
   const tiles = [
     { label: `Byggkonkurser, senaste 12 mån${scope}`, value: nf0.format(last12), ref: deltaHtml(last12, prev12, true, "mot föregående 12 mån"), spark: true },
     { label: "Andel av alla konkurser (Sverige)", value: nf1.format(bkNat / allLast * 100) + " %", ref: "senaste 12 månaderna" },
-    { label: `Påbörjade bostäder, 12 mån${scope}`, value: nf0.format(h12), ref: deltaHtml(h12, hPrev, false, `mot föregående år · t.o.m. ${D.meta.lastQuarter}`) },
+    { label: `Påbörjade bostäder, 12 mån${scope}`, value: nf0.format(h12), ref: deltaHtml(h12, hPrev, false, `mot föregående år - t.o.m. ${D.meta.lastQuarter}`) },
     { label: "Styrränta", value: nf2.format(lastRate) + " %", ref: `Riksbanken, ${monthLabel(D.meta.lastMonth)}` },
     { label: "Barometer bygg", value: nf1.format(lastConf), ref: "100 = normalläge (Konjunkturinstitutet)" },
   ];
@@ -709,7 +709,7 @@ function renderSize() {
     options: {
       interaction: { mode: "index", intersect: false },
       plugins: { tooltip: { ...tooltipStyle, itemSort: (a, b) => b.datasetIndex - a.datasetIndex,
-        callbacks: { title: it => `${it[0].label} · ${nf0.format(totals[it[0].dataIndex])} byggkonkurser`, label: it => ` ${it.dataset.label}: ${nf1.format(it.parsed.y)} %` } } },
+        callbacks: { title: it => `${it[0].label} - ${nf0.format(totals[it[0].dataIndex])} byggkonkurser`, label: it => ` ${it.dataset.label}: ${nf1.format(it.parsed.y)} %` } } },
       layout: { padding: { top: 20, right: 14 } },
       scales: { x: { ...axisX(), stacked: true }, y: { stacked: true, max: 100, border: { display: false }, grid: { color: C.hair }, ticks: { callback: v => v + " %", stepSize: 25 } } },
     },
@@ -790,7 +790,7 @@ function showTab(tab) {
 }
 
 function render() {
-  document.getElementById("page-sub").textContent = `Data t.o.m. ${monthLabel(D.meta.lastMonth)} · Byggindustri (SNI 41–43) · ${scopeName()}`;
+  document.getElementById("page-sub").textContent = `Data t.o.m. ${monthLabel(D.meta.lastMonth)} - Byggindustri (SNI 41–43) - ${scopeName()}`;
   document.getElementById("scope-note").textContent = state.county === "00" ? "" : "Styrränta, barometer och andel av alla konkurser gäller hela Sverige";
   const t = state.tab;
   if (t === "oversikt") { renderKpis(); renderTrend(); renderCountyBars(); }
