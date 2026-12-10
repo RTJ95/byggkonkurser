@@ -7,11 +7,13 @@ BI-portföljprojekt av Robin Johansson: konkurser i svenska byggbranschen (SNI 4
 - `src/load_db.py` – bygger `byggkonkurser.db` (SQLite) från `sql/01_schema.sql` + `sql/02_views.sql` och stämmer av kommundata mot branschtotaler
 - `src/run_analysis.py` – kör frågorna Q1–Q12 i `sql/03_analysis.sql` → `output/*.csv`
 - `src/export_powerbi.py` – stjärnschema → `powerbi/byggkonkurser_powerbi.xlsx` (en flik per tabell)
+- `src/export_web.py` – databasen → `docs/data.js` (`window.BK_DATA`) för webbdashboarden
+- `docs/index.html` – webbdashboarden (GitHub Pages, ren HTML/JS + Chart.js från jsDelivr, inget byggsteg). Länsgränser i `docs/sweden_regions.js`
 - `powerbi/byggkonkurser.pbip` – Power BI-projektet (PBIR-rapport + TMDL-modell, textfiler)
 - `powerbi/design/` – tema, bakgrundsbilder, `DESIGN.md` (layout och färger)
 - `powerbi/tools/` – Python-hjälpare för att skriva PBIR-visualiseringar (`pbir_lib.py`)
 
-Kör hela kedjan: `python src/fetch_data.py && python src/load_db.py && python src/run_analysis.py && python src/export_powerbi.py`
+Kör hela kedjan: `python src/fetch_data.py && python src/load_db.py && python src/run_analysis.py && python src/export_powerbi.py && python src/export_web.py`
 
 ## Konventioner
 - **SQL och kod skrivs på engelska** (tabeller, kolumner, alias), som i Nackademin-kursen och Northwind.
@@ -33,6 +35,12 @@ Kör hela kedjan: `python src/fetch_data.py && python src/load_db.py && python s
 
 ## Färger (tema "Byggplats")
 Mörkblå `#14213D` (rubrikrad) · orange `#F26B1D` (det viktigaste) · blå `#3A6EA5` (jämförelser) · grå `#A7B1BC` · text `#1F2933` / `#616E7C`.
+
+## Webbdashboarden
+- Inga dubbla y-axlar – visa två mått som separata diagram med samma tidsaxel (se fliken Drivkrafter).
+- Färger följer temat; storleksklasser använder den validerade orange skalan `#F0A06C, #E67A36, #C85A17, #8A3210`.
+- Varje diagram har en tabellvy (knappen "Visa tabell").
+- Testa i webbläsare efter ändringar: alla fyra flikar, länsfiltret och periodknapparna, utan konsolfel.
 
 ## Arbetssätt
 - Börja med en plan och fråga innan stora ändringar i datamodellen.

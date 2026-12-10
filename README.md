@@ -4,6 +4,8 @@ BI-projekt som analyserar konkurser i den svenska byggbranschen (SNI 41–43) fr
 
 Projektet kombinerar ekonomi (kreditrisk, räntor, kostnadsindex) med branschkunskap från byggsektorn. Kedjan går hela vägen från öppna API:er via Python och SQL till en Power BI-rapport i fyra sidor.
 
+**🔗 Interaktiv dashboard: [rtj95.github.io/byggkonkurser](https://rtj95.github.io/byggkonkurser/)** – filtrera per län och tidsperiod direkt i webbläsaren.
+
 ## Viktigaste resultaten
 
 - **Byggkonkurserna nådde rekordnivå** – 2 100 de senaste 12 månaderna i juli 2024, dubbelt så många som 2009. Nivån ligger fortfarande kvar högt (1 902 t.o.m. oktober 2026).
@@ -68,7 +70,9 @@ byggkonkurser/
 │   ├── fetch_data.py    hämtar data från API:erna (7 dataset)
 │   ├── load_db.py       bygger SQLite-databasen
 │   ├── run_analysis.py  kör analysfrågorna och sparar resultat i output/
-│   └── export_powerbi.py stjärnschema för Power BI (Excel + CSV)
+│   ├── export_powerbi.py stjärnschema för Power BI (Excel + CSV)
+│   └── export_web.py    data till webbdashboarden -> docs/data.js
+├── docs/                webbdashboarden (GitHub Pages): index.html, data.js, länsgränser
 ├── powerbi/
 │   ├── byggkonkurser.pbip         Power BI-projektet (öppna denna)
 │   ├── byggkonkurser.Report/      rapporten som PBIR-JSON (en fil per visualisering)
@@ -90,6 +94,7 @@ python src/fetch_data.py      # hämtar data -> data/raw/
 python src/load_db.py         # bygger byggkonkurser.db
 python src/run_analysis.py    # kör Q1–Q12, sparar CSV i output/
 python src/export_powerbi.py  # Excel-fil för Power BI -> powerbi/byggkonkurser_powerbi.xlsx
+python src/export_web.py      # data till webbdashboarden -> docs/data.js
 ```
 
 Öppna sedan `powerbi/byggkonkurser.pbip` i Power BI Desktop och välj **Uppdatera**.
@@ -116,6 +121,7 @@ Databasen kan också öppnas i **DB Browser for SQLite** för att köra frågorn
 - **SQL:** CTE:er, fönsterfunktioner (`LAG`, `LEAD`, `ROW_NUMBER`, `RANK`, rullande `SUM ... ROWS BETWEEN`), namngivna fönster, villkorlig aggregering, självjoin för tidsförskjutning och Pearson-korrelation skriven direkt i SQL.
 - **Python:** API-hämtning (PxWeb v1/v2, JSON-stat2), automatisk uppdelning av stora anrop, avstämning av data mellan tabeller.
 - **Power BI:** stjärnschema, datumtabell, DAX med tidsintelligens (`DATESINPERIOD`, `EOMONTH`), rullande 12 månader, jämförelse mot föregående år, Azure Maps, eget tema.
+- **Webb:** egen dashboard i HTML/JavaScript med Chart.js – länsfilter, tidsperiod, karta byggd från GeoJSON, tabellvy för varje diagram.
 - **PBIP/PBIR + AI-agent:** rapporten är byggd delvis med kod och AI-agent – visualiseringar skrivs som JSON och valideras mot Microsofts schema.
 
 ## Att tänka på
@@ -133,5 +139,5 @@ Databasen kan också öppnas i **DB Browser for SQLite** för att köra frågorn
 - [x] Data per län/kommun, bolagsform och storleksklass
 - [x] Påbörjade bostäder och Konjunkturinstitutets barometer
 - [x] Vyer och analysfrågor för de nya källorna (Q7–Q12)
-- [ ] Interaktiv webbdashboard med delbar länk
+- [x] Interaktiv webbdashboard med delbar länk (GitHub Pages)
 - [ ] Enkel riskindikator för byggkonkurser

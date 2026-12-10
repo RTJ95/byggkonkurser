@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byggkonkurser i Sverige – interaktiv dashboard</title>
+<meta name="description" content="Konkurser i svenska byggbranschen 2009–2026 och hur de hänger ihop med styrräntan och bostadsbyggandet. Robin Johansson.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F26B1D'/%3E%3Cpath d='M7 20 16 9l9 11M11 20v4M21 20v4' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --navy: #14213D; --navy-2: #22335A; --navy-line: #3B4A6B;
+    --orange: #F26B1D; --blue: #3A6EA5; --grey: #A7B1BC;
+    --page: #F3F1EC; --panel: #FFFFFF; --note: #FDF0E7;
+    --ink: #1F2933; --muted: #616E7C; --hair: #E6E8EB;
+    --good: #2F855A; --bad: #C2410C;
+    --radius: 12px;
+    --font: "Segoe UI", -apple-system, BlinkMacSystemFont, Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--font); }
+  body { min-height: 100vh; display: flex; flex-direction: column; }
+
+  /* ---------- header ---------- */
+  header.top { background: var(--navy); color: #fff; border-bottom: 4px solid var(--orange); }
+  .top-inner { max-width: 1320px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .logo { width: 40px; height: 40px; border-radius: 9px; background: var(--orange); flex: none; display: grid; place-items: center; }
+  .titles { flex: 1 1 380px; min-width: 0; }
+  .titles h1 { margin: 0; font-size: 22px; font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+  .titles p { margin: 3px 0 0; font-size: 13px; color: #C3CCDA; }
+  nav.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+  nav.tabs button {
+    font: 500 13px var(--font); color: #fff; background: transparent; border: 1px solid var(--navy-line);
+    padding: 8px 16px; border-radius: 999px; cursor: pointer; transition: background .15s;
+  }
+  nav.tabs button:hover { background: var(--navy-2); }
+  nav.tabs button[aria-selected="true"] { background: var(--orange); border-color: var(--orange); font-weight: 600; }
+  nav.tabs button:focus-visible, .seg button:focus-visible, select:focus-visible, .tbl-btn:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+
+  /* ---------- filter row ---------- */
+  .filters { max-width: 1320px; margin: 0 auto; padding: 16px 24px 0; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; width: 100%; }
+  .filters label { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  select {
+    font: 14px var(--font); color: var(--ink); background: var(--panel); border: 1px solid #D6D9DE;
+    border-radius: 8px; padding: 7px 30px 7px 10px; appearance: none; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23616E7C' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 10px center;
+  }
+  .seg { display: inline-flex; background: var(--panel); border: 1px solid #D6D9DE; border-radius: 8px; padding: 2px; }
+  .seg button { font: 13px var(--font); color: var(--muted); background: transparent; border: 0; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+  .scope-note { font-size: 12px; color: var(--muted); margin-left: auto; }
+
+  /* ---------- layout ---------- */
+  main { max-width: 1320px; margin: 0 auto; padding: 16px 24px 24px; width: 100%; flex: 1; }
+  section.tab { display: none; }
+  section.tab.active { display: grid; gap: 16px; }
+  .grid-kpi { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+  .grid-2-1 { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); gap: 16px; }
+  .grid-1-1 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  .grid-geo { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr) minmax(0, 1.15fr); gap: 16px; }
+  @media (max-width: 1100px) {
+    .grid-kpi { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-2-1, .grid-geo { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 720px) {
+    .grid-kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-1-1 { grid-template-columns: minmax(0, 1fr); }
+    .titles h1 { font-size: 18px; }
+    .kpi .spark { display: none; }
+  }
+
+  .card { background: var(--panel); border-radius: var(--radius); box-shadow: 0 1px 2px rgba(20,33,61,.06), 0 4px 14px rgba(20,33,61,.05); padding: 18px 20px; min-width: 0; position: relative; }
+  .card h2 { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.3; }
+  .card .sub { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+  .card-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+  .tbl-btn { font: 12px var(--font); color: var(--muted); background: none; border: 1px solid var(--hair); border-radius: 6px; padding: 4px 8px; cursor: pointer; white-space: nowrap; }
+  .tbl-btn:hover { color: var(--ink); border-color: #C9CED4; }
+  .chart-box { position: relative; width: 100%; }
+  .chart-box.h-main { height: 400px; } .chart-box.h-mid { height: 250px; } .chart-box.h-small { height: 150px; }
+  .chart-box.h-tall { height: 560px; }
+  .note-card { background: var(--note); box-shadow: none; border-left: 5px solid var(--orange); }
+  .note-card h3 { margin: 14px 0 3px; font-size: 13px; color: var(--orange); }
+  .note-card p { margin: 0; font-size: 14px; line-height: 1.5; }
+  .note-card .fine { margin-top: 16px; font-size: 12px; color: var(--muted); font-style: italic; }
+
+  /* KPI tiles */
+  .kpi { padding: 16px 18px 14px 22px; }
+  .kpi::before { content: ""; position: absolute; left: 10px; top: 18px; bottom: 18px; width: 4px; border-radius: 2px; background: var(--orange); }
+  .kpi .label { font-size: 12.5px; color: var(--muted); }
+  .kpi .value { font-size: 30px; font-weight: 600; margin-top: 4px; letter-spacing: -0.01em; }
+  .kpi .ref { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .kpi .ref b { font-weight: 600; }
+  .kpi .up-bad, .kpi .down-bad { color: var(--bad); } .kpi .down-good, .kpi .up-good { color: var(--good); }
+  .kpi .spark { position: absolute; right: 14px; top: 34px; width: 90px; height: 36px; }
+
+  /* tables */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .data-table th, .data-table td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--hair); font-variant-numeric: tabular-nums; }
+  .data-table th:first-child, .data-table td:first-child { text-align: left; }
+  .data-table th { font-weight: 600; color: var(--ink); position: sticky; top: 0; background: var(--panel); cursor: default; }
+  .data-table th[data-sort] { cursor: pointer; }
+  .data-table th[data-sort]:hover { color: var(--orange); }
+  .data-table tr.hl td { background: #FEF4ED; }
+  .table-wrap { max-height: 420px; overflow: auto; }
+  .tbl-view { display: none; }
+  .card.show-table .tbl-view { display: block; }
+  .card.show-table .chart-box, .card.show-table .map-wrap { display: none; }
+  .pos { color: var(--bad); } .neg { color: var(--good); }
+  .search { font: 13px var(--font); border: 1px solid #D6D9DE; border-radius: 8px; padding: 6px 10px; width: 100%; margin-bottom: 8px; }
+
+  /* map */
+  .map-wrap { position: relative; }
+  .map-wrap svg { width: 100%; height: 560px; display: block; }
+  .map-wrap path { stroke: #fff; stroke-width: 1.2; cursor: pointer; transition: opacity .15s; }
+  .map-wrap path:hover { stroke: var(--navy); stroke-width: 2; }
+  .map-wrap path.sel { stroke: var(--navy); stroke-width: 2.5; }
+  .legend-ramp { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .legend-ramp .bar { flex: 0 0 140px; height: 10px; border-radius: 3px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--ink); margin: -4px 0 8px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+  #tooltip { position: fixed; pointer-events: none; z-index: 10; background: var(--navy); color: #fff; font-size: 12.5px; padding: 8px 10px; border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,.18); opacity: 0; transition: opacity .1s; max-width: 260px; }
+  #tooltip b { font-weight: 600; }
+
+  footer { max-width: 1320px; margin: 0 auto; padding: 8px 24px 28px; width: 100%; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid #DDD8CE; padding-top: 14px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="logo" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 15 12 6l8 9M7.5 15v4M16.5 15v4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="titles">
+      <h1 id="page-title">Byggkonkurserna ligger kvar på rekordnivå</h1>
+      <p id="page-sub">Byggindustri (SNI 41–43)</p>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sidor">
+      <button role="tab" aria-selected="true" data-tab="oversikt">Översikt</button>
+      <button role="tab" aria-selected="false" data-tab="drivkrafter">Drivkrafter</button>
+      <button role="tab" aria-selected="false" data-tab="geografi">Geografi</button>
+      <button role="tab" aria-selected="false" data-tab="vem">Vem går i konkurs?</button>
+    </nav>
+  </div>
+</header>
+
+<div class="filters" role="group" aria-label="Filter">
+  <label>Län <select id="county"></select></label>
+  <label>Period
+    <span class="seg" id="period">
+      <button aria-pressed="true" data-from="2009">Hela perioden</button>
+      <button aria-pressed="false" data-from="2019">Sedan 2019</button>
+      <button aria-pressed="false" data-from="last3">Senaste 3 åren</button>
+    </span>
+  </label>
+  <span class="scope-note" id="scope-note"></span>
+</div>
+
+<main>
+  <!-- ================= ÖVERSIKT ================= -->
+  <section class="tab active" id="tab-oversikt" role="tabpanel">
+    <div class="grid-kpi" id="kpis"></div>
+    <div class="grid-2-1">
+      <div class="card" data-table-id="trend">
+        <div class="card-head">
+          <div><h2 id="trend-title">Byggkonkurser, rullande 12 månader</h2>
+            <p class="sub">Antal konkurser i byggindustrin de senaste 12 månaderna, per månad</p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="chart-box h-main"><canvas id="c-trend" aria-label="Linjediagram över byggkonkurser"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+      <div class="card" data-table-id="countyBars">
+        <div class="card-head">
+          <div><h2>Per län, senaste 12 mån</h2><p class="sub">Klicka på ett län för att filtrera</p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="chart-box h-main"><canvas id="c-counties" aria-label="Stapeldiagram per län"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DRIVKRAFTER ================= -->
+  <section class="tab" id="tab-drivkrafter" role="tabpanel">
+    <div class="card" data-table-id="drivers">
+      <div class="card-head">
+        <div><h2>Byggkonkurser, styrränta och påbörjade bostäder</h2>
+          <p class="sub">Tre diagram med samma tidsaxel – för musen över ett för att se samma månad i alla tre</p></div>
+        <button class="tbl-btn">Visa tabell</button>
+      </div>
+      <div class="chart-box h-small"><canvas id="c-d1" aria-label="Byggkonkurser rullande 12 månader"></canvas></div>
+      <div class="chart-box h-small"><canvas id="c-d2" aria-label="Styrränta"></canvas></div>
+      <div class="chart-box h-small"><canvas id="c-d3" aria-label="Påbörjade bostäder"></canvas></div>
+      <div class="tbl-view table-wrap"></div>
+    </div>
+    <div class="grid-2-1">
+      <div class="card" data-table-id="leadlag">
+        <div class="card-head">
+          <div><h2>Hur lång tid tar det innan det syns i konkurserna?</h2>
+            <p class="sub">Korrelation mellan förändringen i drivkraften och förändringen i byggkonkurser N månader senare (hela Sverige, 2010–2026)</p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="legend"><span><i style="background:var(--orange)"></i>Styrräntan höjs</span><span><i style="background:var(--blue)"></i>Påbörjade bostäder ökar</span></div>
+        <div class="chart-box h-mid"><canvas id="c-leadlag" aria-label="Korrelation per fördröjning"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+      <div class="card note-card">
+        <h2>Slutsatser</h2>
+        <h3>Räntan</h3><p>Höjd styrränta följs av fler byggkonkurser efter ca 6–12 månader (r = 0,64).</p>
+        <h3>Bostäderna</h3><p>När bostadsbyggandet faller ökar konkurserna ungefär ett halvår senare (r = −0,56).</p>
+        <h3>Barometern</h3><p>Företagens egen framtidstro fungerade inte som tidig varningssignal.</p>
+        <p class="fine">Korrelation är inte orsakssamband – sambanden bygger i stort sett på en räntecykel (2022–2024).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GEOGRAFI ================= -->
+  <section class="tab" id="tab-geografi" role="tabpanel">
+    <div class="grid-geo">
+      <div class="card" data-table-id="map">
+        <div class="card-head">
+          <div><h2 id="map-title">Byggkonkurser per län, senaste 12 mån</h2><p class="sub">Klicka på ett län för att filtrera</p></div>
+          <span class="seg" id="map-metric">
+            <button aria-pressed="true" data-metric="count">Antal</button>
+            <button aria-pressed="false" data-metric="change">Ökning</button>
+          </span>
+        </div>
+        <div class="map-wrap"><svg id="map" role="img" aria-label="Karta över Sveriges län"></svg>
+          <div class="legend-ramp"><span id="ramp-min">0</span><span class="bar" id="ramp-bar"></span><span id="ramp-max"></span></div>
+        </div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+      <div class="card" data-table-id="crisis">
+        <div class="card-head">
+          <div><h2>Ökning under krisen</h2><p class="sub">Snitt per år 2023–2025 jämfört med 2019–2021</p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="chart-box h-tall"><canvas id="c-crisis" aria-label="Ökning per län"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <div><h2 id="muni-title">Kommuner, senaste 12 mån</h2><p class="sub">Klicka på en kolumnrubrik för att sortera</p></div>
+        </div>
+        <input class="search" id="muni-search" type="search" placeholder="Sök kommun …" aria-label="Sök kommun">
+        <div class="table-wrap" style="max-height:540px"><table class="data-table" id="muni-table"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VEM GÅR I KONKURS ================= -->
+  <section class="tab" id="tab-vem" role="tabpanel">
+    <div class="grid-2-1">
+      <div class="card" data-table-id="size">
+        <div class="card-head">
+          <div><h2>Byggkonkurser efter antal anställda</h2><p class="sub">Andel av årets byggkonkurser · <span class="partial"></span></p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="legend" id="size-legend"></div>
+        <div class="chart-box h-main"><canvas id="c-size" aria-label="Andel per storleksklass"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+      <div class="card" data-table-id="ab">
+        <div class="card-head">
+          <div><h2>Andel aktiebolag</h2><p class="sub">Av årets byggkonkurser · <span class="partial"></span></p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="chart-box h-main"><canvas id="c-ab" aria-label="Andel aktiebolag per år"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+    </div>
+    <div class="grid-2-1">
+      <div class="card" data-table-id="big">
+        <div class="card-head">
+          <div><h2>Byggföretag med 20+ anställda som gått i konkurs</h2><p class="sub">Antal per år · <span class="partial"></span></p></div>
+          <button class="tbl-btn">Visa tabell</button>
+        </div>
+        <div class="chart-box h-mid"><canvas id="c-big" aria-label="Konkurser i företag med 20 eller fler anställda"></canvas></div>
+        <div class="tbl-view table-wrap"></div>
+      </div>
+      <div class="card note-card">
+        <h2>Varför hoppar staplarna 2021?</h2>
+        <p style="margin-top:10px">Andelen konkurser i företag utan anställda ökar från ca 40 % till 65 % – samma år i alla branscher. Det tyder på att Tillväxtanalys ändrade hur anställda räknas, inte på en verklig förändring.</p>
+        <p class="fine">Jämför därför storleksklasser före och efter 2021 med försiktighet.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Källa: Tillväxtanalys, SCB, Riksbanken, Konjunkturinstitutet · Länsgränser: okfse/sweden-geojson · <span id="foot-updated"></span></span>
+  <span>Robin Johansson · <a href="https://github.com/RTJ95/byggkonkurser">Projektet på GitHub</a></span>
+</footer>
+
+<div id="tooltip" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="data.js"></script>
+<script src="sweden_regions.js"></script>
+<script>
+(() => {
+"use strict";
+const D = window.BK_DATA, GEO = window.BK_GEO;
+const C = { navy: "#14213D", orange: "#F26B1D", blue: "#3A6EA5", grey: "#A7B1BC", ink: "#1F2933",
+            muted: "#616E7C", hair: "#E6E8EB", good: "#2F855A", bad: "#C2410C" };
+const SIZE_COLORS = ["#F0A06C", "#E67A36", "#C85A17", "#8A3210"]; // validated ordinal ramp
+const MONTHS_SV = ["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"];
+const nf0 = new Intl.NumberFormat("sv-SE", { maximumFractionDigits: 0 });
+const nf1 = new Intl.NumberFormat("sv-SE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const nf2 = new Intl.NumberFormat("sv-SE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const pct = v => (v > 0 ? "+" : v < 0 ? "−" : "") + nf1.format(Math.abs(v)) + " %";
+const monthLabel = m => MONTHS_SV[+m.slice(5, 7) - 1] + " " + m.slice(0, 4);
+
+// ------------------------------------------------------------ state
+const state = { county: "00", from: "2009", tab: "oversikt", mapMetric: "count", muniSort: { key: "last12", dir: -1 }, muniQuery: "" };
+const countyByCode = Object.fromEntries(D.counties.map(c => [c.code, c]));
+const crisisByCode = Object.fromEntries(D.countyCrisis.map(c => [c.code, c]));
+const scopeName = () => state.county === "00" ? "Hela Sverige" : countyByCode[state.county].name;
+
+const TITLES = {
+  oversikt: "Byggkonkurserna ligger kvar på rekordnivå",
+  drivkrafter: "Räntan och bostadsbyggandet slår igenom efter ett halvår",
+  geografi: "Stockholm störst – Södermanland ökade mest",
+  vem: "Nio av tio byggföretag som går i konkurs är aktiebolag",
+};
+
+// ------------------------------------------------------------ data helpers
+const monthlyBk = () => state.county === "00" ? D.national.bk : D.countyMonthly[state.county];
+const rolling = (arr, n) => arr.map((_, i) => i < n - 1 ? null : arr.slice(i - n + 1, i + 1).reduce((a, b) => a + (b ?? 0), 0));
+const sumLast = (arr, n, offset = 0) => arr.slice(arr.length - n - offset, arr.length - offset).reduce((a, b) => a + (b ?? 0), 0);
+const housingSeries = () => D.housing[state.county === "00" ? "00" : state.county];
+function startIndex(labels, isQuarter) {
+  if (state.from === "2009") return 0;
+  if (state.from === "last3") return Math.max(0, labels.length - (isQuarter ? 12 : 36));
+  const i = labels.findIndex(l => l.startsWith(state.from));
+  return i < 0 ? 0 : i;
+}
+const yearFrom = () => state.from === "2009" ? 2009 : state.from === "last3" ? +D.meta.lastMonth.slice(0, 4) - 2 : +state.from;
+
+// ------------------------------------------------------------ chart defaults
+Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+Chart.defaults.font.size = 12;
+Chart.defaults.color = C.muted;
+Chart.defaults.animation = false; // instant redraw when filters change
+Chart.defaults.layout.padding = { top: 6, right: 14, bottom: 0, left: 0 };
+Chart.defaults.plugins.legend.display = false;
+Chart.defaults.maintainAspectRatio = false;
+const tooltipStyle = {
+  backgroundColor: C.navy, titleColor: "#fff", bodyColor: "#fff", padding: 10, cornerRadius: 8,
+  displayColors: true, boxWidth: 10, boxHeight: 10, boxPadding: 4, usePointStyle: false,
+  titleFont: { weight: "600" },
+};
+const axisY = (extra = {}) => ({
+  beginAtZero: true, border: { display: false },
+  grid: { color: C.hair, lineWidth: 1, drawTicks: false },
+  ticks: { padding: 8, callback: v => nf0.format(v), ...(extra.ticks || {}) }, ...extra.base,
+});
+const axisX = (extra = {}) => ({
+  grid: { display: false }, border: { color: "#CDD2D8" },
+  ticks: { maxRotation: 0, autoSkip: true, padding: 6, ...extra },
+});
+
+// Shared crosshair between the three driver charts
+let crossIndex = null;
+const crosshair = {
+  id: "crosshair",
+  afterDatasetsDraw(chart, _, opts) {
+    if (!opts.enabled || crossIndex == null) return;
+    const meta = chart.getDatasetMeta(0);
+    const pt = meta.data[crossIndex - (chart.$offset || 0)];
+    if (!pt) return;
+    const { ctx, chartArea } = chart;
+    ctx.save(); ctx.strokeStyle = "#9AA5B1"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(pt.x, chartArea.top); ctx.lineTo(pt.x, chartArea.bottom); ctx.stroke(); ctx.restore();
+  },
+};
+// Shaded period band (e.g. rate hikes)
+const band = {
+  id: "band",
+  beforeDatasetsDraw(chart, _, opts) {
+    if (!opts || !opts.from) return;
+    const labels = chart.data.labels, x = chart.scales.x;
+    const i0 = labels.indexOf(opts.from), i1 = labels.indexOf(opts.to);
+    if (i0 < 0 || i1 < 0) return;
+    const { ctx, chartArea } = chart;
+    const x0 = x.getPixelForValue(i0), x1 = x.getPixelForValue(i1);
+    ctx.save(); ctx.fillStyle = "rgba(242,107,29,0.08)";
+    ctx.fillRect(x0, chartArea.top, x1 - x0, chartArea.bottom - chartArea.top);
+    ctx.fillStyle = C.orange; ctx.font = "12px " + Chart.defaults.font.family;
+    ctx.fillText(opts.label, x0 + 6, chartArea.bottom - 10); ctx.restore();
+  },
+};
+// Direct label at the last point of the first dataset
+const endLabel = {
+  id: "endLabel",
+  afterDatasetsDraw(chart, _, opts) {
+    if (!opts || !opts.enabled) return;
+    const ds = chart.data.datasets[0], meta = chart.getDatasetMeta(0);
+    let i = ds.data.length - 1; while (i >= 0 && ds.data[i] == null) i--;
+    const pt = meta.data[i]; if (!pt) return;
+    const { ctx } = chart;
+    ctx.save();
+    ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(pt.x, pt.y, 6, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = ds.borderColor; ctx.beginPath(); ctx.arc(pt.x, pt.y, 4, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = C.ink; ctx.font = "600 12px " + Chart.defaults.font.family; ctx.textAlign = "right";
+    ctx.fillText(opts.format(ds.data[i]), pt.x - 10, pt.y - 12); ctx.restore();
+  },
+};
+Chart.register(crosshair, band, endLabel);
+
+const charts = {};
+function upsert(id, config) {
+  if (charts[id]) { charts[id].destroy(); }
+  charts[id] = new Chart(document.getElementById(id), config);
+  return charts[id];
+}
+
+// ------------------------------------------------------------ table views
+const tableBuilders = {};
+function renderTable(container, columns, rows) {
+  const head = "<tr>" + columns.map(c => `<th>${c}</th>`).join("") + "</tr>";
+  const body = rows.map(r => "<tr>" + r.map(v => `<td>${v ?? "–"}</td>`).join("") + "</tr>").join("");
+  container.innerHTML = `<table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table>`;
+}
+document.querySelectorAll(".card[data-table-id] .tbl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const card = btn.closest(".card"), on = !card.classList.contains("show-table");
+    card.classList.toggle("show-table", on);
+    btn.textContent = on ? "Visa diagram" : "Visa tabell";
+    if (on) { const t = tableBuilders[card.dataset.tableId](); renderTable(card.querySelector(".tbl-view"), t.columns, t.rows); }
+  });
+});
+function refreshOpenTables() {
+  document.querySelectorAll(".card.show-table").forEach(card => {
+    const t = tableBuilders[card.dataset.tableId](); renderTable(card.querySelector(".tbl-view"), t.columns, t.rows);
+  });
+}
+
+// ------------------------------------------------------------ KPI tiles
+function deltaHtml(cur, prev, upIsBad, text) {
+  if (!prev) return `<span>${text}</span>`;
+  const ch = (cur / prev - 1) * 100;
+  const cls = ch > 0 ? (upIsBad ? "up-bad" : "up-good") : (upIsBad ? "down-good" : "down-bad");
+  const arrow = ch > 0 ? "▲" : "▼";
+  return `<b class="${cls}">${arrow} ${pct(ch)}</b> ${text}`;
+}
+function renderKpis() {
+  const bk = monthlyBk();
+  const last12 = sumLast(bk, 12), prev12 = sumLast(bk, 12, 12);
+  const allLast = sumLast(D.national.all, 12), bkNat = sumLast(D.national.bk, 12);
+  const hs = housingSeries();
+  const h12 = sumLast(hs, 4), hPrev = sumLast(hs, 4, 4);
+  const lastRate = D.national.rate.at(-1), lastConf = D.national.conf.at(-1);
+  const scope = state.county === "00" ? "" : ` · ${countyByCode[state.county].short}`;
+  const tiles = [
+    { label: `Byggkonkurser, senaste 12 mån${scope}`, value: nf0.format(last12), ref: deltaHtml(last12, prev12, true, "mot föregående 12 mån"), spark: true },
+    { label: "Andel av alla konkurser (Sverige)", value: nf1.format(bkNat / allLast * 100) + " %", ref: "senaste 12 månaderna" },
+    { label: `Påbörjade bostäder, 12 mån${scope}`, value: nf0.format(h12), ref: deltaHtml(h12, hPrev, false, `mot föregående år · t.o.m. ${D.meta.lastQuarter}`) },
+    { label: "Styrränta", value: nf2.format(lastRate) + " %", ref: `Riksbanken, ${monthLabel(D.meta.lastMonth)}` },
+    { label: "Barometer bygg", value: nf1.format(lastConf), ref: "100 = normalläge (Konjunkturinstitutet)" },
+  ];
+  const el = document.getElementById("kpis");
+  el.innerHTML = tiles.map((t, i) => `
+    <div class="card kpi">
+      <div class="label">${t.label}</div>
+      <div class="value">${t.value}</div>
+      <div class="ref">${t.ref}</div>
+      ${t.spark ? '<div class="spark"><canvas id="c-spark"></canvas></div>' : ""}
+    </div>`).join("");
+  const r = rolling(bk, 12).slice(-36);
+  upsert("c-spark", {
+    type: "line",
+    data: { labels: r.map((_, i) => i), datasets: [{ data: r, borderColor: C.orange, borderWidth: 2, pointRadius: 0, fill: true, backgroundColor: "rgba(242,107,29,0.12)", tension: 0.3 }] },
+    options: { events: [], plugins: { tooltip: { enabled: false } }, scales: { x: { display: false }, y: { display: false } } },
+  });
+}
+
+// ------------------------------------------------------------ Översikt charts
+function renderTrend() {
+  const r = rolling(monthlyBk(), 12);
+  const s = Math.max(startIndex(D.months, false), 11);
+  const labels = D.months.slice(s), data = r.slice(s);
+  document.getElementById("trend-title").textContent = `Byggkonkurser, rullande 12 månader – ${scopeName()}`;
+  upsert("c-trend", {
+    type: "line",
+    data: { labels, datasets: [{ label: "Byggkonkurser, 12 mån", data, borderColor: C.orange, backgroundColor: C.orange, borderWidth: 2.5, pointRadius: 0, pointHoverRadius: 5, pointHoverBorderColor: "#fff", pointHoverBorderWidth: 2, tension: 0.15 }] },
+    options: {
+      interaction: { mode: "index", intersect: false },
+      plugins: {
+        tooltip: { ...tooltipStyle, callbacks: { title: it => monthLabel(it[0].label), label: it => ` ${nf0.format(it.parsed.y)} konkurser senaste 12 mån` } },
+        band: { from: "2022-04", to: "2023-09", label: "Räntehöjningar 2022–2023" },
+        endLabel: { enabled: true, format: v => nf0.format(v) },
+      },
+      scales: { x: axisX({ callback(v) { const l = this.getLabelForValue(v); return l.endsWith("-01") ? l.slice(0, 4) : null; }, autoSkip: false }), y: axisY() },
+    },
+  });
+}
+tableBuilders.trend = () => {
+  const r = rolling(monthlyBk(), 12), s = Math.max(startIndex(D.months, false), 11);
+  return { columns: ["Månad", "Byggkonkurser, rullande 12 mån", "Under månaden"],
+           rows: D.months.slice(s).map((m, i) => [m, nf0.format(r[s + i]), nf0.format(monthlyBk()[s + i])]).reverse() };
+};
+
+function countyLast12() {
+  return D.counties.map(c => ({ ...c, n: sumLast(D.countyMonthly[c.code], 12) })).sort((a, b) => b.n - a.n);
+}
+function renderCountyBars() {
+  const rows = countyLast12();
+  const colors = rows.map(r => state.county === "00" ? C.orange : (r.code === state.county ? C.orange : C.grey));
+  const ch = upsert("c-counties", {
+    type: "bar",
+    data: { labels: rows.map(r => r.short), datasets: [{ data: rows.map(r => r.n), backgroundColor: colors, borderRadius: 4, borderSkipped: "start", barPercentage: 0.78, categoryPercentage: 0.9 }] },
+    options: {
+      indexAxis: "y",
+      plugins: { tooltip: { ...tooltipStyle, displayColors: false, callbacks: { title: it => rows[it[0].dataIndex].name, label: it => ` ${nf0.format(it.parsed.x)} byggkonkurser senaste 12 mån` } } },
+      scales: { x: { display: false, beginAtZero: true, grace: "12%" }, y: { grid: { display: false }, border: { display: false }, ticks: { color: C.ink, autoSkip: false, font: { size: 11.5 } } } },
+      onClick: (_, els) => { if (els.length) setCounty(rows[els[0].index].code === state.county ? "00" : rows[els[0].index].code); },
+      onHover: (e, els) => { e.native.target.style.cursor = els.length ? "pointer" : "default"; },
+    },
+    plugins: [{ id: "barValues", afterDatasetsDraw(chart) {
+      const { ctx } = chart, meta = chart.getDatasetMeta(0);
+      ctx.save(); ctx.font = "11.5px " + Chart.defaults.font.family; ctx.fillStyle = C.ink; ctx.textBaseline = "middle";
+      meta.data.forEach((bar, i) => ctx.fillText(nf0.format(rows[i].n), bar.x + 6, bar.y)); ctx.restore();
+    } }],
+  });
+}
+tableBuilders.countyBars = () => ({ columns: ["Län", "Byggkonkurser, senaste 12 mån"], rows: countyLast12().map(r => [r.name, nf0.format(r.n)]) });
+
+// ------------------------------------------------------------ Drivkrafter
+function quarterToMonthly(series) {
+  // place each rolling 4-quarter value on the quarter's last month
+  const r4 = rolling(series, 4);
+  const out = new Array(D.months.length).fill(null);
+  D.quarters.forEach((q, i) => {
+    const [y, k] = q.split(" K"); const m = `${y}-${String(+k * 3).padStart(2, "0")}`;
+    const idx = D.months.indexOf(m); if (idx >= 0) out[idx] = r4[i];
+  });
+  return out;
+}
+function driverChart(id, data, color, label, fmt, offset) {
+  const s = offset;
+  const ch = upsert(id, {
+    type: "line",
+    data: { labels: D.months.slice(s), datasets: [{ label, data: data.slice(s), borderColor: color, backgroundColor: color, borderWidth: 2.2, pointRadius: 0, pointHoverRadius: 4, spanGaps: true, tension: 0.15, stepped: id === "c-d2" ? "before" : false }] },
+    options: {
+      interaction: { mode: "index", intersect: false },
+      plugins: {
+        crosshair: { enabled: true },
+        tooltip: { ...tooltipStyle, displayColors: false, callbacks: { title: it => monthLabel(it[0].label), label: it => ` ${label}: ${fmt(it.parsed.y)}` } },
+        endLabel: { enabled: true, format: fmt },
+        title: { display: true, text: label, align: "start", color: C.ink, font: { size: 12.5, weight: "600" }, padding: { bottom: 12 } },
+      },
+      scales: { x: axisX({ callback(v) { const l = this.getLabelForValue(v); return l.endsWith("-01") ? l.slice(0, 4) : null; }, autoSkip: false }),
+                y: { ...axisY({ ticks: { callback: v => fmt(v), maxTicksLimit: 4 } }), afterFit: sc => { sc.width = 64; },
+                     ...(id === "c-d2" ? { min: -1, beginAtZero: false } : {}) } },
+      onHover: (e, els) => { const i = els.length ? els[0].index + s : null; if (i !== crossIndex) { crossIndex = i; ["c-d1", "c-d2", "c-d3"].forEach(k => k !== id && charts[k] && charts[k].draw()); } },
+    },
+  });
+  ch.$offset = s;
+  ch.canvas.addEventListener("mouseleave", () => { crossIndex = null; ["c-d1", "c-d2", "c-d3"].forEach(k => charts[k] && charts[k].draw()); });
+}
+function renderDrivers() {
+  const s = Math.max(startIndex(D.months, false), 11);
+  const where = state.county === "00" ? "" : ` – ${countyByCode[state.county].short}`;
+  driverChart("c-d1", rolling(monthlyBk(), 12), C.orange, `Byggkonkurser, rullande 12 mån${where}`, v => nf0.format(v), s);
+  driverChart("c-d2", D.national.rate, C.blue, "Styrränta, % (Riksbanken)", v => nf2.format(v), s);
+  driverChart("c-d3", quarterToMonthly(housingSeries()), C.blue, `Påbörjade bostäder, rullande 4 kvartal${where}`, v => nf0.format(v), s);
+}
+tableBuilders.drivers = () => {
+  const s = Math.max(startIndex(D.months, false), 11), r = rolling(monthlyBk(), 12), h = quarterToMonthly(housingSeries());
+  return { columns: ["Månad", "Byggkonkurser, 12 mån", "Styrränta, %", "Påbörjade bostäder, 4 kv"],
+           rows: D.months.slice(s).map((m, i) => [m, nf0.format(r[s + i]), nf2.format(D.national.rate[s + i]), h[s + i] == null ? "" : nf0.format(h[s + i])]).reverse() };
+};
+
+function renderLeadLag() {
+  const L = D.leadLag;
+  upsert("c-leadlag", {
+    type: "bar",
+    data: { labels: L.map(r => r.lag === 0 ? "Samtidigt" : `${r.lag} mån`),
+            datasets: [
+              { label: "Styrräntan höjs", data: L.map(r => r.rate), backgroundColor: C.orange, borderRadius: 4, borderSkipped: "start", barPercentage: 0.8, categoryPercentage: 0.6 },
+              { label: "Påbörjade bostäder ökar", data: L.map(r => r.housing), backgroundColor: C.blue, borderRadius: 4, borderSkipped: "start", barPercentage: 0.8, categoryPercentage: 0.6 },
+            ] },
+    options: {
+      plugins: { tooltip: { ...tooltipStyle, callbacks: { title: it => it[0].label === "Samtidigt" ? "Samma kvartal" : `Konkurser ${it[0].label} senare`, label: it => ` ${it.dataset.label}: r = ${nf2.format(it.parsed.y)}` } } },
+      scales: { x: axisX(), y: { min: -0.8, max: 0.8, grid: { color: ctx => ctx.tick.value === 0 ? "#9AA5B1" : C.hair }, border: { display: false }, ticks: { stepSize: 0.4, callback: v => nf1.format(v) } } },
+    },
+  });
+}
+tableBuilders.leadlag = () => ({ columns: ["Fördröjning", "Styrränta (r)", "Påbörjade bostäder (r)", "Barometer (r)"],
+  rows: D.leadLag.map(r => [`${r.lag} mån`, nf2.format(r.rate), nf2.format(r.housing), nf2.format(r.conf)]) });
+
+// ------------------------------------------------------------ Geografi
+function project(features, w, h, pad = 12) {
+  const k = Math.cos(62 * Math.PI / 180);
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  const each = (geom, fn) => (geom.type === "Polygon" ? [geom.coordinates] : geom.coordinates).forEach(poly => poly.forEach(ring => ring.forEach(fn)));
+  features.forEach(f => each(f.geometry, ([lon, lat]) => { const x = lon * k, y = -lat; minX = Math.min(minX, x); maxX = Math.max(maxX, x); minY = Math.min(minY, y); maxY = Math.max(maxY, y); }));
+  const s = Math.min((w - 2 * pad) / (maxX - minX), (h - 2 * pad) / (maxY - minY));
+  const ox = (w - (maxX - minX) * s) / 2, oy = (h - (maxY - minY) * s) / 2;
+  return f => (f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates)
+    .map(poly => poly.map(ring => "M" + ring.map(([lon, lat]) => `${((lon * k - minX) * s + ox).toFixed(1)},${((-lat - minY) * s + oy).toFixed(1)}`).join("L") + "Z").join("")).join("");
+}
+function mix(a, b, t) { // hex interpolation
+  const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const [x, y] = [p(a), p(b)];
+  return "#" + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join("");
+}
+const RAMP = ["#FDF0E7", "#C2410C"];
+function renderMap() {
+  const svg = document.getElementById("map");
+  const w = svg.clientWidth || 420, h = 560;
+  svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  const path = project(GEO.features, w, h);
+  const vals = {};
+  if (state.mapMetric === "count") countyLast12().forEach(c => vals[c.code] = c.n);
+  else D.countyCrisis.forEach(c => vals[c.code] = (c.crisis / c.before - 1) * 100);
+  const nums = Object.values(vals), lo = state.mapMetric === "count" ? 0 : Math.min(...nums), hi = Math.max(...nums);
+  const scale = v => state.mapMetric === "count" ? Math.sqrt((v - lo) / (hi - lo)) : (v - lo) / (hi - lo);
+  svg.innerHTML = GEO.features.map(f => {
+    const code = f.properties.code, v = vals[code];
+    return `<path d="${path(f)}" fill="${mix(RAMP[0], RAMP[1], scale(v))}" data-code="${code}" class="${code === state.county ? "sel" : ""}" tabindex="0" aria-label="${countyByCode[code].name}"></path>`;
+  }).join("");
+  document.getElementById("map-title").textContent = state.mapMetric === "count" ? "Byggkonkurser per län, senaste 12 mån" : "Ökning under krisen per län, %";
+  document.getElementById("ramp-bar").style.background = `linear-gradient(90deg, ${RAMP[0]}, ${RAMP[1]})`;
+  document.getElementById("ramp-min").textContent = state.mapMetric === "count" ? "0" : pct(lo);
+  document.getElementById("ramp-max").textContent = state.mapMetric === "count" ? nf0.format(hi) : pct(hi);
+  svg.querySelectorAll("path").forEach(p => {
+    const code = p.dataset.code, c = countyByCode[code];
+    const txt = () => state.mapMetric === "count" ? `${nf0.format(vals[code])} byggkonkurser senaste 12 mån` : `${pct(vals[code])} jämfört med 2019–2021`;
+    p.addEventListener("mousemove", e => showTip(e, `<b>${c.name}</b><br>${txt()}`));
+    p.addEventListener("mouseleave", hideTip);
+    p.addEventListener("click", () => setCounty(code === state.county ? "00" : code));
+    p.addEventListener("keydown", e => { if (e.key === "Enter") setCounty(code === state.county ? "00" : code); });
+  });
+}
+function crisisRows() {
+  return D.countyCrisis.map(c => ({ ...countyByCode[c.code], change: (c.crisis / c.before - 1) * 100, before: c.before, crisis: c.crisis })).sort((a, b) => b.change - a.change);
+}
+function renderCrisis() {
+  const rows = crisisRows();
+  const top = rows[0].code;
+  upsert("c-crisis", {
+    type: "bar",
+    data: { labels: rows.map(r => r.short), datasets: [{ data: rows.map(r => r.change),
+      backgroundColor: rows.map(r => (state.county === "00" ? r.code === top : r.code === state.county) ? C.orange : C.grey),
+      borderRadius: 4, borderSkipped: "start", barPercentage: 0.78, categoryPercentage: 0.9 }] },
+    options: {
+      indexAxis: "y",
+      plugins: { tooltip: { ...tooltipStyle, displayColors: false, callbacks: { title: it => rows[it[0].dataIndex].name,
+        label: it => { const r = rows[it.dataIndex]; return [` ${pct(r.change)}`, ` ${nf1.format(r.before)} → ${nf1.format(r.crisis)} konkurser per år`]; } } } },
+      scales: { x: { display: false, beginAtZero: true, grace: "15%" }, y: { grid: { display: false }, border: { display: false }, ticks: { color: C.ink, autoSkip: false, font: { size: 11.5 } } } },
+      onClick: (_, els) => { if (els.length) setCounty(rows[els[0].index].code === state.county ? "00" : rows[els[0].index].code); },
+      onHover: (e, els) => { e.native.target.style.cursor = els.length ? "pointer" : "default"; },
+    },
+    plugins: [{ id: "vals", afterDatasetsDraw(chart) {
+      const { ctx } = chart, meta = chart.getDatasetMeta(0);
+      ctx.save(); ctx.font = "11.5px " + Chart.defaults.font.family; ctx.fillStyle = C.ink; ctx.textBaseline = "middle";
+      meta.data.forEach((bar, i) => ctx.fillText(pct(rows[i].change), bar.x + 6, bar.y)); ctx.restore();
+    } }],
+  });
+}
+tableBuilders.crisis = () => ({ columns: ["Län", "Snitt 2019–2021", "Snitt 2023–2025", "Förändring"],
+  rows: crisisRows().map(r => [r.name, nf1.format(r.before), nf1.format(r.crisis), pct(r.change)]) });
+tableBuilders.map = tableBuilders.countyBars;
+
+function renderMunicipalities() {
+  const q = state.muniQuery.trim().toLowerCase();
+  let rows = D.municipalities.filter(m => (state.county === "00" || m.county === state.county) && (!q || m.name.toLowerCase().includes(q)))
+    .map(m => ({ ...m, change: m.prev12 ? (m.last12 / m.prev12 - 1) * 100 : null, per1000: m.housing12 ? m.last12 / m.housing12 * 1000 : null }));
+  const { key, dir } = state.muniSort;
+  rows.sort((a, b) => key === "name" ? dir * a.name.localeCompare(b.name, "sv") : dir * ((a[key] ?? -1e9) - (b[key] ?? -1e9)));
+  document.getElementById("muni-title").textContent = `Kommuner, senaste 12 mån – ${scopeName()}`;
+  const arrow = k => k === key ? (dir < 0 ? " ▾" : " ▴") : "";
+  const head = `<thead><tr>
+      <th data-sort="name">Kommun${arrow("name")}</th><th data-sort="last12">12 mån${arrow("last12")}</th>
+      <th data-sort="prev12">Året före${arrow("prev12")}</th><th data-sort="change">Förändring${arrow("change")}</th>
+      <th data-sort="per1000" title="Byggkonkurser per 1 000 påbörjade bostäder">Per 1 000 bost.${arrow("per1000")}</th></tr></thead>`;
+  const body = rows.map(m => `<tr class="${m.name === "Nacka" ? "hl" : ""}"><td>${m.name}</td><td>${nf0.format(m.last12)}</td><td>${nf0.format(m.prev12)}</td>
+      <td class="${m.change > 0 ? "pos" : m.change < 0 ? "neg" : ""}">${m.change == null ? "–" : pct(m.change)}</td>
+      <td>${m.per1000 == null || m.housing12 < 20 ? "–" : nf0.format(m.per1000)}</td></tr>`).join("");
+  const table = document.getElementById("muni-table");
+  table.innerHTML = head + `<tbody>${body || '<tr><td colspan="5">Ingen kommun matchar sökningen</td></tr>'}</tbody>`;
+  table.querySelectorAll("th[data-sort]").forEach(th => th.addEventListener("click", () => {
+    const k = th.dataset.sort; state.muniSort = { key: k, dir: state.muniSort.key === k ? -state.muniSort.dir : (k === "name" ? 1 : -1) }; renderMunicipalities();
+  }));
+}
+document.getElementById("muni-search").addEventListener("input", e => { state.muniQuery = e.target.value; renderMunicipalities(); });
+
+// ------------------------------------------------------------ Vem går i konkurs
+function yearSlice() {
+  const yf = yearFrom(), s = D.years.findIndex(y => y >= yf);
+  return { s: Math.max(0, s), years: D.years.slice(Math.max(0, s)) };
+}
+function renderSize() {
+  const { s, years } = yearSlice(), src = D.sizeYearly[state.county];
+  const totals = years.map((_, i) => D.sizeGroups.reduce((a, g) => a + src[g][s + i], 0));
+  document.getElementById("size-legend").innerHTML = D.sizeGroups.map((g, i) => `<span><i style="background:${SIZE_COLORS[i]}"></i>${g}</span>`).join("");
+  upsert("c-size", {
+    type: "bar",
+    data: { labels: years.map(String), datasets: D.sizeGroups.map((g, gi) => ({
+      label: g, data: years.map((_, i) => totals[i] ? src[g][s + i] / totals[i] * 100 : null),
+      backgroundColor: SIZE_COLORS[gi], borderColor: "#fff", borderWidth: { top: 2, bottom: 0, left: 0, right: 0 }, borderSkipped: false,
+      barPercentage: 0.82, categoryPercentage: 0.9 })) },
+    options: {
+      interaction: { mode: "index", intersect: false },
+      plugins: { tooltip: { ...tooltipStyle, itemSort: (a, b) => b.datasetIndex - a.datasetIndex,
+        callbacks: { title: it => `${it[0].label} · ${nf0.format(totals[it[0].dataIndex])} byggkonkurser`, label: it => ` ${it.dataset.label}: ${nf1.format(it.parsed.y)} %` } } },
+      layout: { padding: { top: 20, right: 14 } },
+      scales: { x: { ...axisX(), stacked: true }, y: { stacked: true, max: 100, border: { display: false }, grid: { color: C.hair }, ticks: { callback: v => v + " %", stepSize: 25 } } },
+    },
+    plugins: [{ id: "note2021", afterDatasetsDraw(chart) {
+      const i = chart.data.labels.indexOf("2021"); if (i < 0) return;
+      const x = chart.scales.x.getPixelForValue(i), { ctx, chartArea } = chart;
+      ctx.save(); ctx.fillStyle = C.ink; ctx.font = "600 11px " + Chart.defaults.font.family; ctx.textAlign = "center";
+      ctx.fillText("Ny räknemetod?", x, chartArea.top - 4); ctx.restore();
+    } }],
+  });
+}
+tableBuilders.size = () => {
+  const { s, years } = yearSlice(), src = D.sizeYearly[state.county];
+  return { columns: ["År", ...D.sizeGroups, "Totalt"], rows: years.map((y, i) => [y, ...D.sizeGroups.map(g => nf0.format(src[g][s + i])), nf0.format(D.sizeGroups.reduce((a, g) => a + src[g][s + i], 0))]) };
+};
+function renderAb() {
+  const { s, years } = yearSlice(), src = D.abYearly[state.county];
+  const data = years.map((_, i) => src.total[s + i] ? src.ab[s + i] / src.total[s + i] * 100 : null);
+  upsert("c-ab", {
+    type: "line",
+    data: { labels: years.map(String), datasets: [{ label: "Andel aktiebolag", data, borderColor: C.orange, backgroundColor: C.orange, borderWidth: 2.5, pointRadius: 3, pointHoverRadius: 6, pointBackgroundColor: C.orange, pointBorderColor: "#fff", pointBorderWidth: 2, tension: 0.2 }] },
+    options: {
+      interaction: { mode: "index", intersect: false },
+      plugins: { tooltip: { ...tooltipStyle, displayColors: false, callbacks: { label: it => ` ${nf1.format(it.parsed.y)} % aktiebolag` } },
+                 endLabel: { enabled: true, format: v => nf0.format(v) + " %" } },
+      scales: { x: axisX(), y: { min: 50, max: 100, border: { display: false }, grid: { color: C.hair }, ticks: { callback: v => v + " %", stepSize: 10 } } },
+    },
+  });
+}
+tableBuilders.ab = () => { const { s, years } = yearSlice(), src = D.abYearly[state.county];
+  return { columns: ["År", "Aktiebolag", "Alla", "Andel"], rows: years.map((y, i) => [y, nf0.format(src.ab[s + i]), nf0.format(src.total[s + i]), src.total[s + i] ? nf1.format(src.ab[s + i] / src.total[s + i] * 100) + " %" : "–"]) }; };
+function renderBig() {
+  const { s, years } = yearSlice(), src = D.sizeYearly[state.county]["20+ anställda"].slice(s);
+  upsert("c-big", {
+    type: "bar",
+    data: { labels: years.map(String), datasets: [{ data: src, backgroundColor: C.orange, borderRadius: 4, borderSkipped: "start", barPercentage: 0.75 }] },
+    options: {
+      plugins: { tooltip: { ...tooltipStyle, displayColors: false, callbacks: { label: it => ` ${nf0.format(it.parsed.y)} företag med 20+ anställda` } } },
+      scales: { x: axisX(), y: axisY({ ticks: { maxTicksLimit: 4, callback: v => nf0.format(v) } }) },
+    },
+    plugins: [{ id: "vals", afterDatasetsDraw(chart) {
+      const { ctx } = chart, meta = chart.getDatasetMeta(0), max = Math.max(...src);
+      ctx.save(); ctx.font = "600 11px " + Chart.defaults.font.family; ctx.fillStyle = C.ink; ctx.textAlign = "center";
+      meta.data.forEach((bar, i) => { if (src[i] === max || i === src.length - 1) ctx.fillText(nf0.format(src[i]), bar.x, bar.y - 6); }); ctx.restore();
+    } }],
+  });
+}
+tableBuilders.big = () => { const { s, years } = yearSlice(), src = D.sizeYearly[state.county]["20+ anställda"];
+  return { columns: ["År", "Konkurser, 20+ anställda"], rows: years.map((y, i) => [y, nf0.format(src[s + i])]) }; };
+
+// ------------------------------------------------------------ tooltip for SVG map
+const tip = document.getElementById("tooltip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function hideTip() { tip.style.opacity = 0; }
+
+// ------------------------------------------------------------ wiring
+const select = document.getElementById("county");
+select.innerHTML = `<option value="00">Hela Sverige</option>` + D.counties.map(c => `<option value="${c.code}">${c.name}</option>`).join("");
+select.addEventListener("change", e => setCounty(e.target.value));
+function setCounty(code) { state.county = code; select.value = code; render(); }
+
+document.querySelectorAll("#period button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#period button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  state.from = b.dataset.from; render();
+}));
+document.querySelectorAll("#map-metric button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#map-metric button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  state.mapMetric = b.dataset.metric; renderMap();
+}));
+document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+function showTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === tab));
+  document.querySelectorAll("section.tab").forEach(s => s.classList.toggle("active", s.id === "tab-" + tab));
+  document.getElementById("page-title").textContent = TITLES[tab];
+  history.replaceState(null, "", "#" + tab);
+  render();
+}
+
+function render() {
+  document.getElementById("page-sub").textContent = `Data t.o.m. ${monthLabel(D.meta.lastMonth)} · Byggindustri (SNI 41–43) · ${scopeName()}`;
+  document.getElementById("scope-note").textContent = state.county === "00" ? "" : "Styrränta, barometer och andel av alla konkurser gäller hela Sverige";
+  const t = state.tab;
+  if (t === "oversikt") { renderKpis(); renderTrend(); renderCountyBars(); }
+  if (t === "drivkrafter") { renderDrivers(); renderLeadLag(); }
+  if (t === "geografi") { renderMap(); renderCrisis(); renderMunicipalities(); }
+  if (t === "vem") { renderSize(); renderAb(); renderBig(); }
+  refreshOpenTables();
+}
+document.getElementById("foot-updated").textContent = `Uppdaterad ${D.meta.generated}`;
+document.querySelectorAll(".partial").forEach(el => el.textContent = `${D.meta.lastMonth.slice(0, 4)} = januari–${MONTHS_SV[+D.meta.lastMonth.slice(5, 7) - 1]}`);
+window.addEventListener("resize", () => { if (state.tab === "geografi") renderMap(); });
+
+const start = location.hash.slice(1);
+showTab(TITLES[start] ? start : "oversikt");
+})();
+</script>
+</body>
+</html>
