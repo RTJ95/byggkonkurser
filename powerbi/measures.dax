@@ -1,0 +1,174 @@
+// =====================================================================
+// Byggkonkurser - DAX measures for Power BI
+// Create each measure in the table _Mått: Ny mätning (New measure),
+// paste the code, press Enter. Format hints are in the comments.
+// Requires dim_date to be marked as a date table.
+// =====================================================================
+
+
+// ---------------------------------------------------------------------
+// Helpers
+// ---------------------------------------------------------------------
+
+// Last month with data (national series, not affected by region filters)
+Senaste datamånad =
+CALCULATE (
+    MAX ( fact_construction_monthly[month_date] ),
+    REMOVEFILTERS ( dim_date )
+)
+
+// Text for subtitles, e.g. "Data t.o.m. oktober 2026"
+Datum text =
+"Data t.o.m. " & FORMAT ( [Senaste datamånad], "MMMM yyyy" )
+
+
+// ---------------------------------------------------------------------
+// Construction bankruptcies (follow region, size and legal form filters)
+// ---------------------------------------------------------------------
+
+// Format: whole number
+Byggkonkurser =
+SUM ( fact_bankruptcies[bankruptcies] )
+
+// Rolling 12 months up to the selected month (or the latest month with data).
+// Format: whole number, thousands separator
+Byggkonkurser 12 mån =
+VAR LastDataDate = EOMONTH ( [Senaste datamånad], 0 )
+VAR EndDate = MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate )
+RETURN
+    IF (
+        MIN ( dim_date[date] ) > LastDataDate,
+        BLANK (),
+        CALCULATE (
+            [Byggkonkurser],
+            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+        )
+    )
+
+// Same 12-month window one year earlier. Format: whole number
+Byggkonkurser 12 mån fg år =
+VAR LastDataDate = EOMONTH ( [Senaste datamånad], 0 )
+VAR EndDate = EOMONTH ( MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate ), -12 )
+RETURN
+    IF (
+        MIN ( dim_date[date] ) > LastDataDate,
+        BLANK (),
+        CALCULATE (
+            [Byggkonkurser],
+            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+        )
+    )
+
+// Format: percentage, 1 decimal
+Förändring 12 mån % =
+DIVIDE (
+    [Byggkonkurser 12 mån] - [Byggkonkurser 12 mån fg år],
+    [Byggkonkurser 12 mån fg år]
+)
+
+// Share of each size group, e.g. in a 100 % stacked chart. Format: percentage
+Andel av byggkonkurser % =
+DIVIDE (
+    [Byggkonkurser],
+    CALCULATE ( [Byggkonkurser], REMOVEFILTERS ( dim_size_class ), REMOVEFILTERS ( dim_legal_form ) )
+)
+
+// Format: percentage, 1 decimal
+Andel aktiebolag % =
+DIVIDE (
+    CALCULATE ( [Byggkonkurser], dim_legal_form[legal_form_code] = "a" ),
+    CALCULATE ( [Byggkonkurser], REMOVEFILTERS ( dim_legal_form ) )
+)
+
+
+// ---------------------------------------------------------------------
+// National figures (fact_construction_monthly - not split by region)
+// ---------------------------------------------------------------------
+
+// Construction's share of ALL bankruptcies in Sweden, last 12 months.
+// Format: percentage, 1 decimal
+Andel av alla konkurser % =
+VAR EndDate = MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), EOMONTH ( [Senaste datamånad], 0 ) )
+VAR Window12 = DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+RETURN
+    DIVIDE (
+        CALCULATE ( SUM ( fact_construction_monthly[bankruptcies_construction] ), Window12 ),
+        CALCULATE ( SUM ( fact_construction_monthly[bankruptcies_all] ), Window12 )
+    )
+
+// Policy rate at the end of the latest month in the selection. Format: decimal, 2 decimals
+Styrränta =
+VAR LastMonth = MAX ( fact_construction_monthly[month_date] )
+RETURN
+    CALCULATE (
+        MAX ( fact_construction_monthly[end_policy_rate] ),
+        fact_construction_monthly[month_date] = LastMonth
+    )
+
+// Construction cost index change vs a year earlier. Format: percentage, 1 decimal
+Byggkostnader förändring % =
+VAR LastMonth = MAX ( fact_construction_monthly[month_date] )
+RETURN
+    CALCULATE (
+        MAX ( fact_construction_monthly[cost_index_yoy_pct] ),
+        fact_construction_monthly[month_date] = LastMonth
+    ) / 100
+
+// Konjunkturinstitutet's confidence indicator (100 = normal). Format: decimal, 1 decimal
+Barometer bygg =
+VAR LastMonth = MAX ( fact_construction_monthly[month_date] )
+RETURN
+    CALCULATE (
+        MAX ( fact_construction_monthly[confidence_construction] ),
+        fact_construction_monthly[month_date] = LastMonth
+    )
+
+
+// ---------------------------------------------------------------------
+// Housing starts (follow region filters)
+// ---------------------------------------------------------------------
+
+// Format: whole number, thousands separator
+Påbörjade bostäder =
+SUM ( fact_housing_starts[housing_starts] )
+
+// Rolling 12 months up to the latest quarter with data. Format: whole number
+Påbörjade bostäder 12 mån =
+VAR LastDataDate =
+    EOMONTH ( CALCULATE ( MAX ( fact_housing_starts[quarter_date] ), REMOVEFILTERS ( dim_date ) ), 2 )
+VAR EndDate = MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate )
+RETURN
+    IF (
+        MIN ( dim_date[date] ) > LastDataDate,
+        BLANK (),
+        CALCULATE (
+            [Påbörjade bostäder],
+            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+        )
+    )
+
+// Same window one year earlier. Format: whole number
+Påbörjade bostäder 12 mån fg år =
+VAR LastDataDate =
+    EOMONTH ( CALCULATE ( MAX ( fact_housing_starts[quarter_date] ), REMOVEFILTERS ( dim_date ) ), 2 )
+VAR EndDate = EOMONTH ( MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate ), -12 )
+RETURN
+    IF (
+        MIN ( dim_date[date] ) > LastDataDate,
+        BLANK (),
+        CALCULATE (
+            [Påbörjade bostäder],
+            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+        )
+    )
+
+// Format: percentage, 1 decimal
+Påbörjade bostäder förändring % =
+DIVIDE (
+    [Påbörjade bostäder 12 mån] - [Påbörjade bostäder 12 mån fg år],
+    [Påbörjade bostäder 12 mån fg år]
+)
+
+// Bankruptcies relative to building activity in the region. Format: decimal, 1 decimal
+Konkurser per 1 000 påbörjade bostäder =
+DIVIDE ( [Byggkonkurser 12 mån], [Påbörjade bostäder 12 mån] ) * 1000

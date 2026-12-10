@@ -1,0 +1,73 @@
+table analysis_lead_lag
+	lineageTag: 8752ecd1-2c71-4135-a76d-4d067e917456
+
+	column lag_quarters
+		dataType: int64
+		formatString: 0
+		lineageTag: 727aa1ee-51a7-437b-b18e-378f171d8571
+		summarizeBy: sum
+		sourceColumn: lag_quarters
+
+		annotation SummarizationSetBy = Automatic
+
+	column lag_months
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cb6781b-90c3-49ee-b087-72b0461da3f8
+		summarizeBy: sum
+		sourceColumn: lag_months
+
+		annotation SummarizationSetBy = Automatic
+
+	column n_quarters
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f956343-7c96-4b10-8f6d-055872f314b3
+		summarizeBy: sum
+		sourceColumn: n_quarters
+
+		annotation SummarizationSetBy = Automatic
+
+	column corr_housing_starts_change
+		dataType: double
+		lineageTag: 90f81118-95ff-48f7-a9cb-13903c1d1470
+		summarizeBy: sum
+		sourceColumn: corr_housing_starts_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column corr_policy_rate_change
+		dataType: double
+		lineageTag: cb7dbcf6-e2a7-47df-9258-627784ce2ef2
+		summarizeBy: sum
+		sourceColumn: corr_policy_rate_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column corr_confidence
+		dataType: double
+		lineageTag: edcb3826-e522-46c2-b77a-e5398b47d77d
+		summarizeBy: sum
+		sourceColumn: corr_confidence
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition analysis_lead_lag = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    analysis_lead_lag_Sheet = Källa{[Item="analysis_lead_lag",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(analysis_lead_lag_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"lag_quarters", Int64.Type}, {"lag_months", Int64.Type}, {"n_quarters", Int64.Type}, {"corr_housing_starts_change", type number}, {"corr_policy_rate_change", type number}, {"corr_confidence", type number}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+

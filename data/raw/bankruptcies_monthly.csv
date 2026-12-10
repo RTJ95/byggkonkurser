@@ -1,0 +1,2783 @@
+month_date,industry_code,industry_name,bankruptcies,affected_employees
+2009-01-01,01-03,"Jord-, skogsbruk och fiske",10,11
+2009-01-01,05-39,Tillverkningsindustri m.fl.,49,657
+2009-01-01,41-43,Byggindustri,86,527
+2009-01-01,45,Handel med samt reparation av motorfordon,20,56
+2009-01-01,46,Parti- och provisionshandel utom med motorfordon,53,140
+2009-01-01,47,Detaljhandel utom med motorfordon,91,287
+2009-01-01,49-53,Transport och magasinsering,29,207
+2009-01-01,55,Hotell- och logiverksamhet,5,11
+2009-01-01,56,"Restaurang-, catering och barverksamhet",41,206
+2009-01-01,58-63,Information och kommunikation,26,128
+2009-01-01,64-82,"Finans-, fastighets- och företagstjänster",100,226
+2009-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",29,201
+2009-01-01,bransch_ospecificerad,Bransch ospecificerad,88,0
+2009-02-01,01-03,"Jord-, skogsbruk och fiske",11,38
+2009-02-01,05-39,Tillverkningsindustri m.fl.,60,670
+2009-02-01,41-43,Byggindustri,75,478
+2009-02-01,45,Handel med samt reparation av motorfordon,33,92
+2009-02-01,46,Parti- och provisionshandel utom med motorfordon,54,135
+2009-02-01,47,Detaljhandel utom med motorfordon,88,239
+2009-02-01,49-53,Transport och magasinsering,42,273
+2009-02-01,55,Hotell- och logiverksamhet,3,22
+2009-02-01,56,"Restaurang-, catering och barverksamhet",36,105
+2009-02-01,58-63,Information och kommunikation,26,125
+2009-02-01,64-82,"Finans-, fastighets- och företagstjänster",136,616
+2009-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",29,125
+2009-02-01,bransch_ospecificerad,Bransch ospecificerad,78,0
+2009-03-01,01-03,"Jord-, skogsbruk och fiske",12,10
+2009-03-01,05-39,Tillverkningsindustri m.fl.,78,1268
+2009-03-01,41-43,Byggindustri,111,458
+2009-03-01,45,Handel med samt reparation av motorfordon,23,47
+2009-03-01,46,Parti- och provisionshandel utom med motorfordon,79,128
+2009-03-01,47,Detaljhandel utom med motorfordon,100,292
+2009-03-01,49-53,Transport och magasinsering,47,186
+2009-03-01,55,Hotell- och logiverksamhet,2,1
+2009-03-01,56,"Restaurang-, catering och barverksamhet",32,90
+2009-03-01,58-63,Information och kommunikation,27,38
+2009-03-01,64-82,"Finans-, fastighets- och företagstjänster",141,653
+2009-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",49,219
+2009-03-01,bransch_ospecificerad,Bransch ospecificerad,107,0
+2009-04-01,01-03,"Jord-, skogsbruk och fiske",7,24
+2009-04-01,05-39,Tillverkningsindustri m.fl.,47,390
+2009-04-01,41-43,Byggindustri,94,326
+2009-04-01,45,Handel med samt reparation av motorfordon,26,183
+2009-04-01,46,Parti- och provisionshandel utom med motorfordon,64,133
+2009-04-01,47,Detaljhandel utom med motorfordon,102,608
+2009-04-01,49-53,Transport och magasinsering,43,275
+2009-04-01,55,Hotell- och logiverksamhet,0,0
+2009-04-01,56,"Restaurang-, catering och barverksamhet",35,134
+2009-04-01,58-63,Information och kommunikation,22,25
+2009-04-01,64-82,"Finans-, fastighets- och företagstjänster",124,393
+2009-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",31,94
+2009-04-01,bransch_ospecificerad,Bransch ospecificerad,128,0
+2009-05-01,01-03,"Jord-, skogsbruk och fiske",5,12
+2009-05-01,05-39,Tillverkningsindustri m.fl.,63,884
+2009-05-01,41-43,Byggindustri,74,340
+2009-05-01,45,Handel med samt reparation av motorfordon,21,108
+2009-05-01,46,Parti- och provisionshandel utom med motorfordon,59,187
+2009-05-01,47,Detaljhandel utom med motorfordon,103,363
+2009-05-01,49-53,Transport och magasinsering,31,98
+2009-05-01,55,Hotell- och logiverksamhet,5,20
+2009-05-01,56,"Restaurang-, catering och barverksamhet",34,147
+2009-05-01,58-63,Information och kommunikation,18,27
+2009-05-01,64-82,"Finans-, fastighets- och företagstjänster",124,402
+2009-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",34,302
+2009-05-01,bransch_ospecificerad,Bransch ospecificerad,90,0
+2009-06-01,01-03,"Jord-, skogsbruk och fiske",3,5
+2009-06-01,05-39,Tillverkningsindustri m.fl.,65,587
+2009-06-01,41-43,Byggindustri,90,411
+2009-06-01,45,Handel med samt reparation av motorfordon,23,37
+2009-06-01,46,Parti- och provisionshandel utom med motorfordon,78,234
+2009-06-01,47,Detaljhandel utom med motorfordon,83,324
+2009-06-01,49-53,Transport och magasinsering,26,207
+2009-06-01,55,Hotell- och logiverksamhet,1,0
+2009-06-01,56,"Restaurang-, catering och barverksamhet",37,120
+2009-06-01,58-63,Information och kommunikation,39,213
+2009-06-01,64-82,"Finans-, fastighets- och företagstjänster",127,553
+2009-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",34,148
+2009-06-01,bransch_ospecificerad,Bransch ospecificerad,115,0
+2009-07-01,01-03,"Jord-, skogsbruk och fiske",7,100
+2009-07-01,05-39,Tillverkningsindustri m.fl.,42,490
+2009-07-01,41-43,Byggindustri,61,134
+2009-07-01,45,Handel med samt reparation av motorfordon,15,17
+2009-07-01,46,Parti- och provisionshandel utom med motorfordon,43,152
+2009-07-01,47,Detaljhandel utom med motorfordon,62,434
+2009-07-01,49-53,Transport och magasinsering,32,144
+2009-07-01,55,Hotell- och logiverksamhet,1,0
+2009-07-01,56,"Restaurang-, catering och barverksamhet",27,89
+2009-07-01,58-63,Information och kommunikation,25,73
+2009-07-01,64-82,"Finans-, fastighets- och företagstjänster",105,328
+2009-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,98
+2009-07-01,bransch_ospecificerad,Bransch ospecificerad,80,0
+2009-08-01,01-03,"Jord-, skogsbruk och fiske",5,3
+2009-08-01,05-39,Tillverkningsindustri m.fl.,46,634
+2009-08-01,41-43,Byggindustri,63,343
+2009-08-01,45,Handel med samt reparation av motorfordon,14,18
+2009-08-01,46,Parti- och provisionshandel utom med motorfordon,35,147
+2009-08-01,47,Detaljhandel utom med motorfordon,53,128
+2009-08-01,49-53,Transport och magasinsering,20,111
+2009-08-01,55,Hotell- och logiverksamhet,4,19
+2009-08-01,56,"Restaurang-, catering och barverksamhet",24,103
+2009-08-01,58-63,Information och kommunikation,17,225
+2009-08-01,64-82,"Finans-, fastighets- och företagstjänster",80,462
+2009-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",24,175
+2009-08-01,bransch_ospecificerad,Bransch ospecificerad,70,0
+2009-09-01,01-03,"Jord-, skogsbruk och fiske",9,67
+2009-09-01,05-39,Tillverkningsindustri m.fl.,48,384
+2009-09-01,41-43,Byggindustri,72,321
+2009-09-01,45,Handel med samt reparation av motorfordon,22,59
+2009-09-01,46,Parti- och provisionshandel utom med motorfordon,36,98
+2009-09-01,47,Detaljhandel utom med motorfordon,63,154
+2009-09-01,49-53,Transport och magasinsering,21,64
+2009-09-01,55,Hotell- och logiverksamhet,7,47
+2009-09-01,56,"Restaurang-, catering och barverksamhet",22,72
+2009-09-01,58-63,Information och kommunikation,18,108
+2009-09-01,64-82,"Finans-, fastighets- och företagstjänster",89,1089
+2009-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",27,72
+2009-09-01,bransch_ospecificerad,Bransch ospecificerad,62,0
+2009-10-01,01-03,"Jord-, skogsbruk och fiske",8,28
+2009-10-01,05-39,Tillverkningsindustri m.fl.,51,245
+2009-10-01,41-43,Byggindustri,80,437
+2009-10-01,45,Handel med samt reparation av motorfordon,18,52
+2009-10-01,46,Parti- och provisionshandel utom med motorfordon,48,78
+2009-10-01,47,Detaljhandel utom med motorfordon,64,223
+2009-10-01,49-53,Transport och magasinsering,29,119
+2009-10-01,55,Hotell- och logiverksamhet,6,36
+2009-10-01,56,"Restaurang-, catering och barverksamhet",41,147
+2009-10-01,58-63,Information och kommunikation,22,13
+2009-10-01,64-82,"Finans-, fastighets- och företagstjänster",108,199
+2009-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",29,83
+2009-10-01,bransch_ospecificerad,Bransch ospecificerad,104,0
+2009-11-01,01-03,"Jord-, skogsbruk och fiske",7,7
+2009-11-01,05-39,Tillverkningsindustri m.fl.,54,525
+2009-11-01,41-43,Byggindustri,98,246
+2009-11-01,45,Handel med samt reparation av motorfordon,25,68
+2009-11-01,46,Parti- och provisionshandel utom med motorfordon,55,92
+2009-11-01,47,Detaljhandel utom med motorfordon,59,107
+2009-11-01,49-53,Transport och magasinsering,29,189
+2009-11-01,55,Hotell- och logiverksamhet,4,16
+2009-11-01,56,"Restaurang-, catering och barverksamhet",44,114
+2009-11-01,58-63,Information och kommunikation,25,32
+2009-11-01,64-82,"Finans-, fastighets- och företagstjänster",140,473
+2009-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",23,91
+2009-11-01,bransch_ospecificerad,Bransch ospecificerad,108,0
+2009-12-01,01-03,"Jord-, skogsbruk och fiske",2,2
+2009-12-01,05-39,Tillverkningsindustri m.fl.,37,88
+2009-12-01,41-43,Byggindustri,82,179
+2009-12-01,45,Handel med samt reparation av motorfordon,19,45
+2009-12-01,46,Parti- och provisionshandel utom med motorfordon,49,79
+2009-12-01,47,Detaljhandel utom med motorfordon,59,126
+2009-12-01,49-53,Transport och magasinsering,22,127
+2009-12-01,55,Hotell- och logiverksamhet,2,1
+2009-12-01,56,"Restaurang-, catering och barverksamhet",51,194
+2009-12-01,58-63,Information och kommunikation,20,68
+2009-12-01,64-82,"Finans-, fastighets- och företagstjänster",106,271
+2009-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",35,54
+2009-12-01,bransch_ospecificerad,Bransch ospecificerad,183,0
+2010-01-01,01-03,"Jord-, skogsbruk och fiske",14,63
+2010-01-01,05-39,Tillverkningsindustri m.fl.,39,431
+2010-01-01,41-43,Byggindustri,76,679
+2010-01-01,45,Handel med samt reparation av motorfordon,27,60
+2010-01-01,46,Parti- och provisionshandel utom med motorfordon,46,115
+2010-01-01,47,Detaljhandel utom med motorfordon,61,243
+2010-01-01,49-53,Transport och magasinsering,20,153
+2010-01-01,55,Hotell- och logiverksamhet,7,30
+2010-01-01,56,"Restaurang-, catering och barverksamhet",50,180
+2010-01-01,58-63,Information och kommunikation,20,44
+2010-01-01,64-82,"Finans-, fastighets- och företagstjänster",84,194
+2010-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",27,167
+2010-01-01,bransch_ospecificerad,Bransch ospecificerad,81,0
+2010-02-01,01-03,"Jord-, skogsbruk och fiske",8,17
+2010-02-01,05-39,Tillverkningsindustri m.fl.,49,576
+2010-02-01,41-43,Byggindustri,64,259
+2010-02-01,45,Handel med samt reparation av motorfordon,14,19
+2010-02-01,46,Parti- och provisionshandel utom med motorfordon,42,136
+2010-02-01,47,Detaljhandel utom med motorfordon,62,126
+2010-02-01,49-53,Transport och magasinsering,43,236
+2010-02-01,55,Hotell- och logiverksamhet,4,36
+2010-02-01,56,"Restaurang-, catering och barverksamhet",36,157
+2010-02-01,58-63,Information och kommunikation,26,34
+2010-02-01,64-82,"Finans-, fastighets- och företagstjänster",101,369
+2010-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",17,76
+2010-02-01,bransch_ospecificerad,Bransch ospecificerad,68,0
+2010-03-01,01-03,"Jord-, skogsbruk och fiske",10,24
+2010-03-01,05-39,Tillverkningsindustri m.fl.,54,591
+2010-03-01,41-43,Byggindustri,95,263
+2010-03-01,45,Handel med samt reparation av motorfordon,16,32
+2010-03-01,46,Parti- och provisionshandel utom med motorfordon,55,224
+2010-03-01,47,Detaljhandel utom med motorfordon,87,268
+2010-03-01,49-53,Transport och magasinsering,35,159
+2010-03-01,55,Hotell- och logiverksamhet,8,10
+2010-03-01,56,"Restaurang-, catering och barverksamhet",40,123
+2010-03-01,58-63,Information och kommunikation,24,29
+2010-03-01,64-82,"Finans-, fastighets- och företagstjänster",129,252
+2010-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",31,110
+2010-03-01,bransch_ospecificerad,Bransch ospecificerad,111,0
+2010-04-01,01-03,"Jord-, skogsbruk och fiske",8,3
+2010-04-01,05-39,Tillverkningsindustri m.fl.,41,247
+2010-04-01,41-43,Byggindustri,90,371
+2010-04-01,45,Handel med samt reparation av motorfordon,19,24
+2010-04-01,46,Parti- och provisionshandel utom med motorfordon,39,47
+2010-04-01,47,Detaljhandel utom med motorfordon,55,73
+2010-04-01,49-53,Transport och magasinsering,35,136
+2010-04-01,55,Hotell- och logiverksamhet,4,51
+2010-04-01,56,"Restaurang-, catering och barverksamhet",37,84
+2010-04-01,58-63,Information och kommunikation,25,33
+2010-04-01,64-82,"Finans-, fastighets- och företagstjänster",120,256
+2010-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,122
+2010-04-01,bransch_ospecificerad,Bransch ospecificerad,89,0
+2010-05-01,01-03,"Jord-, skogsbruk och fiske",15,9
+2010-05-01,05-39,Tillverkningsindustri m.fl.,44,310
+2010-05-01,41-43,Byggindustri,88,387
+2010-05-01,45,Handel med samt reparation av motorfordon,18,18
+2010-05-01,46,Parti- och provisionshandel utom med motorfordon,35,52
+2010-05-01,47,Detaljhandel utom med motorfordon,71,172
+2010-05-01,49-53,Transport och magasinsering,41,180
+2010-05-01,55,Hotell- och logiverksamhet,2,3
+2010-05-01,56,"Restaurang-, catering och barverksamhet",45,177
+2010-05-01,58-63,Information och kommunikation,34,51
+2010-05-01,64-82,"Finans-, fastighets- och företagstjänster",144,333
+2010-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,79
+2010-05-01,bransch_ospecificerad,Bransch ospecificerad,128,0
+2010-06-01,01-03,"Jord-, skogsbruk och fiske",9,20
+2010-06-01,05-39,Tillverkningsindustri m.fl.,52,154
+2010-06-01,41-43,Byggindustri,85,278
+2010-06-01,45,Handel med samt reparation av motorfordon,32,50
+2010-06-01,46,Parti- och provisionshandel utom med motorfordon,40,57
+2010-06-01,47,Detaljhandel utom med motorfordon,66,177
+2010-06-01,49-53,Transport och magasinsering,40,254
+2010-06-01,55,Hotell- och logiverksamhet,5,30
+2010-06-01,56,"Restaurang-, catering och barverksamhet",48,168
+2010-06-01,58-63,Information och kommunikation,31,81
+2010-06-01,64-82,"Finans-, fastighets- och företagstjänster",134,317
+2010-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",37,75
+2010-06-01,bransch_ospecificerad,Bransch ospecificerad,131,0
+2010-07-01,01-03,"Jord-, skogsbruk och fiske",8,22
+2010-07-01,05-39,Tillverkningsindustri m.fl.,37,217
+2010-07-01,41-43,Byggindustri,71,193
+2010-07-01,45,Handel med samt reparation av motorfordon,10,28
+2010-07-01,46,Parti- och provisionshandel utom med motorfordon,41,81
+2010-07-01,47,Detaljhandel utom med motorfordon,56,161
+2010-07-01,49-53,Transport och magasinsering,30,67
+2010-07-01,55,Hotell- och logiverksamhet,2,8
+2010-07-01,56,"Restaurang-, catering och barverksamhet",22,98
+2010-07-01,58-63,Information och kommunikation,27,74
+2010-07-01,64-82,"Finans-, fastighets- och företagstjänster",114,464
+2010-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",26,78
+2010-07-01,bransch_ospecificerad,Bransch ospecificerad,59,0
+2010-08-01,01-03,"Jord-, skogsbruk och fiske",10,5
+2010-08-01,05-39,Tillverkningsindustri m.fl.,15,72
+2010-08-01,41-43,Byggindustri,77,343
+2010-08-01,45,Handel med samt reparation av motorfordon,12,7
+2010-08-01,46,Parti- och provisionshandel utom med motorfordon,32,62
+2010-08-01,47,Detaljhandel utom med motorfordon,55,106
+2010-08-01,49-53,Transport och magasinsering,14,107
+2010-08-01,55,Hotell- och logiverksamhet,2,0
+2010-08-01,56,"Restaurang-, catering och barverksamhet",34,169
+2010-08-01,58-63,Information och kommunikation,11,3
+2010-08-01,64-82,"Finans-, fastighets- och företagstjänster",63,75
+2010-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",28,69
+2010-08-01,bransch_ospecificerad,Bransch ospecificerad,50,0
+2010-09-01,01-03,"Jord-, skogsbruk och fiske",11,15
+2010-09-01,05-39,Tillverkningsindustri m.fl.,50,670
+2010-09-01,41-43,Byggindustri,74,280
+2010-09-01,45,Handel med samt reparation av motorfordon,11,32
+2010-09-01,46,Parti- och provisionshandel utom med motorfordon,37,102
+2010-09-01,47,Detaljhandel utom med motorfordon,55,142
+2010-09-01,49-53,Transport och magasinsering,15,41
+2010-09-01,55,Hotell- och logiverksamhet,4,3
+2010-09-01,56,"Restaurang-, catering och barverksamhet",33,126
+2010-09-01,58-63,Information och kommunikation,25,74
+2010-09-01,64-82,"Finans-, fastighets- och företagstjänster",115,207
+2010-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,161
+2010-09-01,bransch_ospecificerad,Bransch ospecificerad,93,0
+2010-10-01,01-03,"Jord-, skogsbruk och fiske",6,8
+2010-10-01,05-39,Tillverkningsindustri m.fl.,48,458
+2010-10-01,41-43,Byggindustri,108,370
+2010-10-01,45,Handel med samt reparation av motorfordon,11,11
+2010-10-01,46,Parti- och provisionshandel utom med motorfordon,54,141
+2010-10-01,47,Detaljhandel utom med motorfordon,72,173
+2010-10-01,49-53,Transport och magasinsering,25,69
+2010-10-01,55,Hotell- och logiverksamhet,4,10
+2010-10-01,56,"Restaurang-, catering och barverksamhet",38,130
+2010-10-01,58-63,Information och kommunikation,31,88
+2010-10-01,64-82,"Finans-, fastighets- och företagstjänster",131,325
+2010-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,91
+2010-10-01,bransch_ospecificerad,Bransch ospecificerad,86,0
+2010-11-01,01-03,"Jord-, skogsbruk och fiske",19,18
+2010-11-01,05-39,Tillverkningsindustri m.fl.,53,519
+2010-11-01,41-43,Byggindustri,122,374
+2010-11-01,45,Handel med samt reparation av motorfordon,31,55
+2010-11-01,46,Parti- och provisionshandel utom med motorfordon,55,124
+2010-11-01,47,Detaljhandel utom med motorfordon,64,112
+2010-11-01,49-53,Transport och magasinsering,31,402
+2010-11-01,55,Hotell- och logiverksamhet,8,18
+2010-11-01,56,"Restaurang-, catering och barverksamhet",44,85
+2010-11-01,58-63,Information och kommunikation,15,13
+2010-11-01,64-82,"Finans-, fastighets- och företagstjänster",121,245
+2010-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,109
+2010-11-01,bransch_ospecificerad,Bransch ospecificerad,103,2
+2010-12-01,01-03,"Jord-, skogsbruk och fiske",7,12
+2010-12-01,05-39,Tillverkningsindustri m.fl.,39,364
+2010-12-01,41-43,Byggindustri,89,267
+2010-12-01,45,Handel med samt reparation av motorfordon,20,30
+2010-12-01,46,Parti- och provisionshandel utom med motorfordon,46,246
+2010-12-01,47,Detaljhandel utom med motorfordon,54,43
+2010-12-01,49-53,Transport och magasinsering,24,38
+2010-12-01,55,Hotell- och logiverksamhet,4,4
+2010-12-01,56,"Restaurang-, catering och barverksamhet",33,69
+2010-12-01,58-63,Information och kommunikation,20,36
+2010-12-01,64-82,"Finans-, fastighets- och företagstjänster",118,327
+2010-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,70
+2010-12-01,bransch_ospecificerad,Bransch ospecificerad,153,0
+2011-01-01,01-03,"Jord-, skogsbruk och fiske",7,7
+2011-01-01,05-39,Tillverkningsindustri m.fl.,36,247
+2011-01-01,41-43,Byggindustri,99,333
+2011-01-01,45,Handel med samt reparation av motorfordon,15,35
+2011-01-01,46,Parti- och provisionshandel utom med motorfordon,31,83
+2011-01-01,47,Detaljhandel utom med motorfordon,77,205
+2011-01-01,49-53,Transport och magasinsering,20,68
+2011-01-01,55,Hotell- och logiverksamhet,4,9
+2011-01-01,56,"Restaurang-, catering och barverksamhet",40,158
+2011-01-01,58-63,Information och kommunikation,15,28
+2011-01-01,64-82,"Finans-, fastighets- och företagstjänster",91,319
+2011-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,70
+2011-01-01,bransch_ospecificerad,Bransch ospecificerad,105,0
+2011-02-01,01-03,"Jord-, skogsbruk och fiske",6,7
+2011-02-01,05-39,Tillverkningsindustri m.fl.,48,408
+2011-02-01,41-43,Byggindustri,73,196
+2011-02-01,45,Handel med samt reparation av motorfordon,18,27
+2011-02-01,46,Parti- och provisionshandel utom med motorfordon,38,87
+2011-02-01,47,Detaljhandel utom med motorfordon,71,265
+2011-02-01,49-53,Transport och magasinsering,23,53
+2011-02-01,55,Hotell- och logiverksamhet,8,23
+2011-02-01,56,"Restaurang-, catering och barverksamhet",40,176
+2011-02-01,58-63,Information och kommunikation,18,10
+2011-02-01,64-82,"Finans-, fastighets- och företagstjänster",96,228
+2011-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,162
+2011-02-01,bransch_ospecificerad,Bransch ospecificerad,93,2
+2011-03-01,01-03,"Jord-, skogsbruk och fiske",10,14
+2011-03-01,05-39,Tillverkningsindustri m.fl.,46,304
+2011-03-01,41-43,Byggindustri,113,337
+2011-03-01,45,Handel med samt reparation av motorfordon,24,15
+2011-03-01,46,Parti- och provisionshandel utom med motorfordon,53,142
+2011-03-01,47,Detaljhandel utom med motorfordon,75,138
+2011-03-01,49-53,Transport och magasinsering,27,96
+2011-03-01,55,Hotell- och logiverksamhet,6,21
+2011-03-01,56,"Restaurang-, catering och barverksamhet",32,78
+2011-03-01,58-63,Information och kommunikation,31,91
+2011-03-01,64-82,"Finans-, fastighets- och företagstjänster",116,325
+2011-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,76
+2011-03-01,bransch_ospecificerad,Bransch ospecificerad,127,0
+2011-04-01,01-03,"Jord-, skogsbruk och fiske",7,10
+2011-04-01,05-39,Tillverkningsindustri m.fl.,39,317
+2011-04-01,41-43,Byggindustri,90,259
+2011-04-01,45,Handel med samt reparation av motorfordon,13,16
+2011-04-01,46,Parti- och provisionshandel utom med motorfordon,29,31
+2011-04-01,47,Detaljhandel utom med motorfordon,62,155
+2011-04-01,49-53,Transport och magasinsering,30,82
+2011-04-01,55,Hotell- och logiverksamhet,3,1
+2011-04-01,56,"Restaurang-, catering och barverksamhet",31,98
+2011-04-01,58-63,Information och kommunikation,27,69
+2011-04-01,64-82,"Finans-, fastighets- och företagstjänster",102,282
+2011-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",36,55
+2011-04-01,bransch_ospecificerad,Bransch ospecificerad,97,0
+2011-05-01,01-03,"Jord-, skogsbruk och fiske",8,68
+2011-05-01,05-39,Tillverkningsindustri m.fl.,40,261
+2011-05-01,41-43,Byggindustri,78,197
+2011-05-01,45,Handel med samt reparation av motorfordon,28,18
+2011-05-01,46,Parti- och provisionshandel utom med motorfordon,54,97
+2011-05-01,47,Detaljhandel utom med motorfordon,80,151
+2011-05-01,49-53,Transport och magasinsering,35,118
+2011-05-01,55,Hotell- och logiverksamhet,5,9
+2011-05-01,56,"Restaurang-, catering och barverksamhet",56,215
+2011-05-01,58-63,Information och kommunikation,31,49
+2011-05-01,64-82,"Finans-, fastighets- och företagstjänster",147,400
+2011-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",34,279
+2011-05-01,bransch_ospecificerad,Bransch ospecificerad,119,0
+2011-06-01,01-03,"Jord-, skogsbruk och fiske",10,9
+2011-06-01,05-39,Tillverkningsindustri m.fl.,29,109
+2011-06-01,41-43,Byggindustri,99,355
+2011-06-01,45,Handel med samt reparation av motorfordon,19,19
+2011-06-01,46,Parti- och provisionshandel utom med motorfordon,43,86
+2011-06-01,47,Detaljhandel utom med motorfordon,65,186
+2011-06-01,49-53,Transport och magasinsering,28,210
+2011-06-01,55,Hotell- och logiverksamhet,4,8
+2011-06-01,56,"Restaurang-, catering och barverksamhet",40,145
+2011-06-01,58-63,Information och kommunikation,20,27
+2011-06-01,64-82,"Finans-, fastighets- och företagstjänster",110,126
+2011-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",43,62
+2011-06-01,bransch_ospecificerad,Bransch ospecificerad,76,0
+2011-07-01,01-03,"Jord-, skogsbruk och fiske",7,18
+2011-07-01,05-39,Tillverkningsindustri m.fl.,33,214
+2011-07-01,41-43,Byggindustri,65,148
+2011-07-01,45,Handel med samt reparation av motorfordon,16,38
+2011-07-01,46,Parti- och provisionshandel utom med motorfordon,29,55
+2011-07-01,47,Detaljhandel utom med motorfordon,48,1084
+2011-07-01,49-53,Transport och magasinsering,21,147
+2011-07-01,55,Hotell- och logiverksamhet,1,2
+2011-07-01,56,"Restaurang-, catering och barverksamhet",27,141
+2011-07-01,58-63,Information och kommunikation,19,51
+2011-07-01,64-82,"Finans-, fastighets- och företagstjänster",107,94
+2011-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",28,158
+2011-07-01,bransch_ospecificerad,Bransch ospecificerad,54,0
+2011-08-01,01-03,"Jord-, skogsbruk och fiske",14,17
+2011-08-01,05-39,Tillverkningsindustri m.fl.,32,399
+2011-08-01,41-43,Byggindustri,60,243
+2011-08-01,45,Handel med samt reparation av motorfordon,10,16
+2011-08-01,46,Parti- och provisionshandel utom med motorfordon,40,68
+2011-08-01,47,Detaljhandel utom med motorfordon,55,134
+2011-08-01,49-53,Transport och magasinsering,22,99
+2011-08-01,55,Hotell- och logiverksamhet,2,0
+2011-08-01,56,"Restaurang-, catering och barverksamhet",30,70
+2011-08-01,58-63,Information och kommunikation,21,52
+2011-08-01,64-82,"Finans-, fastighets- och företagstjänster",73,224
+2011-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",29,57
+2011-08-01,bransch_ospecificerad,Bransch ospecificerad,47,0
+2011-09-01,01-03,"Jord-, skogsbruk och fiske",8,31
+2011-09-01,05-39,Tillverkningsindustri m.fl.,31,149
+2011-09-01,41-43,Byggindustri,81,293
+2011-09-01,45,Handel med samt reparation av motorfordon,14,19
+2011-09-01,46,Parti- och provisionshandel utom med motorfordon,29,90
+2011-09-01,47,Detaljhandel utom med motorfordon,62,157
+2011-09-01,49-53,Transport och magasinsering,20,160
+2011-09-01,55,Hotell- och logiverksamhet,7,20
+2011-09-01,56,"Restaurang-, catering och barverksamhet",34,96
+2011-09-01,58-63,Information och kommunikation,18,32
+2011-09-01,64-82,"Finans-, fastighets- och företagstjänster",91,266
+2011-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",27,68
+2011-09-01,bransch_ospecificerad,Bransch ospecificerad,52,0
+2011-10-01,01-03,"Jord-, skogsbruk och fiske",6,7
+2011-10-01,05-39,Tillverkningsindustri m.fl.,49,350
+2011-10-01,41-43,Byggindustri,89,378
+2011-10-01,45,Handel med samt reparation av motorfordon,12,25
+2011-10-01,46,Parti- och provisionshandel utom med motorfordon,45,119
+2011-10-01,47,Detaljhandel utom med motorfordon,70,195
+2011-10-01,49-53,Transport och magasinsering,38,134
+2011-10-01,55,Hotell- och logiverksamhet,5,8
+2011-10-01,56,"Restaurang-, catering och barverksamhet",46,126
+2011-10-01,58-63,Information och kommunikation,19,52
+2011-10-01,64-82,"Finans-, fastighets- och företagstjänster",140,282
+2011-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,145
+2011-10-01,bransch_ospecificerad,Bransch ospecificerad,53,0
+2011-11-01,01-03,"Jord-, skogsbruk och fiske",17,19
+2011-11-01,05-39,Tillverkningsindustri m.fl.,39,287
+2011-11-01,41-43,Byggindustri,102,194
+2011-11-01,45,Handel med samt reparation av motorfordon,22,54
+2011-11-01,46,Parti- och provisionshandel utom med motorfordon,65,90
+2011-11-01,47,Detaljhandel utom med motorfordon,79,238
+2011-11-01,49-53,Transport och magasinsering,27,111
+2011-11-01,55,Hotell- och logiverksamhet,6,36
+2011-11-01,56,"Restaurang-, catering och barverksamhet",46,196
+2011-11-01,58-63,Information och kommunikation,20,31
+2011-11-01,64-82,"Finans-, fastighets- och företagstjänster",125,527
+2011-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,66
+2011-11-01,bransch_ospecificerad,Bransch ospecificerad,79,0
+2011-12-01,01-03,"Jord-, skogsbruk och fiske",9,0
+2011-12-01,05-39,Tillverkningsindustri m.fl.,39,3979
+2011-12-01,41-43,Byggindustri,113,438
+2011-12-01,45,Handel med samt reparation av motorfordon,19,29
+2011-12-01,46,Parti- och provisionshandel utom med motorfordon,61,83
+2011-12-01,47,Detaljhandel utom med motorfordon,78,238
+2011-12-01,49-53,Transport och magasinsering,31,125
+2011-12-01,55,Hotell- och logiverksamhet,4,26
+2011-12-01,56,"Restaurang-, catering och barverksamhet",34,86
+2011-12-01,58-63,Information och kommunikation,18,23
+2011-12-01,64-82,"Finans-, fastighets- och företagstjänster",115,638
+2011-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,114
+2011-12-01,bransch_ospecificerad,Bransch ospecificerad,59,0
+2012-01-01,01-03,"Jord-, skogsbruk och fiske",9,10
+2012-01-01,05-39,Tillverkningsindustri m.fl.,34,216
+2012-01-01,41-43,Byggindustri,76,136
+2012-01-01,45,Handel med samt reparation av motorfordon,17,47
+2012-01-01,46,Parti- och provisionshandel utom med motorfordon,37,98
+2012-01-01,47,Detaljhandel utom med motorfordon,85,204
+2012-01-01,49-53,Transport och magasinsering,27,238
+2012-01-01,55,Hotell- och logiverksamhet,3,19
+2012-01-01,56,"Restaurang-, catering och barverksamhet",37,118
+2012-01-01,58-63,Information och kommunikation,18,15
+2012-01-01,64-82,"Finans-, fastighets- och företagstjänster",90,234
+2012-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,352
+2012-01-01,bransch_ospecificerad,Bransch ospecificerad,157,0
+2012-02-01,01-03,"Jord-, skogsbruk och fiske",8,11
+2012-02-01,05-39,Tillverkningsindustri m.fl.,39,457
+2012-02-01,41-43,Byggindustri,105,462
+2012-02-01,45,Handel med samt reparation av motorfordon,26,51
+2012-02-01,46,Parti- och provisionshandel utom med motorfordon,46,83
+2012-02-01,47,Detaljhandel utom med motorfordon,73,191
+2012-02-01,49-53,Transport och magasinsering,26,128
+2012-02-01,55,Hotell- och logiverksamhet,6,28
+2012-02-01,56,"Restaurang-, catering och barverksamhet",34,136
+2012-02-01,58-63,Information och kommunikation,13,45
+2012-02-01,64-82,"Finans-, fastighets- och företagstjänster",118,445
+2012-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",31,48
+2012-02-01,bransch_ospecificerad,Bransch ospecificerad,98,0
+2012-03-01,01-03,"Jord-, skogsbruk och fiske",7,8
+2012-03-01,05-39,Tillverkningsindustri m.fl.,31,167
+2012-03-01,41-43,Byggindustri,94,453
+2012-03-01,45,Handel med samt reparation av motorfordon,23,70
+2012-03-01,46,Parti- och provisionshandel utom med motorfordon,45,110
+2012-03-01,47,Detaljhandel utom med motorfordon,66,137
+2012-03-01,49-53,Transport och magasinsering,39,338
+2012-03-01,55,Hotell- och logiverksamhet,4,14
+2012-03-01,56,"Restaurang-, catering och barverksamhet",41,134
+2012-03-01,58-63,Information och kommunikation,22,21
+2012-03-01,64-82,"Finans-, fastighets- och företagstjänster",113,239
+2012-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",39,554
+2012-03-01,bransch_ospecificerad,Bransch ospecificerad,86,0
+2012-04-01,01-03,"Jord-, skogsbruk och fiske",9,14
+2012-04-01,05-39,Tillverkningsindustri m.fl.,31,100
+2012-04-01,41-43,Byggindustri,102,268
+2012-04-01,45,Handel med samt reparation av motorfordon,19,33
+2012-04-01,46,Parti- och provisionshandel utom med motorfordon,47,63
+2012-04-01,47,Detaljhandel utom med motorfordon,65,250
+2012-04-01,49-53,Transport och magasinsering,29,126
+2012-04-01,55,Hotell- och logiverksamhet,4,4
+2012-04-01,56,"Restaurang-, catering och barverksamhet",38,147
+2012-04-01,58-63,Information och kommunikation,17,45
+2012-04-01,64-82,"Finans-, fastighets- och företagstjänster",97,164
+2012-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",25,125
+2012-04-01,bransch_ospecificerad,Bransch ospecificerad,114,0
+2012-05-01,01-03,"Jord-, skogsbruk och fiske",7,11
+2012-05-01,05-39,Tillverkningsindustri m.fl.,46,397
+2012-05-01,41-43,Byggindustri,125,409
+2012-05-01,45,Handel med samt reparation av motorfordon,17,26
+2012-05-01,46,Parti- och provisionshandel utom med motorfordon,48,137
+2012-05-01,47,Detaljhandel utom med motorfordon,83,334
+2012-05-01,49-53,Transport och magasinsering,40,564
+2012-05-01,55,Hotell- och logiverksamhet,7,20
+2012-05-01,56,"Restaurang-, catering och barverksamhet",37,103
+2012-05-01,58-63,Information och kommunikation,30,44
+2012-05-01,64-82,"Finans-, fastighets- och företagstjänster",134,706
+2012-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",43,87
+2012-05-01,bransch_ospecificerad,Bransch ospecificerad,123,0
+2012-06-01,01-03,"Jord-, skogsbruk och fiske",6,7
+2012-06-01,05-39,Tillverkningsindustri m.fl.,40,306
+2012-06-01,41-43,Byggindustri,95,437
+2012-06-01,45,Handel med samt reparation av motorfordon,25,36
+2012-06-01,46,Parti- och provisionshandel utom med motorfordon,50,461
+2012-06-01,47,Detaljhandel utom med motorfordon,75,236
+2012-06-01,49-53,Transport och magasinsering,18,53
+2012-06-01,55,Hotell- och logiverksamhet,4,7
+2012-06-01,56,"Restaurang-, catering och barverksamhet",45,77
+2012-06-01,58-63,Information och kommunikation,23,10
+2012-06-01,64-82,"Finans-, fastighets- och företagstjänster",134,337
+2012-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",38,150
+2012-06-01,bransch_ospecificerad,Bransch ospecificerad,111,0
+2012-07-01,01-03,"Jord-, skogsbruk och fiske",6,4
+2012-07-01,05-39,Tillverkningsindustri m.fl.,42,630
+2012-07-01,41-43,Byggindustri,82,285
+2012-07-01,45,Handel med samt reparation av motorfordon,15,186
+2012-07-01,46,Parti- och provisionshandel utom med motorfordon,42,139
+2012-07-01,47,Detaljhandel utom med motorfordon,65,138
+2012-07-01,49-53,Transport och magasinsering,28,126
+2012-07-01,55,Hotell- och logiverksamhet,1,2
+2012-07-01,56,"Restaurang-, catering och barverksamhet",28,104
+2012-07-01,58-63,Information och kommunikation,20,91
+2012-07-01,64-82,"Finans-, fastighets- och företagstjänster",110,309
+2012-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,134
+2012-07-01,bransch_ospecificerad,Bransch ospecificerad,58,1
+2012-08-01,01-03,"Jord-, skogsbruk och fiske",9,12
+2012-08-01,05-39,Tillverkningsindustri m.fl.,49,646
+2012-08-01,41-43,Byggindustri,88,329
+2012-08-01,45,Handel med samt reparation av motorfordon,13,17
+2012-08-01,46,Parti- och provisionshandel utom med motorfordon,43,110
+2012-08-01,47,Detaljhandel utom med motorfordon,70,196
+2012-08-01,49-53,Transport och magasinsering,31,152
+2012-08-01,55,Hotell- och logiverksamhet,2,3
+2012-08-01,56,"Restaurang-, catering och barverksamhet",28,102
+2012-08-01,58-63,Information och kommunikation,19,20
+2012-08-01,64-82,"Finans-, fastighets- och företagstjänster",93,257
+2012-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",25,40
+2012-08-01,bransch_ospecificerad,Bransch ospecificerad,36,0
+2012-09-01,01-03,"Jord-, skogsbruk och fiske",8,26
+2012-09-01,05-39,Tillverkningsindustri m.fl.,35,233
+2012-09-01,41-43,Byggindustri,95,545
+2012-09-01,45,Handel med samt reparation av motorfordon,13,15
+2012-09-01,46,Parti- och provisionshandel utom med motorfordon,46,104
+2012-09-01,47,Detaljhandel utom med motorfordon,73,1369
+2012-09-01,49-53,Transport och magasinsering,33,306
+2012-09-01,55,Hotell- och logiverksamhet,3,6
+2012-09-01,56,"Restaurang-, catering och barverksamhet",34,147
+2012-09-01,58-63,Information och kommunikation,17,31
+2012-09-01,64-82,"Finans-, fastighets- och företagstjänster",112,1017
+2012-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",35,82
+2012-09-01,bransch_ospecificerad,Bransch ospecificerad,66,0
+2012-10-01,01-03,"Jord-, skogsbruk och fiske",12,14
+2012-10-01,05-39,Tillverkningsindustri m.fl.,53,335
+2012-10-01,41-43,Byggindustri,111,281
+2012-10-01,45,Handel med samt reparation av motorfordon,14,24
+2012-10-01,46,Parti- och provisionshandel utom med motorfordon,45,105
+2012-10-01,47,Detaljhandel utom med motorfordon,73,182
+2012-10-01,49-53,Transport och magasinsering,37,145
+2012-10-01,55,Hotell- och logiverksamhet,5,12
+2012-10-01,56,"Restaurang-, catering och barverksamhet",29,70
+2012-10-01,58-63,Information och kommunikation,26,49
+2012-10-01,64-82,"Finans-, fastighets- och företagstjänster",136,368
+2012-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",46,135
+2012-10-01,bransch_ospecificerad,Bransch ospecificerad,100,1
+2012-11-01,01-03,"Jord-, skogsbruk och fiske",12,30
+2012-11-01,05-39,Tillverkningsindustri m.fl.,45,249
+2012-11-01,41-43,Byggindustri,133,540
+2012-11-01,45,Handel med samt reparation av motorfordon,20,46
+2012-11-01,46,Parti- och provisionshandel utom med motorfordon,57,103
+2012-11-01,47,Detaljhandel utom med motorfordon,84,283
+2012-11-01,49-53,Transport och magasinsering,34,211
+2012-11-01,55,Hotell- och logiverksamhet,5,5
+2012-11-01,56,"Restaurang-, catering och barverksamhet",36,86
+2012-11-01,58-63,Information och kommunikation,33,80
+2012-11-01,64-82,"Finans-, fastighets- och företagstjänster",136,558
+2012-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",49,402
+2012-11-01,bransch_ospecificerad,Bransch ospecificerad,80,0
+2012-12-01,01-03,"Jord-, skogsbruk och fiske",11,10
+2012-12-01,05-39,Tillverkningsindustri m.fl.,45,487
+2012-12-01,41-43,Byggindustri,96,502
+2012-12-01,45,Handel med samt reparation av motorfordon,20,17
+2012-12-01,46,Parti- och provisionshandel utom med motorfordon,45,89
+2012-12-01,47,Detaljhandel utom med motorfordon,56,132
+2012-12-01,49-53,Transport och magasinsering,26,129
+2012-12-01,55,Hotell- och logiverksamhet,3,10
+2012-12-01,56,"Restaurang-, catering och barverksamhet",29,98
+2012-12-01,58-63,Information och kommunikation,22,49
+2012-12-01,64-82,"Finans-, fastighets- och företagstjänster",129,343
+2012-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,59
+2012-12-01,bransch_ospecificerad,Bransch ospecificerad,66,0
+2013-01-01,01-03,"Jord-, skogsbruk och fiske",3,5
+2013-01-01,05-39,Tillverkningsindustri m.fl.,41,192
+2013-01-01,41-43,Byggindustri,115,498
+2013-01-01,45,Handel med samt reparation av motorfordon,13,19
+2013-01-01,46,Parti- och provisionshandel utom med motorfordon,57,117
+2013-01-01,47,Detaljhandel utom med motorfordon,101,323
+2013-01-01,49-53,Transport och magasinsering,44,260
+2013-01-01,55,Hotell- och logiverksamhet,4,17
+2013-01-01,56,"Restaurang-, catering och barverksamhet",30,114
+2013-01-01,58-63,Information och kommunikation,14,9
+2013-01-01,64-82,"Finans-, fastighets- och företagstjänster",123,435
+2013-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,200
+2013-01-01,bransch_ospecificerad,Bransch ospecificerad,131,0
+2013-02-01,01-03,"Jord-, skogsbruk och fiske",6,7
+2013-02-01,05-39,Tillverkningsindustri m.fl.,45,428
+2013-02-01,41-43,Byggindustri,139,499
+2013-02-01,45,Handel med samt reparation av motorfordon,18,16
+2013-02-01,46,Parti- och provisionshandel utom med motorfordon,59,254
+2013-02-01,47,Detaljhandel utom med motorfordon,99,273
+2013-02-01,49-53,Transport och magasinsering,37,153
+2013-02-01,55,Hotell- och logiverksamhet,0,0
+2013-02-01,56,"Restaurang-, catering och barverksamhet",41,141
+2013-02-01,58-63,Information och kommunikation,30,46
+2013-02-01,64-82,"Finans-, fastighets- och företagstjänster",128,296
+2013-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,142
+2013-02-01,bransch_ospecificerad,Bransch ospecificerad,68,0
+2013-03-01,01-03,"Jord-, skogsbruk och fiske",10,31
+2013-03-01,05-39,Tillverkningsindustri m.fl.,35,508
+2013-03-01,41-43,Byggindustri,133,340
+2013-03-01,45,Handel med samt reparation av motorfordon,19,54
+2013-03-01,46,Parti- och provisionshandel utom med motorfordon,47,135
+2013-03-01,47,Detaljhandel utom med motorfordon,72,229
+2013-03-01,49-53,Transport och magasinsering,32,84
+2013-03-01,55,Hotell- och logiverksamhet,5,11
+2013-03-01,56,"Restaurang-, catering och barverksamhet",27,113
+2013-03-01,58-63,Information och kommunikation,29,62
+2013-03-01,64-82,"Finans-, fastighets- och företagstjänster",143,367
+2013-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",39,86
+2013-03-01,bransch_ospecificerad,Bransch ospecificerad,64,0
+2013-04-01,01-03,"Jord-, skogsbruk och fiske",15,42
+2013-04-01,05-39,Tillverkningsindustri m.fl.,50,517
+2013-04-01,41-43,Byggindustri,124,372
+2013-04-01,45,Handel med samt reparation av motorfordon,23,34
+2013-04-01,46,Parti- och provisionshandel utom med motorfordon,61,133
+2013-04-01,47,Detaljhandel utom med motorfordon,82,179
+2013-04-01,49-53,Transport och magasinsering,29,70
+2013-04-01,55,Hotell- och logiverksamhet,6,51
+2013-04-01,56,"Restaurang-, catering och barverksamhet",38,77
+2013-04-01,58-63,Information och kommunikation,34,73
+2013-04-01,64-82,"Finans-, fastighets- och företagstjänster",128,285
+2013-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",56,351
+2013-04-01,bransch_ospecificerad,Bransch ospecificerad,70,0
+2013-05-01,01-03,"Jord-, skogsbruk och fiske",10,19
+2013-05-01,05-39,Tillverkningsindustri m.fl.,44,242
+2013-05-01,41-43,Byggindustri,109,378
+2013-05-01,45,Handel med samt reparation av motorfordon,28,34
+2013-05-01,46,Parti- och provisionshandel utom med motorfordon,62,104
+2013-05-01,47,Detaljhandel utom med motorfordon,96,246
+2013-05-01,49-53,Transport och magasinsering,45,505
+2013-05-01,55,Hotell- och logiverksamhet,3,11
+2013-05-01,56,"Restaurang-, catering och barverksamhet",48,145
+2013-05-01,58-63,Information och kommunikation,34,92
+2013-05-01,64-82,"Finans-, fastighets- och företagstjänster",166,519
+2013-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",49,102
+2013-05-01,bransch_ospecificerad,Bransch ospecificerad,80,6
+2013-06-01,01-03,"Jord-, skogsbruk och fiske",17,20
+2013-06-01,05-39,Tillverkningsindustri m.fl.,55,318
+2013-06-01,41-43,Byggindustri,93,224
+2013-06-01,45,Handel med samt reparation av motorfordon,23,20
+2013-06-01,46,Parti- och provisionshandel utom med motorfordon,51,90
+2013-06-01,47,Detaljhandel utom med motorfordon,81,291
+2013-06-01,49-53,Transport och magasinsering,42,317
+2013-06-01,55,Hotell- och logiverksamhet,4,49
+2013-06-01,56,"Restaurang-, catering och barverksamhet",39,118
+2013-06-01,58-63,Information och kommunikation,27,94
+2013-06-01,64-82,"Finans-, fastighets- och företagstjänster",163,489
+2013-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",54,2040
+2013-06-01,bransch_ospecificerad,Bransch ospecificerad,56,0
+2013-07-01,01-03,"Jord-, skogsbruk och fiske",7,12
+2013-07-01,05-39,Tillverkningsindustri m.fl.,29,341
+2013-07-01,41-43,Byggindustri,88,387
+2013-07-01,45,Handel med samt reparation av motorfordon,20,36
+2013-07-01,46,Parti- och provisionshandel utom med motorfordon,39,140
+2013-07-01,47,Detaljhandel utom med motorfordon,55,125
+2013-07-01,49-53,Transport och magasinsering,28,201
+2013-07-01,55,Hotell- och logiverksamhet,6,25
+2013-07-01,56,"Restaurang-, catering och barverksamhet",34,97
+2013-07-01,58-63,Information och kommunikation,24,61
+2013-07-01,64-82,"Finans-, fastighets- och företagstjänster",106,297
+2013-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,75
+2013-07-01,bransch_ospecificerad,Bransch ospecificerad,39,0
+2013-08-01,01-03,"Jord-, skogsbruk och fiske",12,32
+2013-08-01,05-39,Tillverkningsindustri m.fl.,41,622
+2013-08-01,41-43,Byggindustri,63,300
+2013-08-01,45,Handel med samt reparation av motorfordon,23,41
+2013-08-01,46,Parti- och provisionshandel utom med motorfordon,42,123
+2013-08-01,47,Detaljhandel utom med motorfordon,56,317
+2013-08-01,49-53,Transport och magasinsering,23,146
+2013-08-01,55,Hotell- och logiverksamhet,7,10
+2013-08-01,56,"Restaurang-, catering och barverksamhet",21,90
+2013-08-01,58-63,Information och kommunikation,19,47
+2013-08-01,64-82,"Finans-, fastighets- och företagstjänster",105,331
+2013-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",28,141
+2013-08-01,bransch_ospecificerad,Bransch ospecificerad,27,0
+2013-09-01,01-03,"Jord-, skogsbruk och fiske",11,17
+2013-09-01,05-39,Tillverkningsindustri m.fl.,39,269
+2013-09-01,41-43,Byggindustri,93,333
+2013-09-01,45,Handel med samt reparation av motorfordon,20,58
+2013-09-01,46,Parti- och provisionshandel utom med motorfordon,41,143
+2013-09-01,47,Detaljhandel utom med motorfordon,70,363
+2013-09-01,49-53,Transport och magasinsering,23,109
+2013-09-01,55,Hotell- och logiverksamhet,5,17
+2013-09-01,56,"Restaurang-, catering och barverksamhet",27,64
+2013-09-01,58-63,Information och kommunikation,19,37
+2013-09-01,64-82,"Finans-, fastighets- och företagstjänster",92,279
+2013-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",43,48
+2013-09-01,bransch_ospecificerad,Bransch ospecificerad,40,0
+2013-10-01,01-03,"Jord-, skogsbruk och fiske",8,12
+2013-10-01,05-39,Tillverkningsindustri m.fl.,38,278
+2013-10-01,41-43,Byggindustri,122,381
+2013-10-01,45,Handel med samt reparation av motorfordon,18,36
+2013-10-01,46,Parti- och provisionshandel utom med motorfordon,52,90
+2013-10-01,47,Detaljhandel utom med motorfordon,67,83
+2013-10-01,49-53,Transport och magasinsering,20,130
+2013-10-01,55,Hotell- och logiverksamhet,3,2
+2013-10-01,56,"Restaurang-, catering och barverksamhet",45,115
+2013-10-01,58-63,Information och kommunikation,16,18
+2013-10-01,64-82,"Finans-, fastighets- och företagstjänster",132,613
+2013-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",55,124
+2013-10-01,bransch_ospecificerad,Bransch ospecificerad,55,0
+2013-11-01,01-03,"Jord-, skogsbruk och fiske",20,42
+2013-11-01,05-39,Tillverkningsindustri m.fl.,41,105
+2013-11-01,41-43,Byggindustri,104,246
+2013-11-01,45,Handel med samt reparation av motorfordon,19,26
+2013-11-01,46,Parti- och provisionshandel utom med motorfordon,57,126
+2013-11-01,47,Detaljhandel utom med motorfordon,97,212
+2013-11-01,49-53,Transport och magasinsering,35,183
+2013-11-01,55,Hotell- och logiverksamhet,3,19
+2013-11-01,56,"Restaurang-, catering och barverksamhet",45,119
+2013-11-01,58-63,Information och kommunikation,25,48
+2013-11-01,64-82,"Finans-, fastighets- och företagstjänster",151,376
+2013-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,99
+2013-11-01,bransch_ospecificerad,Bransch ospecificerad,59,0
+2013-12-01,01-03,"Jord-, skogsbruk och fiske",7,7
+2013-12-01,05-39,Tillverkningsindustri m.fl.,39,289
+2013-12-01,41-43,Byggindustri,94,241
+2013-12-01,45,Handel med samt reparation av motorfordon,23,32
+2013-12-01,46,Parti- och provisionshandel utom med motorfordon,58,112
+2013-12-01,47,Detaljhandel utom med motorfordon,62,86
+2013-12-01,49-53,Transport och magasinsering,36,193
+2013-12-01,55,Hotell- och logiverksamhet,3,15
+2013-12-01,56,"Restaurang-, catering och barverksamhet",41,93
+2013-12-01,58-63,Information och kommunikation,28,56
+2013-12-01,64-82,"Finans-, fastighets- och företagstjänster",112,264
+2013-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",32,82
+2013-12-01,bransch_ospecificerad,Bransch ospecificerad,66,0
+2014-01-01,01-03,"Jord-, skogsbruk och fiske",11,20
+2014-01-01,05-39,Tillverkningsindustri m.fl.,38,179
+2014-01-01,41-43,Byggindustri,123,554
+2014-01-01,45,Handel med samt reparation av motorfordon,19,26
+2014-01-01,46,Parti- och provisionshandel utom med motorfordon,49,127
+2014-01-01,47,Detaljhandel utom med motorfordon,53,143
+2014-01-01,49-53,Transport och magasinsering,27,77
+2014-01-01,55,Hotell- och logiverksamhet,5,51
+2014-01-01,56,"Restaurang-, catering och barverksamhet",36,89
+2014-01-01,58-63,Information och kommunikation,19,10
+2014-01-01,64-82,"Finans-, fastighets- och företagstjänster",119,256
+2014-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",37,256
+2014-01-01,bransch_ospecificerad,Bransch ospecificerad,59,0
+2014-02-01,01-03,"Jord-, skogsbruk och fiske",8,12
+2014-02-01,05-39,Tillverkningsindustri m.fl.,46,231
+2014-02-01,41-43,Byggindustri,102,397
+2014-02-01,45,Handel med samt reparation av motorfordon,17,18
+2014-02-01,46,Parti- och provisionshandel utom med motorfordon,59,122
+2014-02-01,47,Detaljhandel utom med motorfordon,92,367
+2014-02-01,49-53,Transport och magasinsering,32,96
+2014-02-01,55,Hotell- och logiverksamhet,5,37
+2014-02-01,56,"Restaurang-, catering och barverksamhet",33,125
+2014-02-01,58-63,Information och kommunikation,16,31
+2014-02-01,64-82,"Finans-, fastighets- och företagstjänster",106,408
+2014-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,163
+2014-02-01,bransch_ospecificerad,Bransch ospecificerad,54,0
+2014-03-01,01-03,"Jord-, skogsbruk och fiske",6,4
+2014-03-01,05-39,Tillverkningsindustri m.fl.,31,217
+2014-03-01,41-43,Byggindustri,119,337
+2014-03-01,45,Handel med samt reparation av motorfordon,18,16
+2014-03-01,46,Parti- och provisionshandel utom med motorfordon,42,80
+2014-03-01,47,Detaljhandel utom med motorfordon,73,226
+2014-03-01,49-53,Transport och magasinsering,25,138
+2014-03-01,55,Hotell- och logiverksamhet,3,22
+2014-03-01,56,"Restaurang-, catering och barverksamhet",20,41
+2014-03-01,58-63,Information och kommunikation,25,17
+2014-03-01,64-82,"Finans-, fastighets- och företagstjänster",117,415
+2014-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",37,53
+2014-03-01,bransch_ospecificerad,Bransch ospecificerad,66,3
+2014-04-01,01-03,"Jord-, skogsbruk och fiske",11,14
+2014-04-01,05-39,Tillverkningsindustri m.fl.,40,213
+2014-04-01,41-43,Byggindustri,101,264
+2014-04-01,45,Handel med samt reparation av motorfordon,19,21
+2014-04-01,46,Parti- och provisionshandel utom med motorfordon,54,102
+2014-04-01,47,Detaljhandel utom med motorfordon,65,195
+2014-04-01,49-53,Transport och magasinsering,28,91
+2014-04-01,55,Hotell- och logiverksamhet,5,10
+2014-04-01,56,"Restaurang-, catering och barverksamhet",50,171
+2014-04-01,58-63,Information och kommunikation,20,81
+2014-04-01,64-82,"Finans-, fastighets- och företagstjänster",148,403
+2014-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",36,126
+2014-04-01,bransch_ospecificerad,Bransch ospecificerad,62,0
+2014-05-01,01-03,"Jord-, skogsbruk och fiske",8,20
+2014-05-01,05-39,Tillverkningsindustri m.fl.,44,400
+2014-05-01,41-43,Byggindustri,126,301
+2014-05-01,45,Handel med samt reparation av motorfordon,26,47
+2014-05-01,46,Parti- och provisionshandel utom med motorfordon,58,114
+2014-05-01,47,Detaljhandel utom med motorfordon,63,84
+2014-05-01,49-53,Transport och magasinsering,35,145
+2014-05-01,55,Hotell- och logiverksamhet,2,0
+2014-05-01,56,"Restaurang-, catering och barverksamhet",35,111
+2014-05-01,58-63,Information och kommunikation,18,31
+2014-05-01,64-82,"Finans-, fastighets- och företagstjänster",135,302
+2014-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",47,217
+2014-05-01,bransch_ospecificerad,Bransch ospecificerad,74,0
+2014-06-01,01-03,"Jord-, skogsbruk och fiske",9,4
+2014-06-01,05-39,Tillverkningsindustri m.fl.,45,291
+2014-06-01,41-43,Byggindustri,106,263
+2014-06-01,45,Handel med samt reparation av motorfordon,24,17
+2014-06-01,46,Parti- och provisionshandel utom med motorfordon,59,79
+2014-06-01,47,Detaljhandel utom med motorfordon,70,180
+2014-06-01,49-53,Transport och magasinsering,31,140
+2014-06-01,55,Hotell- och logiverksamhet,2,2
+2014-06-01,56,"Restaurang-, catering och barverksamhet",39,106
+2014-06-01,58-63,Information och kommunikation,32,39
+2014-06-01,64-82,"Finans-, fastighets- och företagstjänster",146,267
+2014-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",71,202
+2014-06-01,bransch_ospecificerad,Bransch ospecificerad,87,0
+2014-07-01,01-03,"Jord-, skogsbruk och fiske",9,13
+2014-07-01,05-39,Tillverkningsindustri m.fl.,38,287
+2014-07-01,41-43,Byggindustri,90,299
+2014-07-01,45,Handel med samt reparation av motorfordon,13,40
+2014-07-01,46,Parti- och provisionshandel utom med motorfordon,32,57
+2014-07-01,47,Detaljhandel utom med motorfordon,51,83
+2014-07-01,49-53,Transport och magasinsering,24,96
+2014-07-01,55,Hotell- och logiverksamhet,2,19
+2014-07-01,56,"Restaurang-, catering och barverksamhet",36,113
+2014-07-01,58-63,Information och kommunikation,14,98
+2014-07-01,64-82,"Finans-, fastighets- och företagstjänster",114,325
+2014-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",55,158
+2014-07-01,bransch_ospecificerad,Bransch ospecificerad,44,0
+2014-08-01,01-03,"Jord-, skogsbruk och fiske",5,3
+2014-08-01,05-39,Tillverkningsindustri m.fl.,34,251
+2014-08-01,41-43,Byggindustri,72,242
+2014-08-01,45,Handel med samt reparation av motorfordon,11,10
+2014-08-01,46,Parti- och provisionshandel utom med motorfordon,31,95
+2014-08-01,47,Detaljhandel utom med motorfordon,50,109
+2014-08-01,49-53,Transport och magasinsering,14,94
+2014-08-01,55,Hotell- och logiverksamhet,3,6
+2014-08-01,56,"Restaurang-, catering och barverksamhet",34,91
+2014-08-01,58-63,Information och kommunikation,17,57
+2014-08-01,64-82,"Finans-, fastighets- och företagstjänster",75,199
+2014-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",32,157
+2014-08-01,bransch_ospecificerad,Bransch ospecificerad,24,0
+2014-09-01,01-03,"Jord-, skogsbruk och fiske",12,10
+2014-09-01,05-39,Tillverkningsindustri m.fl.,42,109
+2014-09-01,41-43,Byggindustri,78,269
+2014-09-01,45,Handel med samt reparation av motorfordon,23,16
+2014-09-01,46,Parti- och provisionshandel utom med motorfordon,28,87
+2014-09-01,47,Detaljhandel utom med motorfordon,48,125
+2014-09-01,49-53,Transport och magasinsering,25,153
+2014-09-01,55,Hotell- och logiverksamhet,3,15
+2014-09-01,56,"Restaurang-, catering och barverksamhet",36,140
+2014-09-01,58-63,Information och kommunikation,21,89
+2014-09-01,64-82,"Finans-, fastighets- och företagstjänster",91,165
+2014-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,74
+2014-09-01,bransch_ospecificerad,Bransch ospecificerad,39,0
+2014-10-01,01-03,"Jord-, skogsbruk och fiske",5,3
+2014-10-01,05-39,Tillverkningsindustri m.fl.,35,115
+2014-10-01,41-43,Byggindustri,120,290
+2014-10-01,45,Handel med samt reparation av motorfordon,29,23
+2014-10-01,46,Parti- och provisionshandel utom med motorfordon,52,77
+2014-10-01,47,Detaljhandel utom med motorfordon,64,102
+2014-10-01,49-53,Transport och magasinsering,36,142
+2014-10-01,55,Hotell- och logiverksamhet,5,15
+2014-10-01,56,"Restaurang-, catering och barverksamhet",47,166
+2014-10-01,58-63,Information och kommunikation,26,62
+2014-10-01,64-82,"Finans-, fastighets- och företagstjänster",148,212
+2014-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",39,82
+2014-10-01,bransch_ospecificerad,Bransch ospecificerad,80,0
+2014-11-01,01-03,"Jord-, skogsbruk och fiske",10,13
+2014-11-01,05-39,Tillverkningsindustri m.fl.,26,94
+2014-11-01,41-43,Byggindustri,122,460
+2014-11-01,45,Handel med samt reparation av motorfordon,30,55
+2014-11-01,46,Parti- och provisionshandel utom med motorfordon,58,88
+2014-11-01,47,Detaljhandel utom med motorfordon,80,188
+2014-11-01,49-53,Transport och magasinsering,30,165
+2014-11-01,55,Hotell- och logiverksamhet,6,15
+2014-11-01,56,"Restaurang-, catering och barverksamhet",46,226
+2014-11-01,58-63,Information och kommunikation,22,29
+2014-11-01,64-82,"Finans-, fastighets- och företagstjänster",130,251
+2014-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,72
+2014-11-01,bransch_ospecificerad,Bransch ospecificerad,40,0
+2014-12-01,01-03,"Jord-, skogsbruk och fiske",9,23
+2014-12-01,05-39,Tillverkningsindustri m.fl.,42,426
+2014-12-01,41-43,Byggindustri,100,390
+2014-12-01,45,Handel med samt reparation av motorfordon,23,25
+2014-12-01,46,Parti- och provisionshandel utom med motorfordon,54,39
+2014-12-01,47,Detaljhandel utom med motorfordon,65,159
+2014-12-01,49-53,Transport och magasinsering,29,88
+2014-12-01,55,Hotell- och logiverksamhet,4,14
+2014-12-01,56,"Restaurang-, catering och barverksamhet",40,107
+2014-12-01,58-63,Information och kommunikation,28,28
+2014-12-01,64-82,"Finans-, fastighets- och företagstjänster",133,172
+2014-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,67
+2014-12-01,bransch_ospecificerad,Bransch ospecificerad,30,0
+2015-01-01,01-03,"Jord-, skogsbruk och fiske",8,11
+2015-01-01,05-39,Tillverkningsindustri m.fl.,26,104
+2015-01-01,41-43,Byggindustri,82,196
+2015-01-01,45,Handel med samt reparation av motorfordon,20,46
+2015-01-01,46,Parti- och provisionshandel utom med motorfordon,32,90
+2015-01-01,47,Detaljhandel utom med motorfordon,59,213
+2015-01-01,49-53,Transport och magasinsering,26,219
+2015-01-01,55,Hotell- och logiverksamhet,5,13
+2015-01-01,56,"Restaurang-, catering och barverksamhet",35,167
+2015-01-01,58-63,Information och kommunikation,28,58
+2015-01-01,64-82,"Finans-, fastighets- och företagstjänster",89,244
+2015-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",26,37
+2015-01-01,bransch_ospecificerad,Bransch ospecificerad,11,0
+2015-02-01,01-03,"Jord-, skogsbruk och fiske",11,4
+2015-02-01,05-39,Tillverkningsindustri m.fl.,37,145
+2015-02-01,41-43,Byggindustri,97,311
+2015-02-01,45,Handel med samt reparation av motorfordon,24,26
+2015-02-01,46,Parti- och provisionshandel utom med motorfordon,52,95
+2015-02-01,47,Detaljhandel utom med motorfordon,65,197
+2015-02-01,49-53,Transport och magasinsering,33,79
+2015-02-01,55,Hotell- och logiverksamhet,4,12
+2015-02-01,56,"Restaurang-, catering och barverksamhet",43,88
+2015-02-01,58-63,Information och kommunikation,25,72
+2015-02-01,64-82,"Finans-, fastighets- och företagstjänster",109,134
+2015-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",29,60
+2015-02-01,bransch_ospecificerad,Bransch ospecificerad,34,0
+2015-03-01,01-03,"Jord-, skogsbruk och fiske",9,6
+2015-03-01,05-39,Tillverkningsindustri m.fl.,37,316
+2015-03-01,41-43,Byggindustri,115,294
+2015-03-01,45,Handel med samt reparation av motorfordon,29,127
+2015-03-01,46,Parti- och provisionshandel utom med motorfordon,43,72
+2015-03-01,47,Detaljhandel utom med motorfordon,70,124
+2015-03-01,49-53,Transport och magasinsering,35,134
+2015-03-01,55,Hotell- och logiverksamhet,3,9
+2015-03-01,56,"Restaurang-, catering och barverksamhet",32,108
+2015-03-01,58-63,Information och kommunikation,30,74
+2015-03-01,64-82,"Finans-, fastighets- och företagstjänster",134,258
+2015-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,73
+2015-03-01,bransch_ospecificerad,Bransch ospecificerad,26,3
+2015-04-01,01-03,"Jord-, skogsbruk och fiske",13,8
+2015-04-01,05-39,Tillverkningsindustri m.fl.,37,236
+2015-04-01,41-43,Byggindustri,85,233
+2015-04-01,45,Handel med samt reparation av motorfordon,22,18
+2015-04-01,46,Parti- och provisionshandel utom med motorfordon,52,67
+2015-04-01,47,Detaljhandel utom med motorfordon,64,106
+2015-04-01,49-53,Transport och magasinsering,30,98
+2015-04-01,55,Hotell- och logiverksamhet,5,27
+2015-04-01,56,"Restaurang-, catering och barverksamhet",34,138
+2015-04-01,58-63,Information och kommunikation,30,35
+2015-04-01,64-82,"Finans-, fastighets- och företagstjänster",136,212
+2015-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",36,87
+2015-04-01,bransch_ospecificerad,Bransch ospecificerad,47,10
+2015-05-01,01-03,"Jord-, skogsbruk och fiske",4,17
+2015-05-01,05-39,Tillverkningsindustri m.fl.,42,165
+2015-05-01,41-43,Byggindustri,101,221
+2015-05-01,45,Handel med samt reparation av motorfordon,20,20
+2015-05-01,46,Parti- och provisionshandel utom med motorfordon,61,129
+2015-05-01,47,Detaljhandel utom med motorfordon,69,115
+2015-05-01,49-53,Transport och magasinsering,34,123
+2015-05-01,55,Hotell- och logiverksamhet,2,0
+2015-05-01,56,"Restaurang-, catering och barverksamhet",45,123
+2015-05-01,58-63,Information och kommunikation,22,10
+2015-05-01,64-82,"Finans-, fastighets- och företagstjänster",137,414
+2015-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,105
+2015-05-01,bransch_ospecificerad,Bransch ospecificerad,74,0
+2015-06-01,01-03,"Jord-, skogsbruk och fiske",10,14
+2015-06-01,05-39,Tillverkningsindustri m.fl.,38,228
+2015-06-01,41-43,Byggindustri,121,280
+2015-06-01,45,Handel med samt reparation av motorfordon,26,31
+2015-06-01,46,Parti- och provisionshandel utom med motorfordon,57,139
+2015-06-01,47,Detaljhandel utom med motorfordon,84,565
+2015-06-01,49-53,Transport och magasinsering,41,118
+2015-06-01,55,Hotell- och logiverksamhet,9,2
+2015-06-01,56,"Restaurang-, catering och barverksamhet",53,190
+2015-06-01,58-63,Information och kommunikation,24,20
+2015-06-01,64-82,"Finans-, fastighets- och företagstjänster",132,138
+2015-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",48,146
+2015-06-01,bransch_ospecificerad,Bransch ospecificerad,62,0
+2015-07-01,01-03,"Jord-, skogsbruk och fiske",5,12
+2015-07-01,05-39,Tillverkningsindustri m.fl.,30,236
+2015-07-01,41-43,Byggindustri,47,140
+2015-07-01,45,Handel med samt reparation av motorfordon,16,24
+2015-07-01,46,Parti- och provisionshandel utom med motorfordon,38,111
+2015-07-01,47,Detaljhandel utom med motorfordon,43,106
+2015-07-01,49-53,Transport och magasinsering,20,44
+2015-07-01,55,Hotell- och logiverksamhet,3,18
+2015-07-01,56,"Restaurang-, catering och barverksamhet",39,152
+2015-07-01,58-63,Information och kommunikation,16,32
+2015-07-01,64-82,"Finans-, fastighets- och företagstjänster",83,215
+2015-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",35,47
+2015-07-01,bransch_ospecificerad,Bransch ospecificerad,28,0
+2015-08-01,01-03,"Jord-, skogsbruk och fiske",8,5
+2015-08-01,05-39,Tillverkningsindustri m.fl.,29,197
+2015-08-01,41-43,Byggindustri,65,336
+2015-08-01,45,Handel med samt reparation av motorfordon,10,20
+2015-08-01,46,Parti- och provisionshandel utom med motorfordon,27,50
+2015-08-01,47,Detaljhandel utom med motorfordon,55,72
+2015-08-01,49-53,Transport och magasinsering,22,104
+2015-08-01,55,Hotell- och logiverksamhet,1,1
+2015-08-01,56,"Restaurang-, catering och barverksamhet",18,77
+2015-08-01,58-63,Information och kommunikation,18,76
+2015-08-01,64-82,"Finans-, fastighets- och företagstjänster",65,205
+2015-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,117
+2015-08-01,bransch_ospecificerad,Bransch ospecificerad,25,0
+2015-09-01,01-03,"Jord-, skogsbruk och fiske",9,13
+2015-09-01,05-39,Tillverkningsindustri m.fl.,36,97
+2015-09-01,41-43,Byggindustri,83,296
+2015-09-01,45,Handel med samt reparation av motorfordon,18,30
+2015-09-01,46,Parti- och provisionshandel utom med motorfordon,26,20
+2015-09-01,47,Detaljhandel utom med motorfordon,53,131
+2015-09-01,49-53,Transport och magasinsering,13,69
+2015-09-01,55,Hotell- och logiverksamhet,6,34
+2015-09-01,56,"Restaurang-, catering och barverksamhet",27,40
+2015-09-01,58-63,Information och kommunikation,15,25
+2015-09-01,64-82,"Finans-, fastighets- och företagstjänster",93,256
+2015-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",22,135
+2015-09-01,bransch_ospecificerad,Bransch ospecificerad,25,6
+2015-10-01,01-03,"Jord-, skogsbruk och fiske",2,12
+2015-10-01,05-39,Tillverkningsindustri m.fl.,27,86
+2015-10-01,41-43,Byggindustri,81,270
+2015-10-01,45,Handel med samt reparation av motorfordon,27,31
+2015-10-01,46,Parti- och provisionshandel utom med motorfordon,49,70
+2015-10-01,47,Detaljhandel utom med motorfordon,65,147
+2015-10-01,49-53,Transport och magasinsering,29,183
+2015-10-01,55,Hotell- och logiverksamhet,1,0
+2015-10-01,56,"Restaurang-, catering och barverksamhet",31,76
+2015-10-01,58-63,Information och kommunikation,24,16
+2015-10-01,64-82,"Finans-, fastighets- och företagstjänster",118,221
+2015-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",48,90
+2015-10-01,bransch_ospecificerad,Bransch ospecificerad,41,2
+2015-11-01,01-03,"Jord-, skogsbruk och fiske",9,5
+2015-11-01,05-39,Tillverkningsindustri m.fl.,35,149
+2015-11-01,41-43,Byggindustri,73,203
+2015-11-01,45,Handel med samt reparation av motorfordon,26,27
+2015-11-01,46,Parti- och provisionshandel utom med motorfordon,34,69
+2015-11-01,47,Detaljhandel utom med motorfordon,51,104
+2015-11-01,49-53,Transport och magasinsering,22,49
+2015-11-01,55,Hotell- och logiverksamhet,3,16
+2015-11-01,56,"Restaurang-, catering och barverksamhet",27,92
+2015-11-01,58-63,Information och kommunikation,27,35
+2015-11-01,64-82,"Finans-, fastighets- och företagstjänster",128,123
+2015-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",26,54
+2015-11-01,bransch_ospecificerad,Bransch ospecificerad,67,1
+2015-12-01,01-03,"Jord-, skogsbruk och fiske",10,3
+2015-12-01,05-39,Tillverkningsindustri m.fl.,42,137
+2015-12-01,41-43,Byggindustri,93,299
+2015-12-01,45,Handel med samt reparation av motorfordon,22,27
+2015-12-01,46,Parti- och provisionshandel utom med motorfordon,63,104
+2015-12-01,47,Detaljhandel utom med motorfordon,62,78
+2015-12-01,49-53,Transport och magasinsering,33,52
+2015-12-01,55,Hotell- och logiverksamhet,1,0
+2015-12-01,56,"Restaurang-, catering och barverksamhet",40,92
+2015-12-01,58-63,Information och kommunikation,18,5
+2015-12-01,64-82,"Finans-, fastighets- och företagstjänster",103,135
+2015-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",36,42
+2015-12-01,bransch_ospecificerad,Bransch ospecificerad,82,6
+2016-01-01,01-03,"Jord-, skogsbruk och fiske",4,5
+2016-01-01,05-39,Tillverkningsindustri m.fl.,26,420
+2016-01-01,41-43,Byggindustri,58,146
+2016-01-01,45,Handel med samt reparation av motorfordon,17,34
+2016-01-01,46,Parti- och provisionshandel utom med motorfordon,34,45
+2016-01-01,47,Detaljhandel utom med motorfordon,60,164
+2016-01-01,49-53,Transport och magasinsering,21,71
+2016-01-01,55,Hotell- och logiverksamhet,3,1
+2016-01-01,56,"Restaurang-, catering och barverksamhet",24,59
+2016-01-01,58-63,Information och kommunikation,17,25
+2016-01-01,64-82,"Finans-, fastighets- och företagstjänster",70,220
+2016-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",27,51
+2016-01-01,bransch_ospecificerad,Bransch ospecificerad,19,1
+2016-02-01,01-03,"Jord-, skogsbruk och fiske",3,2
+2016-02-01,05-39,Tillverkningsindustri m.fl.,29,191
+2016-02-01,41-43,Byggindustri,71,153
+2016-02-01,45,Handel med samt reparation av motorfordon,19,36
+2016-02-01,46,Parti- och provisionshandel utom med motorfordon,32,35
+2016-02-01,47,Detaljhandel utom med motorfordon,63,175
+2016-02-01,49-53,Transport och magasinsering,31,203
+2016-02-01,55,Hotell- och logiverksamhet,1,0
+2016-02-01,56,"Restaurang-, catering och barverksamhet",38,117
+2016-02-01,58-63,Information och kommunikation,21,49
+2016-02-01,64-82,"Finans-, fastighets- och företagstjänster",98,253
+2016-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",29,60
+2016-02-01,bransch_ospecificerad,Bransch ospecificerad,42,3
+2016-03-01,01-03,"Jord-, skogsbruk och fiske",7,9
+2016-03-01,05-39,Tillverkningsindustri m.fl.,44,304
+2016-03-01,41-43,Byggindustri,103,225
+2016-03-01,45,Handel med samt reparation av motorfordon,19,39
+2016-03-01,46,Parti- och provisionshandel utom med motorfordon,40,52
+2016-03-01,47,Detaljhandel utom med motorfordon,61,165
+2016-03-01,49-53,Transport och magasinsering,34,302
+2016-03-01,55,Hotell- och logiverksamhet,2,0
+2016-03-01,56,"Restaurang-, catering och barverksamhet",42,208
+2016-03-01,58-63,Information och kommunikation,17,32
+2016-03-01,64-82,"Finans-, fastighets- och företagstjänster",117,206
+2016-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",35,98
+2016-03-01,bransch_ospecificerad,Bransch ospecificerad,42,5
+2016-04-01,01-03,"Jord-, skogsbruk och fiske",8,29
+2016-04-01,05-39,Tillverkningsindustri m.fl.,44,270
+2016-04-01,41-43,Byggindustri,110,455
+2016-04-01,45,Handel med samt reparation av motorfordon,24,48
+2016-04-01,46,Parti- och provisionshandel utom med motorfordon,49,51
+2016-04-01,47,Detaljhandel utom med motorfordon,51,144
+2016-04-01,49-53,Transport och magasinsering,34,119
+2016-04-01,55,Hotell- och logiverksamhet,3,12
+2016-04-01,56,"Restaurang-, catering och barverksamhet",44,133
+2016-04-01,58-63,Information och kommunikation,23,63
+2016-04-01,64-82,"Finans-, fastighets- och företagstjänster",138,224
+2016-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",35,29
+2016-04-01,bransch_ospecificerad,Bransch ospecificerad,46,11
+2016-05-01,01-03,"Jord-, skogsbruk och fiske",3,1
+2016-05-01,05-39,Tillverkningsindustri m.fl.,34,178
+2016-05-01,41-43,Byggindustri,93,354
+2016-05-01,45,Handel med samt reparation av motorfordon,22,53
+2016-05-01,46,Parti- och provisionshandel utom med motorfordon,42,54
+2016-05-01,47,Detaljhandel utom med motorfordon,63,104
+2016-05-01,49-53,Transport och magasinsering,30,74
+2016-05-01,55,Hotell- och logiverksamhet,1,0
+2016-05-01,56,"Restaurang-, catering och barverksamhet",37,116
+2016-05-01,58-63,Information och kommunikation,30,20
+2016-05-01,64-82,"Finans-, fastighets- och företagstjänster",111,273
+2016-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",47,115
+2016-05-01,bransch_ospecificerad,Bransch ospecificerad,97,1
+2016-06-01,01-03,"Jord-, skogsbruk och fiske",11,14
+2016-06-01,05-39,Tillverkningsindustri m.fl.,34,219
+2016-06-01,41-43,Byggindustri,95,222
+2016-06-01,45,Handel med samt reparation av motorfordon,22,40
+2016-06-01,46,Parti- och provisionshandel utom med motorfordon,46,50
+2016-06-01,47,Detaljhandel utom med motorfordon,50,70
+2016-06-01,49-53,Transport och magasinsering,25,72
+2016-06-01,55,Hotell- och logiverksamhet,1,0
+2016-06-01,56,"Restaurang-, catering och barverksamhet",35,123
+2016-06-01,58-63,Information och kommunikation,26,29
+2016-06-01,64-82,"Finans-, fastighets- och företagstjänster",116,149
+2016-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,181
+2016-06-01,bransch_ospecificerad,Bransch ospecificerad,85,7
+2016-07-01,01-03,"Jord-, skogsbruk och fiske",3,0
+2016-07-01,05-39,Tillverkningsindustri m.fl.,17,127
+2016-07-01,41-43,Byggindustri,60,155
+2016-07-01,45,Handel med samt reparation av motorfordon,11,12
+2016-07-01,46,Parti- och provisionshandel utom med motorfordon,35,120
+2016-07-01,47,Detaljhandel utom med motorfordon,40,110
+2016-07-01,49-53,Transport och magasinsering,16,210
+2016-07-01,55,Hotell- och logiverksamhet,1,2
+2016-07-01,56,"Restaurang-, catering och barverksamhet",20,83
+2016-07-01,58-63,Information och kommunikation,14,15
+2016-07-01,64-82,"Finans-, fastighets- och företagstjänster",111,315
+2016-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",19,26
+2016-07-01,bransch_ospecificerad,Bransch ospecificerad,38,0
+2016-08-01,01-03,"Jord-, skogsbruk och fiske",7,13
+2016-08-01,05-39,Tillverkningsindustri m.fl.,21,184
+2016-08-01,41-43,Byggindustri,57,210
+2016-08-01,45,Handel med samt reparation av motorfordon,8,66
+2016-08-01,46,Parti- och provisionshandel utom med motorfordon,34,52
+2016-08-01,47,Detaljhandel utom med motorfordon,41,138
+2016-08-01,49-53,Transport och magasinsering,13,85
+2016-08-01,55,Hotell- och logiverksamhet,1,1
+2016-08-01,56,"Restaurang-, catering och barverksamhet",14,79
+2016-08-01,58-63,Information och kommunikation,12,12
+2016-08-01,64-82,"Finans-, fastighets- och företagstjänster",90,264
+2016-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",23,52
+2016-08-01,bransch_ospecificerad,Bransch ospecificerad,47,0
+2016-09-01,01-03,"Jord-, skogsbruk och fiske",5,1
+2016-09-01,05-39,Tillverkningsindustri m.fl.,22,39
+2016-09-01,41-43,Byggindustri,94,558
+2016-09-01,45,Handel med samt reparation av motorfordon,9,12
+2016-09-01,46,Parti- och provisionshandel utom med motorfordon,35,47
+2016-09-01,47,Detaljhandel utom med motorfordon,58,142
+2016-09-01,49-53,Transport och magasinsering,10,35
+2016-09-01,55,Hotell- och logiverksamhet,1,14
+2016-09-01,56,"Restaurang-, catering och barverksamhet",26,113
+2016-09-01,58-63,Information och kommunikation,26,100
+2016-09-01,64-82,"Finans-, fastighets- och företagstjänster",104,286
+2016-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,133
+2016-09-01,bransch_ospecificerad,Bransch ospecificerad,25,0
+2016-10-01,01-03,"Jord-, skogsbruk och fiske",8,7
+2016-10-01,05-39,Tillverkningsindustri m.fl.,33,164
+2016-10-01,41-43,Byggindustri,103,335
+2016-10-01,45,Handel med samt reparation av motorfordon,15,22
+2016-10-01,46,Parti- och provisionshandel utom med motorfordon,29,34
+2016-10-01,47,Detaljhandel utom med motorfordon,66,138
+2016-10-01,49-53,Transport och magasinsering,18,166
+2016-10-01,55,Hotell- och logiverksamhet,2,11
+2016-10-01,56,"Restaurang-, catering och barverksamhet",33,123
+2016-10-01,58-63,Information och kommunikation,14,20
+2016-10-01,64-82,"Finans-, fastighets- och företagstjänster",107,200
+2016-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,130
+2016-10-01,bransch_ospecificerad,Bransch ospecificerad,38,17
+2016-11-01,01-03,"Jord-, skogsbruk och fiske",7,13
+2016-11-01,05-39,Tillverkningsindustri m.fl.,40,197
+2016-11-01,41-43,Byggindustri,110,407
+2016-11-01,45,Handel med samt reparation av motorfordon,22,44
+2016-11-01,46,Parti- och provisionshandel utom med motorfordon,42,56
+2016-11-01,47,Detaljhandel utom med motorfordon,61,186
+2016-11-01,49-53,Transport och magasinsering,29,188
+2016-11-01,55,Hotell- och logiverksamhet,8,26
+2016-11-01,56,"Restaurang-, catering och barverksamhet",38,135
+2016-11-01,58-63,Information och kommunikation,24,18
+2016-11-01,64-82,"Finans-, fastighets- och företagstjänster",103,212
+2016-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,128
+2016-11-01,bransch_ospecificerad,Bransch ospecificerad,32,0
+2016-12-01,01-03,"Jord-, skogsbruk och fiske",10,29
+2016-12-01,05-39,Tillverkningsindustri m.fl.,32,188
+2016-12-01,41-43,Byggindustri,115,322
+2016-12-01,45,Handel med samt reparation av motorfordon,21,37
+2016-12-01,46,Parti- och provisionshandel utom med motorfordon,40,50
+2016-12-01,47,Detaljhandel utom med motorfordon,51,136
+2016-12-01,49-53,Transport och magasinsering,30,118
+2016-12-01,55,Hotell- och logiverksamhet,3,4
+2016-12-01,56,"Restaurang-, catering och barverksamhet",51,179
+2016-12-01,58-63,Information och kommunikation,25,21
+2016-12-01,64-82,"Finans-, fastighets- och företagstjänster",102,167
+2016-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",31,26
+2016-12-01,bransch_ospecificerad,Bransch ospecificerad,29,3
+2017-01-01,01-03,"Jord-, skogsbruk och fiske",7,9
+2017-01-01,05-39,Tillverkningsindustri m.fl.,34,147
+2017-01-01,41-43,Byggindustri,99,425
+2017-01-01,45,Handel med samt reparation av motorfordon,20,14
+2017-01-01,46,Parti- och provisionshandel utom med motorfordon,48,145
+2017-01-01,47,Detaljhandel utom med motorfordon,53,327
+2017-01-01,49-53,Transport och magasinsering,22,143
+2017-01-01,55,Hotell- och logiverksamhet,2,7
+2017-01-01,56,"Restaurang-, catering och barverksamhet",27,58
+2017-01-01,58-63,Information och kommunikation,41,29
+2017-01-01,64-82,"Finans-, fastighets- och företagstjänster",90,237
+2017-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",47,185
+2017-01-01,bransch_ospecificerad,Bransch ospecificerad,16,0
+2017-02-01,01-03,"Jord-, skogsbruk och fiske",7,15
+2017-02-01,05-39,Tillverkningsindustri m.fl.,30,189
+2017-02-01,41-43,Byggindustri,109,288
+2017-02-01,45,Handel med samt reparation av motorfordon,14,17
+2017-02-01,46,Parti- och provisionshandel utom med motorfordon,44,83
+2017-02-01,47,Detaljhandel utom med motorfordon,82,162
+2017-02-01,49-53,Transport och magasinsering,25,60
+2017-02-01,55,Hotell- och logiverksamhet,3,41
+2017-02-01,56,"Restaurang-, catering och barverksamhet",49,138
+2017-02-01,58-63,Information och kommunikation,13,12
+2017-02-01,64-82,"Finans-, fastighets- och företagstjänster",79,111
+2017-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",35,99
+2017-02-01,bransch_ospecificerad,Bransch ospecificerad,25,2
+2017-03-01,01-03,"Jord-, skogsbruk och fiske",12,25
+2017-03-01,05-39,Tillverkningsindustri m.fl.,34,123
+2017-03-01,41-43,Byggindustri,120,459
+2017-03-01,45,Handel med samt reparation av motorfordon,18,21
+2017-03-01,46,Parti- och provisionshandel utom med motorfordon,47,49
+2017-03-01,47,Detaljhandel utom med motorfordon,75,201
+2017-03-01,49-53,Transport och magasinsering,33,128
+2017-03-01,55,Hotell- och logiverksamhet,4,3
+2017-03-01,56,"Restaurang-, catering och barverksamhet",36,124
+2017-03-01,58-63,Information och kommunikation,29,42
+2017-03-01,64-82,"Finans-, fastighets- och företagstjänster",119,235
+2017-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,191
+2017-03-01,bransch_ospecificerad,Bransch ospecificerad,39,2
+2017-04-01,01-03,"Jord-, skogsbruk och fiske",7,2
+2017-04-01,05-39,Tillverkningsindustri m.fl.,22,148
+2017-04-01,41-43,Byggindustri,101,384
+2017-04-01,45,Handel med samt reparation av motorfordon,15,18
+2017-04-01,46,Parti- och provisionshandel utom med motorfordon,48,48
+2017-04-01,47,Detaljhandel utom med motorfordon,67,186
+2017-04-01,49-53,Transport och magasinsering,23,119
+2017-04-01,55,Hotell- och logiverksamhet,5,4
+2017-04-01,56,"Restaurang-, catering och barverksamhet",48,138
+2017-04-01,58-63,Information och kommunikation,24,12
+2017-04-01,64-82,"Finans-, fastighets- och företagstjänster",129,310
+2017-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",39,403
+2017-04-01,bransch_ospecificerad,Bransch ospecificerad,34,2
+2017-05-01,01-03,"Jord-, skogsbruk och fiske",5,18
+2017-05-01,05-39,Tillverkningsindustri m.fl.,45,167
+2017-05-01,41-43,Byggindustri,138,314
+2017-05-01,45,Handel med samt reparation av motorfordon,25,50
+2017-05-01,46,Parti- och provisionshandel utom med motorfordon,48,65
+2017-05-01,47,Detaljhandel utom med motorfordon,62,109
+2017-05-01,49-53,Transport och magasinsering,43,416
+2017-05-01,55,Hotell- och logiverksamhet,2,2
+2017-05-01,56,"Restaurang-, catering och barverksamhet",50,132
+2017-05-01,58-63,Information och kommunikation,29,27
+2017-05-01,64-82,"Finans-, fastighets- och företagstjänster",138,413
+2017-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",57,161
+2017-05-01,bransch_ospecificerad,Bransch ospecificerad,73,13
+2017-06-01,01-03,"Jord-, skogsbruk och fiske",7,13
+2017-06-01,05-39,Tillverkningsindustri m.fl.,36,64
+2017-06-01,41-43,Byggindustri,129,373
+2017-06-01,45,Handel med samt reparation av motorfordon,31,46
+2017-06-01,46,Parti- och provisionshandel utom med motorfordon,43,53
+2017-06-01,47,Detaljhandel utom med motorfordon,65,110
+2017-06-01,49-53,Transport och magasinsering,26,143
+2017-06-01,55,Hotell- och logiverksamhet,3,7
+2017-06-01,56,"Restaurang-, catering och barverksamhet",49,162
+2017-06-01,58-63,Information och kommunikation,22,8
+2017-06-01,64-82,"Finans-, fastighets- och företagstjänster",122,129
+2017-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,111
+2017-06-01,bransch_ospecificerad,Bransch ospecificerad,59,1
+2017-07-01,01-03,"Jord-, skogsbruk och fiske",5,11
+2017-07-01,05-39,Tillverkningsindustri m.fl.,22,326
+2017-07-01,41-43,Byggindustri,74,228
+2017-07-01,45,Handel med samt reparation av motorfordon,14,17
+2017-07-01,46,Parti- och provisionshandel utom med motorfordon,29,53
+2017-07-01,47,Detaljhandel utom med motorfordon,40,111
+2017-07-01,49-53,Transport och magasinsering,19,55
+2017-07-01,55,Hotell- och logiverksamhet,2,7
+2017-07-01,56,"Restaurang-, catering och barverksamhet",26,80
+2017-07-01,58-63,Information och kommunikation,21,68
+2017-07-01,64-82,"Finans-, fastighets- och företagstjänster",87,254
+2017-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",23,248
+2017-07-01,bransch_ospecificerad,Bransch ospecificerad,39,4
+2017-08-01,01-03,"Jord-, skogsbruk och fiske",7,5
+2017-08-01,05-39,Tillverkningsindustri m.fl.,18,139
+2017-08-01,41-43,Byggindustri,64,351
+2017-08-01,45,Handel med samt reparation av motorfordon,12,48
+2017-08-01,46,Parti- och provisionshandel utom med motorfordon,28,75
+2017-08-01,47,Detaljhandel utom med motorfordon,42,96
+2017-08-01,49-53,Transport och magasinsering,25,126
+2017-08-01,55,Hotell- och logiverksamhet,3,3
+2017-08-01,56,"Restaurang-, catering och barverksamhet",31,118
+2017-08-01,58-63,Information och kommunikation,11,25
+2017-08-01,64-82,"Finans-, fastighets- och företagstjänster",60,126
+2017-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",27,17
+2017-08-01,bransch_ospecificerad,Bransch ospecificerad,28,0
+2017-09-01,01-03,"Jord-, skogsbruk och fiske",6,0
+2017-09-01,05-39,Tillverkningsindustri m.fl.,27,177
+2017-09-01,41-43,Byggindustri,95,347
+2017-09-01,45,Handel med samt reparation av motorfordon,19,14
+2017-09-01,46,Parti- och provisionshandel utom med motorfordon,31,59
+2017-09-01,47,Detaljhandel utom med motorfordon,65,165
+2017-09-01,49-53,Transport och magasinsering,14,85
+2017-09-01,55,Hotell- och logiverksamhet,0,0
+2017-09-01,56,"Restaurang-, catering och barverksamhet",36,109
+2017-09-01,58-63,Information och kommunikation,16,21
+2017-09-01,64-82,"Finans-, fastighets- och företagstjänster",88,129
+2017-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,65
+2017-09-01,bransch_ospecificerad,Bransch ospecificerad,33,0
+2017-10-01,01-03,"Jord-, skogsbruk och fiske",7,8
+2017-10-01,05-39,Tillverkningsindustri m.fl.,25,106
+2017-10-01,41-43,Byggindustri,104,302
+2017-10-01,45,Handel med samt reparation av motorfordon,27,35
+2017-10-01,46,Parti- och provisionshandel utom med motorfordon,46,93
+2017-10-01,47,Detaljhandel utom med motorfordon,77,171
+2017-10-01,49-53,Transport och magasinsering,29,100
+2017-10-01,55,Hotell- och logiverksamhet,6,43
+2017-10-01,56,"Restaurang-, catering och barverksamhet",47,236
+2017-10-01,58-63,Information och kommunikation,33,46
+2017-10-01,64-82,"Finans-, fastighets- och företagstjänster",114,243
+2017-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,183
+2017-10-01,bransch_ospecificerad,Bransch ospecificerad,31,13
+2017-11-01,01-03,"Jord-, skogsbruk och fiske",7,11
+2017-11-01,05-39,Tillverkningsindustri m.fl.,36,203
+2017-11-01,41-43,Byggindustri,105,315
+2017-11-01,45,Handel med samt reparation av motorfordon,26,32
+2017-11-01,46,Parti- och provisionshandel utom med motorfordon,39,35
+2017-11-01,47,Detaljhandel utom med motorfordon,48,91
+2017-11-01,49-53,Transport och magasinsering,16,70
+2017-11-01,55,Hotell- och logiverksamhet,2,1
+2017-11-01,56,"Restaurang-, catering och barverksamhet",42,91
+2017-11-01,58-63,Information och kommunikation,23,15
+2017-11-01,64-82,"Finans-, fastighets- och företagstjänster",102,248
+2017-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",47,118
+2017-11-01,bransch_ospecificerad,Bransch ospecificerad,43,2
+2017-12-01,01-03,"Jord-, skogsbruk och fiske",5,16
+2017-12-01,05-39,Tillverkningsindustri m.fl.,26,113
+2017-12-01,41-43,Byggindustri,102,306
+2017-12-01,45,Handel med samt reparation av motorfordon,19,17
+2017-12-01,46,Parti- och provisionshandel utom med motorfordon,42,91
+2017-12-01,47,Detaljhandel utom med motorfordon,59,109
+2017-12-01,49-53,Transport och magasinsering,20,58
+2017-12-01,55,Hotell- och logiverksamhet,1,1
+2017-12-01,56,"Restaurang-, catering och barverksamhet",43,148
+2017-12-01,58-63,Information och kommunikation,23,16
+2017-12-01,64-82,"Finans-, fastighets- och företagstjänster",90,300
+2017-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,304
+2017-12-01,bransch_ospecificerad,Bransch ospecificerad,36,6
+2018-01-01,01-03,"Jord-, skogsbruk och fiske",5,0
+2018-01-01,05-39,Tillverkningsindustri m.fl.,33,140
+2018-01-01,41-43,Byggindustri,111,423
+2018-01-01,45,Handel med samt reparation av motorfordon,23,33
+2018-01-01,46,Parti- och provisionshandel utom med motorfordon,35,80
+2018-01-01,47,Detaljhandel utom med motorfordon,62,209
+2018-01-01,49-53,Transport och magasinsering,28,203
+2018-01-01,55,Hotell- och logiverksamhet,3,17
+2018-01-01,56,"Restaurang-, catering och barverksamhet",32,149
+2018-01-01,58-63,Information och kommunikation,21,21
+2018-01-01,64-82,"Finans-, fastighets- och företagstjänster",98,304
+2018-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",58,334
+2018-01-01,bransch_ospecificerad,Bransch ospecificerad,21,2
+2018-02-01,01-03,"Jord-, skogsbruk och fiske",10,18
+2018-02-01,05-39,Tillverkningsindustri m.fl.,23,107
+2018-02-01,41-43,Byggindustri,99,286
+2018-02-01,45,Handel med samt reparation av motorfordon,24,48
+2018-02-01,46,Parti- och provisionshandel utom med motorfordon,35,54
+2018-02-01,47,Detaljhandel utom med motorfordon,50,95
+2018-02-01,49-53,Transport och magasinsering,19,90
+2018-02-01,55,Hotell- och logiverksamhet,4,28
+2018-02-01,56,"Restaurang-, catering och barverksamhet",36,136
+2018-02-01,58-63,Information och kommunikation,22,36
+2018-02-01,64-82,"Finans-, fastighets- och företagstjänster",103,237
+2018-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",26,60
+2018-02-01,bransch_ospecificerad,Bransch ospecificerad,24,6
+2018-03-01,01-03,"Jord-, skogsbruk och fiske",2,0
+2018-03-01,05-39,Tillverkningsindustri m.fl.,28,155
+2018-03-01,41-43,Byggindustri,111,430
+2018-03-01,45,Handel med samt reparation av motorfordon,24,66
+2018-03-01,46,Parti- och provisionshandel utom med motorfordon,43,75
+2018-03-01,47,Detaljhandel utom med motorfordon,62,194
+2018-03-01,49-53,Transport och magasinsering,35,128
+2018-03-01,55,Hotell- och logiverksamhet,4,12
+2018-03-01,56,"Restaurang-, catering och barverksamhet",55,163
+2018-03-01,58-63,Information och kommunikation,23,16
+2018-03-01,64-82,"Finans-, fastighets- och företagstjänster",99,143
+2018-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,181
+2018-03-01,bransch_ospecificerad,Bransch ospecificerad,28,0
+2018-04-01,01-03,"Jord-, skogsbruk och fiske",7,19
+2018-04-01,05-39,Tillverkningsindustri m.fl.,40,120
+2018-04-01,41-43,Byggindustri,121,465
+2018-04-01,45,Handel med samt reparation av motorfordon,20,19
+2018-04-01,46,Parti- och provisionshandel utom med motorfordon,45,53
+2018-04-01,47,Detaljhandel utom med motorfordon,65,106
+2018-04-01,49-53,Transport och magasinsering,22,207
+2018-04-01,55,Hotell- och logiverksamhet,1,0
+2018-04-01,56,"Restaurang-, catering och barverksamhet",40,248
+2018-04-01,58-63,Information och kommunikation,19,69
+2018-04-01,64-82,"Finans-, fastighets- och företagstjänster",110,237
+2018-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",51,112
+2018-04-01,bransch_ospecificerad,Bransch ospecificerad,161,3
+2018-05-01,01-03,"Jord-, skogsbruk och fiske",11,13
+2018-05-01,05-39,Tillverkningsindustri m.fl.,39,310
+2018-05-01,41-43,Byggindustri,125,329
+2018-05-01,45,Handel med samt reparation av motorfordon,17,65
+2018-05-01,46,Parti- och provisionshandel utom med motorfordon,51,87
+2018-05-01,47,Detaljhandel utom med motorfordon,66,97
+2018-05-01,49-53,Transport och magasinsering,40,367
+2018-05-01,55,Hotell- och logiverksamhet,6,8
+2018-05-01,56,"Restaurang-, catering och barverksamhet",49,115
+2018-05-01,58-63,Information och kommunikation,29,48
+2018-05-01,64-82,"Finans-, fastighets- och företagstjänster",154,261
+2018-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",52,112
+2018-05-01,bransch_ospecificerad,Bransch ospecificerad,54,8
+2018-06-01,01-03,"Jord-, skogsbruk och fiske",14,24
+2018-06-01,05-39,Tillverkningsindustri m.fl.,33,181
+2018-06-01,41-43,Byggindustri,117,414
+2018-06-01,45,Handel med samt reparation av motorfordon,25,34
+2018-06-01,46,Parti- och provisionshandel utom med motorfordon,44,107
+2018-06-01,47,Detaljhandel utom med motorfordon,73,260
+2018-06-01,49-53,Transport och magasinsering,36,185
+2018-06-01,55,Hotell- och logiverksamhet,1,0
+2018-06-01,56,"Restaurang-, catering och barverksamhet",52,237
+2018-06-01,58-63,Information och kommunikation,24,13
+2018-06-01,64-82,"Finans-, fastighets- och företagstjänster",165,298
+2018-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,40
+2018-06-01,bransch_ospecificerad,Bransch ospecificerad,66,2
+2018-07-01,01-03,"Jord-, skogsbruk och fiske",11,2
+2018-07-01,05-39,Tillverkningsindustri m.fl.,36,174
+2018-07-01,41-43,Byggindustri,94,311
+2018-07-01,45,Handel med samt reparation av motorfordon,17,29
+2018-07-01,46,Parti- och provisionshandel utom med motorfordon,49,96
+2018-07-01,47,Detaljhandel utom med motorfordon,57,196
+2018-07-01,49-53,Transport och magasinsering,28,115
+2018-07-01,55,Hotell- och logiverksamhet,8,5
+2018-07-01,56,"Restaurang-, catering och barverksamhet",48,173
+2018-07-01,58-63,Information och kommunikation,29,59
+2018-07-01,64-82,"Finans-, fastighets- och företagstjänster",105,202
+2018-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",58,273
+2018-07-01,bransch_ospecificerad,Bransch ospecificerad,77,1
+2018-08-01,01-03,"Jord-, skogsbruk och fiske",5,7
+2018-08-01,05-39,Tillverkningsindustri m.fl.,24,242
+2018-08-01,41-43,Byggindustri,101,335
+2018-08-01,45,Handel med samt reparation av motorfordon,16,105
+2018-08-01,46,Parti- och provisionshandel utom med motorfordon,33,53
+2018-08-01,47,Detaljhandel utom med motorfordon,55,85
+2018-08-01,49-53,Transport och magasinsering,21,90
+2018-08-01,55,Hotell- och logiverksamhet,3,14
+2018-08-01,56,"Restaurang-, catering och barverksamhet",43,128
+2018-08-01,58-63,Information och kommunikation,28,26
+2018-08-01,64-82,"Finans-, fastighets- och företagstjänster",79,153
+2018-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,127
+2018-08-01,bransch_ospecificerad,Bransch ospecificerad,56,0
+2018-09-01,01-03,"Jord-, skogsbruk och fiske",6,6
+2018-09-01,05-39,Tillverkningsindustri m.fl.,21,131
+2018-09-01,41-43,Byggindustri,116,406
+2018-09-01,45,Handel med samt reparation av motorfordon,21,41
+2018-09-01,46,Parti- och provisionshandel utom med motorfordon,38,86
+2018-09-01,47,Detaljhandel utom med motorfordon,43,334
+2018-09-01,49-53,Transport och magasinsering,32,136
+2018-09-01,55,Hotell- och logiverksamhet,5,2
+2018-09-01,56,"Restaurang-, catering och barverksamhet",38,162
+2018-09-01,58-63,Information och kommunikation,39,54
+2018-09-01,64-82,"Finans-, fastighets- och företagstjänster",90,210
+2018-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,136
+2018-09-01,bransch_ospecificerad,Bransch ospecificerad,36,0
+2018-10-01,01-03,"Jord-, skogsbruk och fiske",12,28
+2018-10-01,05-39,Tillverkningsindustri m.fl.,40,113
+2018-10-01,41-43,Byggindustri,132,383
+2018-10-01,45,Handel med samt reparation av motorfordon,23,29
+2018-10-01,46,Parti- och provisionshandel utom med motorfordon,42,82
+2018-10-01,47,Detaljhandel utom med motorfordon,65,142
+2018-10-01,49-53,Transport och magasinsering,28,55
+2018-10-01,55,Hotell- och logiverksamhet,7,21
+2018-10-01,56,"Restaurang-, catering och barverksamhet",60,183
+2018-10-01,58-63,Information och kommunikation,28,55
+2018-10-01,64-82,"Finans-, fastighets- och företagstjänster",123,168
+2018-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",54,420
+2018-10-01,bransch_ospecificerad,Bransch ospecificerad,43,0
+2018-11-01,01-03,"Jord-, skogsbruk och fiske",9,16
+2018-11-01,05-39,Tillverkningsindustri m.fl.,35,178
+2018-11-01,41-43,Byggindustri,105,300
+2018-11-01,45,Handel med samt reparation av motorfordon,17,21
+2018-11-01,46,Parti- och provisionshandel utom med motorfordon,51,129
+2018-11-01,47,Detaljhandel utom med motorfordon,90,187
+2018-11-01,49-53,Transport och magasinsering,39,97
+2018-11-01,55,Hotell- och logiverksamhet,4,33
+2018-11-01,56,"Restaurang-, catering och barverksamhet",55,189
+2018-11-01,58-63,Information och kommunikation,33,46
+2018-11-01,64-82,"Finans-, fastighets- och företagstjänster",118,263
+2018-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",57,211
+2018-11-01,bransch_ospecificerad,Bransch ospecificerad,107,3
+2018-12-01,01-03,"Jord-, skogsbruk och fiske",7,0
+2018-12-01,05-39,Tillverkningsindustri m.fl.,33,324
+2018-12-01,41-43,Byggindustri,106,406
+2018-12-01,45,Handel med samt reparation av motorfordon,25,13
+2018-12-01,46,Parti- och provisionshandel utom med motorfordon,37,73
+2018-12-01,47,Detaljhandel utom med motorfordon,59,72
+2018-12-01,49-53,Transport och magasinsering,35,74
+2018-12-01,55,Hotell- och logiverksamhet,2,25
+2018-12-01,56,"Restaurang-, catering och barverksamhet",38,138
+2018-12-01,58-63,Information och kommunikation,23,20
+2018-12-01,64-82,"Finans-, fastighets- och företagstjänster",98,134
+2018-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,174
+2018-12-01,bransch_ospecificerad,Bransch ospecificerad,48,4
+2019-01-01,01-03,"Jord-, skogsbruk och fiske",16,48
+2019-01-01,05-39,Tillverkningsindustri m.fl.,31,135
+2019-01-01,41-43,Byggindustri,118,436
+2019-01-01,45,Handel med samt reparation av motorfordon,24,49
+2019-01-01,46,Parti- och provisionshandel utom med motorfordon,45,132
+2019-01-01,47,Detaljhandel utom med motorfordon,73,350
+2019-01-01,49-53,Transport och magasinsering,30,57
+2019-01-01,55,Hotell- och logiverksamhet,3,1
+2019-01-01,56,"Restaurang-, catering och barverksamhet",47,186
+2019-01-01,58-63,Information och kommunikation,23,76
+2019-01-01,64-82,"Finans-, fastighets- och företagstjänster",104,144
+2019-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,62
+2019-01-01,bransch_ospecificerad,Bransch ospecificerad,42,8
+2019-02-01,01-03,"Jord-, skogsbruk och fiske",5,11
+2019-02-01,05-39,Tillverkningsindustri m.fl.,29,163
+2019-02-01,41-43,Byggindustri,114,539
+2019-02-01,45,Handel med samt reparation av motorfordon,23,57
+2019-02-01,46,Parti- och provisionshandel utom med motorfordon,35,76
+2019-02-01,47,Detaljhandel utom med motorfordon,54,133
+2019-02-01,49-53,Transport och magasinsering,30,124
+2019-02-01,55,Hotell- och logiverksamhet,2,10
+2019-02-01,56,"Restaurang-, catering och barverksamhet",38,95
+2019-02-01,58-63,Information och kommunikation,29,37
+2019-02-01,64-82,"Finans-, fastighets- och företagstjänster",112,310
+2019-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",54,107
+2019-02-01,bransch_ospecificerad,Bransch ospecificerad,28,1
+2019-03-01,01-03,"Jord-, skogsbruk och fiske",9,6
+2019-03-01,05-39,Tillverkningsindustri m.fl.,45,223
+2019-03-01,41-43,Byggindustri,109,361
+2019-03-01,45,Handel med samt reparation av motorfordon,27,26
+2019-03-01,46,Parti- och provisionshandel utom med motorfordon,34,42
+2019-03-01,47,Detaljhandel utom med motorfordon,76,370
+2019-03-01,49-53,Transport och magasinsering,22,69
+2019-03-01,55,Hotell- och logiverksamhet,2,10
+2019-03-01,56,"Restaurang-, catering och barverksamhet",40,174
+2019-03-01,58-63,Information och kommunikation,27,32
+2019-03-01,64-82,"Finans-, fastighets- och företagstjänster",111,273
+2019-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",46,157
+2019-03-01,bransch_ospecificerad,Bransch ospecificerad,66,3
+2019-04-01,01-03,"Jord-, skogsbruk och fiske",13,8
+2019-04-01,05-39,Tillverkningsindustri m.fl.,38,160
+2019-04-01,41-43,Byggindustri,130,412
+2019-04-01,45,Handel med samt reparation av motorfordon,21,38
+2019-04-01,46,Parti- och provisionshandel utom med motorfordon,38,54
+2019-04-01,47,Detaljhandel utom med motorfordon,63,452
+2019-04-01,49-53,Transport och magasinsering,40,376
+2019-04-01,55,Hotell- och logiverksamhet,3,2
+2019-04-01,56,"Restaurang-, catering och barverksamhet",50,214
+2019-04-01,58-63,Information och kommunikation,26,12
+2019-04-01,64-82,"Finans-, fastighets- och företagstjänster",125,282
+2019-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",70,155
+2019-04-01,bransch_ospecificerad,Bransch ospecificerad,50,1
+2019-05-01,01-03,"Jord-, skogsbruk och fiske",15,34
+2019-05-01,05-39,Tillverkningsindustri m.fl.,33,264
+2019-05-01,41-43,Byggindustri,131,578
+2019-05-01,45,Handel med samt reparation av motorfordon,21,37
+2019-05-01,46,Parti- och provisionshandel utom med motorfordon,48,137
+2019-05-01,47,Detaljhandel utom med motorfordon,93,247
+2019-05-01,49-53,Transport och magasinsering,43,149
+2019-05-01,55,Hotell- och logiverksamhet,3,27
+2019-05-01,56,"Restaurang-, catering och barverksamhet",50,190
+2019-05-01,58-63,Information och kommunikation,28,75
+2019-05-01,64-82,"Finans-, fastighets- och företagstjänster",151,395
+2019-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",57,177
+2019-05-01,bransch_ospecificerad,Bransch ospecificerad,40,0
+2019-06-01,01-03,"Jord-, skogsbruk och fiske",8,2
+2019-06-01,05-39,Tillverkningsindustri m.fl.,33,119
+2019-06-01,41-43,Byggindustri,118,473
+2019-06-01,45,Handel med samt reparation av motorfordon,21,92
+2019-06-01,46,Parti- och provisionshandel utom med motorfordon,39,36
+2019-06-01,47,Detaljhandel utom med motorfordon,71,203
+2019-06-01,49-53,Transport och magasinsering,30,67
+2019-06-01,55,Hotell- och logiverksamhet,2,2
+2019-06-01,56,"Restaurang-, catering och barverksamhet",52,117
+2019-06-01,58-63,Information och kommunikation,38,72
+2019-06-01,64-82,"Finans-, fastighets- och företagstjänster",143,234
+2019-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",59,281
+2019-06-01,bransch_ospecificerad,Bransch ospecificerad,50,6
+2019-07-01,01-03,"Jord-, skogsbruk och fiske",6,6
+2019-07-01,05-39,Tillverkningsindustri m.fl.,23,66
+2019-07-01,41-43,Byggindustri,104,463
+2019-07-01,45,Handel med samt reparation av motorfordon,19,13
+2019-07-01,46,Parti- och provisionshandel utom med motorfordon,25,39
+2019-07-01,47,Detaljhandel utom med motorfordon,65,250
+2019-07-01,49-53,Transport och magasinsering,20,109
+2019-07-01,55,Hotell- och logiverksamhet,2,9
+2019-07-01,56,"Restaurang-, catering och barverksamhet",32,122
+2019-07-01,58-63,Information och kommunikation,26,155
+2019-07-01,64-82,"Finans-, fastighets- och företagstjänster",107,241
+2019-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",48,99
+2019-07-01,bransch_ospecificerad,Bransch ospecificerad,37,0
+2019-08-01,01-03,"Jord-, skogsbruk och fiske",8,12
+2019-08-01,05-39,Tillverkningsindustri m.fl.,27,100
+2019-08-01,41-43,Byggindustri,92,557
+2019-08-01,45,Handel med samt reparation av motorfordon,21,37
+2019-08-01,46,Parti- och provisionshandel utom med motorfordon,30,100
+2019-08-01,47,Detaljhandel utom med motorfordon,49,100
+2019-08-01,49-53,Transport och magasinsering,13,97
+2019-08-01,55,Hotell- och logiverksamhet,1,8
+2019-08-01,56,"Restaurang-, catering och barverksamhet",35,135
+2019-08-01,58-63,Information och kommunikation,16,50
+2019-08-01,64-82,"Finans-, fastighets- och företagstjänster",94,171
+2019-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",40,166
+2019-08-01,bransch_ospecificerad,Bransch ospecificerad,35,1
+2019-09-01,01-03,"Jord-, skogsbruk och fiske",5,2
+2019-09-01,05-39,Tillverkningsindustri m.fl.,25,271
+2019-09-01,41-43,Byggindustri,102,322
+2019-09-01,45,Handel med samt reparation av motorfordon,31,50
+2019-09-01,46,Parti- och provisionshandel utom med motorfordon,36,76
+2019-09-01,47,Detaljhandel utom med motorfordon,66,150
+2019-09-01,49-53,Transport och magasinsering,20,72
+2019-09-01,55,Hotell- och logiverksamhet,6,9
+2019-09-01,56,"Restaurang-, catering och barverksamhet",63,212
+2019-09-01,58-63,Information och kommunikation,25,129
+2019-09-01,64-82,"Finans-, fastighets- och företagstjänster",104,101
+2019-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",64,334
+2019-09-01,bransch_ospecificerad,Bransch ospecificerad,62,0
+2019-10-01,01-03,"Jord-, skogsbruk och fiske",11,36
+2019-10-01,05-39,Tillverkningsindustri m.fl.,50,300
+2019-10-01,41-43,Byggindustri,124,563
+2019-10-01,45,Handel med samt reparation av motorfordon,36,72
+2019-10-01,46,Parti- och provisionshandel utom med motorfordon,42,77
+2019-10-01,47,Detaljhandel utom med motorfordon,79,314
+2019-10-01,49-53,Transport och magasinsering,35,182
+2019-10-01,55,Hotell- och logiverksamhet,4,3
+2019-10-01,56,"Restaurang-, catering och barverksamhet",68,179
+2019-10-01,58-63,Information och kommunikation,29,105
+2019-10-01,64-82,"Finans-, fastighets- och företagstjänster",169,843
+2019-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",64,324
+2019-10-01,bransch_ospecificerad,Bransch ospecificerad,70,3
+2019-11-01,01-03,"Jord-, skogsbruk och fiske",7,3
+2019-11-01,05-39,Tillverkningsindustri m.fl.,30,180
+2019-11-01,41-43,Byggindustri,120,603
+2019-11-01,45,Handel med samt reparation av motorfordon,34,50
+2019-11-01,46,Parti- och provisionshandel utom med motorfordon,39,99
+2019-11-01,47,Detaljhandel utom med motorfordon,61,89
+2019-11-01,49-53,Transport och magasinsering,33,146
+2019-11-01,55,Hotell- och logiverksamhet,4,37
+2019-11-01,56,"Restaurang-, catering och barverksamhet",55,122
+2019-11-01,58-63,Information och kommunikation,33,16
+2019-11-01,64-82,"Finans-, fastighets- och företagstjänster",146,288
+2019-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",53,117
+2019-11-01,bransch_ospecificerad,Bransch ospecificerad,41,0
+2019-12-01,01-03,"Jord-, skogsbruk och fiske",10,7
+2019-12-01,05-39,Tillverkningsindustri m.fl.,34,504
+2019-12-01,41-43,Byggindustri,89,334
+2019-12-01,45,Handel med samt reparation av motorfordon,23,122
+2019-12-01,46,Parti- och provisionshandel utom med motorfordon,39,93
+2019-12-01,47,Detaljhandel utom med motorfordon,51,246
+2019-12-01,49-53,Transport och magasinsering,32,106
+2019-12-01,55,Hotell- och logiverksamhet,4,6
+2019-12-01,56,"Restaurang-, catering och barverksamhet",56,171
+2019-12-01,58-63,Information och kommunikation,25,33
+2019-12-01,64-82,"Finans-, fastighets- och företagstjänster",99,149
+2019-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",34,93
+2019-12-01,bransch_ospecificerad,Bransch ospecificerad,33,5
+2020-01-01,01-03,"Jord-, skogsbruk och fiske",6,18
+2020-01-01,05-39,Tillverkningsindustri m.fl.,41,132
+2020-01-01,41-43,Byggindustri,123,645
+2020-01-01,45,Handel med samt reparation av motorfordon,13,36
+2020-01-01,46,Parti- och provisionshandel utom med motorfordon,40,77
+2020-01-01,47,Detaljhandel utom med motorfordon,60,511
+2020-01-01,49-53,Transport och magasinsering,33,180
+2020-01-01,55,Hotell- och logiverksamhet,1,0
+2020-01-01,56,"Restaurang-, catering och barverksamhet",57,188
+2020-01-01,58-63,Information och kommunikation,24,55
+2020-01-01,64-82,"Finans-, fastighets- och företagstjänster",125,165
+2020-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",48,87
+2020-01-01,bransch_ospecificerad,Bransch ospecificerad,54,1
+2020-02-01,01-03,"Jord-, skogsbruk och fiske",7,2
+2020-02-01,05-39,Tillverkningsindustri m.fl.,31,132
+2020-02-01,41-43,Byggindustri,109,492
+2020-02-01,45,Handel med samt reparation av motorfordon,25,30
+2020-02-01,46,Parti- och provisionshandel utom med motorfordon,50,106
+2020-02-01,47,Detaljhandel utom med motorfordon,60,189
+2020-02-01,49-53,Transport och magasinsering,36,222
+2020-02-01,55,Hotell- och logiverksamhet,1,0
+2020-02-01,56,"Restaurang-, catering och barverksamhet",33,96
+2020-02-01,58-63,Information och kommunikation,32,85
+2020-02-01,64-82,"Finans-, fastighets- och företagstjänster",134,312
+2020-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,199
+2020-02-01,bransch_ospecificerad,Bransch ospecificerad,34,0
+2020-03-01,01-03,"Jord-, skogsbruk och fiske",7,0
+2020-03-01,05-39,Tillverkningsindustri m.fl.,41,215
+2020-03-01,41-43,Byggindustri,140,560
+2020-03-01,45,Handel med samt reparation av motorfordon,23,50
+2020-03-01,46,Parti- och provisionshandel utom med motorfordon,53,152
+2020-03-01,47,Detaljhandel utom med motorfordon,73,937
+2020-03-01,49-53,Transport och magasinsering,52,423
+2020-03-01,55,Hotell- och logiverksamhet,13,83
+2020-03-01,56,"Restaurang-, catering och barverksamhet",75,359
+2020-03-01,58-63,Information och kommunikation,31,75
+2020-03-01,64-82,"Finans-, fastighets- och företagstjänster",155,472
+2020-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",68,529
+2020-03-01,bransch_ospecificerad,Bransch ospecificerad,39,1
+2020-04-01,01-03,"Jord-, skogsbruk och fiske",6,2
+2020-04-01,05-39,Tillverkningsindustri m.fl.,51,251
+2020-04-01,41-43,Byggindustri,139,507
+2020-04-01,45,Handel med samt reparation av motorfordon,31,38
+2020-04-01,46,Parti- och provisionshandel utom med motorfordon,69,154
+2020-04-01,47,Detaljhandel utom med motorfordon,105,1560
+2020-04-01,49-53,Transport och magasinsering,45,121
+2020-04-01,55,Hotell- och logiverksamhet,11,44
+2020-04-01,56,"Restaurang-, catering och barverksamhet",111,712
+2020-04-01,58-63,Information och kommunikation,34,43
+2020-04-01,64-82,"Finans-, fastighets- och företagstjänster",175,509
+2020-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",58,126
+2020-04-01,bransch_ospecificerad,Bransch ospecificerad,45,0
+2020-05-01,01-03,"Jord-, skogsbruk och fiske",5,3
+2020-05-01,05-39,Tillverkningsindustri m.fl.,45,216
+2020-05-01,41-43,Byggindustri,97,260
+2020-05-01,45,Handel med samt reparation av motorfordon,20,8
+2020-05-01,46,Parti- och provisionshandel utom med motorfordon,44,75
+2020-05-01,47,Detaljhandel utom med motorfordon,83,178
+2020-05-01,49-53,Transport och magasinsering,37,145
+2020-05-01,55,Hotell- och logiverksamhet,11,115
+2020-05-01,56,"Restaurang-, catering och barverksamhet",70,243
+2020-05-01,58-63,Information och kommunikation,17,7
+2020-05-01,64-82,"Finans-, fastighets- och företagstjänster",174,315
+2020-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",60,383
+2020-05-01,bransch_ospecificerad,Bransch ospecificerad,63,0
+2020-06-01,01-03,"Jord-, skogsbruk och fiske",3,4
+2020-06-01,05-39,Tillverkningsindustri m.fl.,34,81
+2020-06-01,41-43,Byggindustri,100,223
+2020-06-01,45,Handel med samt reparation av motorfordon,29,73
+2020-06-01,46,Parti- och provisionshandel utom med motorfordon,38,92
+2020-06-01,47,Detaljhandel utom med motorfordon,59,96
+2020-06-01,49-53,Transport och magasinsering,33,126
+2020-06-01,55,Hotell- och logiverksamhet,4,40
+2020-06-01,56,"Restaurang-, catering och barverksamhet",57,178
+2020-06-01,58-63,Information och kommunikation,41,86
+2020-06-01,64-82,"Finans-, fastighets- och företagstjänster",141,771
+2020-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",60,327
+2020-06-01,bransch_ospecificerad,Bransch ospecificerad,36,0
+2020-07-01,01-03,"Jord-, skogsbruk och fiske",3,3
+2020-07-01,05-39,Tillverkningsindustri m.fl.,26,69
+2020-07-01,41-43,Byggindustri,80,329
+2020-07-01,45,Handel med samt reparation av motorfordon,18,24
+2020-07-01,46,Parti- och provisionshandel utom med motorfordon,39,75
+2020-07-01,47,Detaljhandel utom med motorfordon,49,147
+2020-07-01,49-53,Transport och magasinsering,16,22
+2020-07-01,55,Hotell- och logiverksamhet,3,4
+2020-07-01,56,"Restaurang-, catering och barverksamhet",33,110
+2020-07-01,58-63,Information och kommunikation,16,47
+2020-07-01,64-82,"Finans-, fastighets- och företagstjänster",133,207
+2020-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,146
+2020-07-01,bransch_ospecificerad,Bransch ospecificerad,46,4
+2020-08-01,01-03,"Jord-, skogsbruk och fiske",2,0
+2020-08-01,05-39,Tillverkningsindustri m.fl.,19,220
+2020-08-01,41-43,Byggindustri,66,211
+2020-08-01,45,Handel med samt reparation av motorfordon,16,26
+2020-08-01,46,Parti- och provisionshandel utom med motorfordon,28,65
+2020-08-01,47,Detaljhandel utom med motorfordon,36,157
+2020-08-01,49-53,Transport och magasinsering,23,103
+2020-08-01,55,Hotell- och logiverksamhet,3,7
+2020-08-01,56,"Restaurang-, catering och barverksamhet",23,53
+2020-08-01,58-63,Information och kommunikation,18,12
+2020-08-01,64-82,"Finans-, fastighets- och företagstjänster",62,356
+2020-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",19,87
+2020-08-01,bransch_ospecificerad,Bransch ospecificerad,20,0
+2020-09-01,01-03,"Jord-, skogsbruk och fiske",4,7
+2020-09-01,05-39,Tillverkningsindustri m.fl.,16,97
+2020-09-01,41-43,Byggindustri,79,631
+2020-09-01,45,Handel med samt reparation av motorfordon,16,20
+2020-09-01,46,Parti- och provisionshandel utom med motorfordon,27,80
+2020-09-01,47,Detaljhandel utom med motorfordon,46,57
+2020-09-01,49-53,Transport och magasinsering,28,104
+2020-09-01,55,Hotell- och logiverksamhet,5,27
+2020-09-01,56,"Restaurang-, catering och barverksamhet",37,131
+2020-09-01,58-63,Information och kommunikation,14,15
+2020-09-01,64-82,"Finans-, fastighets- och företagstjänster",80,206
+2020-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",30,65
+2020-09-01,bransch_ospecificerad,Bransch ospecificerad,16,0
+2020-10-01,01-03,"Jord-, skogsbruk och fiske",5,5
+2020-10-01,05-39,Tillverkningsindustri m.fl.,30,131
+2020-10-01,41-43,Byggindustri,94,446
+2020-10-01,45,Handel med samt reparation av motorfordon,18,27
+2020-10-01,46,Parti- och provisionshandel utom med motorfordon,30,27
+2020-10-01,47,Detaljhandel utom med motorfordon,61,100
+2020-10-01,49-53,Transport och magasinsering,33,273
+2020-10-01,55,Hotell- och logiverksamhet,6,32
+2020-10-01,56,"Restaurang-, catering och barverksamhet",56,191
+2020-10-01,58-63,Information och kommunikation,25,32
+2020-10-01,64-82,"Finans-, fastighets- och företagstjänster",107,385
+2020-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",27,169
+2020-10-01,bransch_ospecificerad,Bransch ospecificerad,21,0
+2020-11-01,01-03,"Jord-, skogsbruk och fiske",9,74
+2020-11-01,05-39,Tillverkningsindustri m.fl.,26,54
+2020-11-01,41-43,Byggindustri,113,404
+2020-11-01,45,Handel med samt reparation av motorfordon,22,17
+2020-11-01,46,Parti- och provisionshandel utom med motorfordon,40,46
+2020-11-01,47,Detaljhandel utom med motorfordon,54,48
+2020-11-01,49-53,Transport och magasinsering,34,116
+2020-11-01,55,Hotell- och logiverksamhet,2,9
+2020-11-01,56,"Restaurang-, catering och barverksamhet",58,196
+2020-11-01,58-63,Information och kommunikation,17,16
+2020-11-01,64-82,"Finans-, fastighets- och företagstjänster",136,322
+2020-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",48,31
+2020-11-01,bransch_ospecificerad,Bransch ospecificerad,83,0
+2020-12-01,01-03,"Jord-, skogsbruk och fiske",7,10
+2020-12-01,05-39,Tillverkningsindustri m.fl.,27,9
+2020-12-01,41-43,Byggindustri,131,262
+2020-12-01,45,Handel med samt reparation av motorfordon,25,29
+2020-12-01,46,Parti- och provisionshandel utom med motorfordon,62,73
+2020-12-01,47,Detaljhandel utom med motorfordon,61,62
+2020-12-01,49-53,Transport och magasinsering,36,58
+2020-12-01,55,Hotell- och logiverksamhet,2,22
+2020-12-01,56,"Restaurang-, catering och barverksamhet",62,173
+2020-12-01,58-63,Information och kommunikation,23,34
+2020-12-01,64-82,"Finans-, fastighets- och företagstjänster",147,173
+2020-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,44
+2020-12-01,bransch_ospecificerad,Bransch ospecificerad,43,1
+2021-01-01,01-03,"Jord-, skogsbruk och fiske",4,0
+2021-01-01,05-39,Tillverkningsindustri m.fl.,19,80
+2021-01-01,41-43,Byggindustri,106,218
+2021-01-01,45,Handel med samt reparation av motorfordon,21,7
+2021-01-01,46,Parti- och provisionshandel utom med motorfordon,28,75
+2021-01-01,47,Detaljhandel utom med motorfordon,60,191
+2021-01-01,49-53,Transport och magasinsering,30,89
+2021-01-01,55,Hotell- och logiverksamhet,5,1
+2021-01-01,56,"Restaurang-, catering och barverksamhet",54,147
+2021-01-01,58-63,Information och kommunikation,18,36
+2021-01-01,64-82,"Finans-, fastighets- och företagstjänster",109,194
+2021-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,89
+2021-01-01,bransch_ospecificerad,Bransch ospecificerad,37,0
+2021-02-01,01-03,"Jord-, skogsbruk och fiske",6,0
+2021-02-01,05-39,Tillverkningsindustri m.fl.,27,74
+2021-02-01,41-43,Byggindustri,96,371
+2021-02-01,45,Handel med samt reparation av motorfordon,21,15
+2021-02-01,46,Parti- och provisionshandel utom med motorfordon,26,6
+2021-02-01,47,Detaljhandel utom med motorfordon,52,60
+2021-02-01,49-53,Transport och magasinsering,27,210
+2021-02-01,55,Hotell- och logiverksamhet,6,3
+2021-02-01,56,"Restaurang-, catering och barverksamhet",41,81
+2021-02-01,58-63,Information och kommunikation,25,8
+2021-02-01,64-82,"Finans-, fastighets- och företagstjänster",96,62
+2021-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",56,70
+2021-02-01,bransch_ospecificerad,Bransch ospecificerad,25,0
+2021-03-01,01-03,"Jord-, skogsbruk och fiske",11,10
+2021-03-01,05-39,Tillverkningsindustri m.fl.,29,43
+2021-03-01,41-43,Byggindustri,120,320
+2021-03-01,45,Handel med samt reparation av motorfordon,18,18
+2021-03-01,46,Parti- och provisionshandel utom med motorfordon,39,77
+2021-03-01,47,Detaljhandel utom med motorfordon,52,96
+2021-03-01,49-53,Transport och magasinsering,34,75
+2021-03-01,55,Hotell- och logiverksamhet,4,106
+2021-03-01,56,"Restaurang-, catering och barverksamhet",62,108
+2021-03-01,58-63,Information och kommunikation,26,2
+2021-03-01,64-82,"Finans-, fastighets- och företagstjänster",139,270
+2021-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",52,106
+2021-03-01,bransch_ospecificerad,Bransch ospecificerad,35,0
+2021-04-01,01-03,"Jord-, skogsbruk och fiske",6,4
+2021-04-01,05-39,Tillverkningsindustri m.fl.,18,26
+2021-04-01,41-43,Byggindustri,98,338
+2021-04-01,45,Handel med samt reparation av motorfordon,19,17
+2021-04-01,46,Parti- och provisionshandel utom med motorfordon,26,7
+2021-04-01,47,Detaljhandel utom med motorfordon,52,26
+2021-04-01,49-53,Transport och magasinsering,26,57
+2021-04-01,55,Hotell- och logiverksamhet,2,8
+2021-04-01,56,"Restaurang-, catering och barverksamhet",43,87
+2021-04-01,58-63,Information och kommunikation,23,5
+2021-04-01,64-82,"Finans-, fastighets- och företagstjänster",95,184
+2021-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",36,12
+2021-04-01,bransch_ospecificerad,Bransch ospecificerad,22,0
+2021-05-01,01-03,"Jord-, skogsbruk och fiske",3,1
+2021-05-01,05-39,Tillverkningsindustri m.fl.,30,129
+2021-05-01,41-43,Byggindustri,123,430
+2021-05-01,45,Handel med samt reparation av motorfordon,18,12
+2021-05-01,46,Parti- och provisionshandel utom med motorfordon,31,7
+2021-05-01,47,Detaljhandel utom med motorfordon,52,51
+2021-05-01,49-53,Transport och magasinsering,26,47
+2021-05-01,55,Hotell- och logiverksamhet,14,181
+2021-05-01,56,"Restaurang-, catering och barverksamhet",48,63
+2021-05-01,58-63,Information och kommunikation,21,5
+2021-05-01,64-82,"Finans-, fastighets- och företagstjänster",113,73
+2021-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",51,108
+2021-05-01,bransch_ospecificerad,Bransch ospecificerad,39,0
+2021-06-01,01-03,"Jord-, skogsbruk och fiske",7,3
+2021-06-01,05-39,Tillverkningsindustri m.fl.,22,102
+2021-06-01,41-43,Byggindustri,138,244
+2021-06-01,45,Handel med samt reparation av motorfordon,33,11
+2021-06-01,46,Parti- och provisionshandel utom med motorfordon,35,14
+2021-06-01,47,Detaljhandel utom med motorfordon,75,175
+2021-06-01,49-53,Transport och magasinsering,36,41
+2021-06-01,55,Hotell- och logiverksamhet,3,0
+2021-06-01,56,"Restaurang-, catering och barverksamhet",61,64
+2021-06-01,58-63,Information och kommunikation,33,27
+2021-06-01,64-82,"Finans-, fastighets- och företagstjänster",155,96
+2021-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",50,42
+2021-06-01,bransch_ospecificerad,Bransch ospecificerad,58,0
+2021-07-01,01-03,"Jord-, skogsbruk och fiske",3,24
+2021-07-01,05-39,Tillverkningsindustri m.fl.,37,148
+2021-07-01,41-43,Byggindustri,65,131
+2021-07-01,45,Handel med samt reparation av motorfordon,19,28
+2021-07-01,46,Parti- och provisionshandel utom med motorfordon,23,97
+2021-07-01,47,Detaljhandel utom med motorfordon,40,41
+2021-07-01,49-53,Transport och magasinsering,29,81
+2021-07-01,55,Hotell- och logiverksamhet,3,0
+2021-07-01,56,"Restaurang-, catering och barverksamhet",39,100
+2021-07-01,58-63,Information och kommunikation,22,2
+2021-07-01,64-82,"Finans-, fastighets- och företagstjänster",98,78
+2021-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,43
+2021-07-01,bransch_ospecificerad,Bransch ospecificerad,39,1
+2021-08-01,01-03,"Jord-, skogsbruk och fiske",3,0
+2021-08-01,05-39,Tillverkningsindustri m.fl.,24,72
+2021-08-01,41-43,Byggindustri,73,229
+2021-08-01,45,Handel med samt reparation av motorfordon,16,10
+2021-08-01,46,Parti- och provisionshandel utom med motorfordon,15,15
+2021-08-01,47,Detaljhandel utom med motorfordon,41,156
+2021-08-01,49-53,Transport och magasinsering,21,41
+2021-08-01,55,Hotell- och logiverksamhet,2,9
+2021-08-01,56,"Restaurang-, catering och barverksamhet",23,25
+2021-08-01,58-63,Information och kommunikation,10,9
+2021-08-01,64-82,"Finans-, fastighets- och företagstjänster",71,57
+2021-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",33,52
+2021-08-01,bransch_ospecificerad,Bransch ospecificerad,18,0
+2021-09-01,01-03,"Jord-, skogsbruk och fiske",5,7
+2021-09-01,05-39,Tillverkningsindustri m.fl.,20,21
+2021-09-01,41-43,Byggindustri,88,346
+2021-09-01,45,Handel med samt reparation av motorfordon,22,29
+2021-09-01,46,Parti- och provisionshandel utom med motorfordon,28,28
+2021-09-01,47,Detaljhandel utom med motorfordon,45,27
+2021-09-01,49-53,Transport och magasinsering,43,57
+2021-09-01,55,Hotell- och logiverksamhet,3,32
+2021-09-01,56,"Restaurang-, catering och barverksamhet",42,89
+2021-09-01,58-63,Information och kommunikation,19,15
+2021-09-01,64-82,"Finans-, fastighets- och företagstjänster",81,172
+2021-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",45,49
+2021-09-01,bransch_ospecificerad,Bransch ospecificerad,33,0
+2021-10-01,01-03,"Jord-, skogsbruk och fiske",6,1
+2021-10-01,05-39,Tillverkningsindustri m.fl.,26,33
+2021-10-01,41-43,Byggindustri,97,261
+2021-10-01,45,Handel med samt reparation av motorfordon,24,12
+2021-10-01,46,Parti- och provisionshandel utom med motorfordon,32,17
+2021-10-01,47,Detaljhandel utom med motorfordon,57,63
+2021-10-01,49-53,Transport och magasinsering,24,63
+2021-10-01,55,Hotell- och logiverksamhet,8,25
+2021-10-01,56,"Restaurang-, catering och barverksamhet",41,56
+2021-10-01,58-63,Information och kommunikation,26,13
+2021-10-01,64-82,"Finans-, fastighets- och företagstjänster",110,182
+2021-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,120
+2021-10-01,bransch_ospecificerad,Bransch ospecificerad,19,0
+2021-11-01,01-03,"Jord-, skogsbruk och fiske",7,0
+2021-11-01,05-39,Tillverkningsindustri m.fl.,32,75
+2021-11-01,41-43,Byggindustri,117,175
+2021-11-01,45,Handel med samt reparation av motorfordon,35,27
+2021-11-01,46,Parti- och provisionshandel utom med motorfordon,45,41
+2021-11-01,47,Detaljhandel utom med motorfordon,63,43
+2021-11-01,49-53,Transport och magasinsering,29,99
+2021-11-01,55,Hotell- och logiverksamhet,5,8
+2021-11-01,56,"Restaurang-, catering och barverksamhet",69,123
+2021-11-01,58-63,Information och kommunikation,25,11
+2021-11-01,64-82,"Finans-, fastighets- och företagstjänster",148,61
+2021-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",61,70
+2021-11-01,bransch_ospecificerad,Bransch ospecificerad,48,0
+2021-12-01,01-03,"Jord-, skogsbruk och fiske",7,2
+2021-12-01,05-39,Tillverkningsindustri m.fl.,32,58
+2021-12-01,41-43,Byggindustri,115,226
+2021-12-01,45,Handel med samt reparation av motorfordon,21,12
+2021-12-01,46,Parti- och provisionshandel utom med motorfordon,31,17
+2021-12-01,47,Detaljhandel utom med motorfordon,54,41
+2021-12-01,49-53,Transport och magasinsering,23,34
+2021-12-01,55,Hotell- och logiverksamhet,2,1
+2021-12-01,56,"Restaurang-, catering och barverksamhet",49,106
+2021-12-01,58-63,Information och kommunikation,22,3
+2021-12-01,64-82,"Finans-, fastighets- och företagstjänster",123,80
+2021-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",58,98
+2021-12-01,bransch_ospecificerad,Bransch ospecificerad,48,0
+2022-01-01,01-03,"Jord-, skogsbruk och fiske",2,0
+2022-01-01,05-39,Tillverkningsindustri m.fl.,17,118
+2022-01-01,41-43,Byggindustri,89,243
+2022-01-01,45,Handel med samt reparation av motorfordon,17,16
+2022-01-01,46,Parti- och provisionshandel utom med motorfordon,37,108
+2022-01-01,47,Detaljhandel utom med motorfordon,52,91
+2022-01-01,49-53,Transport och magasinsering,16,81
+2022-01-01,55,Hotell- och logiverksamhet,1,16
+2022-01-01,56,"Restaurang-, catering och barverksamhet",44,191
+2022-01-01,58-63,Information och kommunikation,19,24
+2022-01-01,64-82,"Finans-, fastighets- och företagstjänster",96,230
+2022-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",25,23
+2022-01-01,bransch_ospecificerad,Bransch ospecificerad,28,0
+2022-02-01,01-03,"Jord-, skogsbruk och fiske",6,6
+2022-02-01,05-39,Tillverkningsindustri m.fl.,35,99
+2022-02-01,41-43,Byggindustri,90,320
+2022-02-01,45,Handel med samt reparation av motorfordon,25,19
+2022-02-01,46,Parti- och provisionshandel utom med motorfordon,25,21
+2022-02-01,47,Detaljhandel utom med motorfordon,49,46
+2022-02-01,49-53,Transport och magasinsering,27,74
+2022-02-01,55,Hotell- och logiverksamhet,1,6
+2022-02-01,56,"Restaurang-, catering och barverksamhet",48,79
+2022-02-01,58-63,Information och kommunikation,27,37
+2022-02-01,64-82,"Finans-, fastighets- och företagstjänster",101,109
+2022-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",52,102
+2022-02-01,bransch_ospecificerad,Bransch ospecificerad,30,0
+2022-03-01,01-03,"Jord-, skogsbruk och fiske",4,25
+2022-03-01,05-39,Tillverkningsindustri m.fl.,31,84
+2022-03-01,41-43,Byggindustri,108,518
+2022-03-01,45,Handel med samt reparation av motorfordon,36,27
+2022-03-01,46,Parti- och provisionshandel utom med motorfordon,31,17
+2022-03-01,47,Detaljhandel utom med motorfordon,62,67
+2022-03-01,49-53,Transport och magasinsering,28,44
+2022-03-01,55,Hotell- och logiverksamhet,4,0
+2022-03-01,56,"Restaurang-, catering och barverksamhet",44,46
+2022-03-01,58-63,Information och kommunikation,23,7
+2022-03-01,64-82,"Finans-, fastighets- och företagstjänster",115,71
+2022-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",39,50
+2022-03-01,bransch_ospecificerad,Bransch ospecificerad,34,3
+2022-04-01,01-03,"Jord-, skogsbruk och fiske",3,0
+2022-04-01,05-39,Tillverkningsindustri m.fl.,20,62
+2022-04-01,41-43,Byggindustri,91,173
+2022-04-01,45,Handel med samt reparation av motorfordon,10,2
+2022-04-01,46,Parti- och provisionshandel utom med motorfordon,36,45
+2022-04-01,47,Detaljhandel utom med motorfordon,47,93
+2022-04-01,49-53,Transport och magasinsering,27,87
+2022-04-01,55,Hotell- och logiverksamhet,0,0
+2022-04-01,56,"Restaurang-, catering och barverksamhet",42,64
+2022-04-01,58-63,Information och kommunikation,25,19
+2022-04-01,64-82,"Finans-, fastighets- och företagstjänster",108,121
+2022-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,152
+2022-04-01,bransch_ospecificerad,Bransch ospecificerad,27,0
+2022-05-01,01-03,"Jord-, skogsbruk och fiske",7,0
+2022-05-01,05-39,Tillverkningsindustri m.fl.,33,137
+2022-05-01,41-43,Byggindustri,102,265
+2022-05-01,45,Handel med samt reparation av motorfordon,26,27
+2022-05-01,46,Parti- och provisionshandel utom med motorfordon,31,35
+2022-05-01,47,Detaljhandel utom med motorfordon,65,59
+2022-05-01,49-53,Transport och magasinsering,34,32
+2022-05-01,55,Hotell- och logiverksamhet,8,11
+2022-05-01,56,"Restaurang-, catering och barverksamhet",36,46
+2022-05-01,58-63,Information och kommunikation,24,17
+2022-05-01,64-82,"Finans-, fastighets- och företagstjänster",130,84
+2022-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",53,115
+2022-05-01,bransch_ospecificerad,Bransch ospecificerad,39,0
+2022-06-01,01-03,"Jord-, skogsbruk och fiske",4,2
+2022-06-01,05-39,Tillverkningsindustri m.fl.,31,119
+2022-06-01,41-43,Byggindustri,120,467
+2022-06-01,45,Handel med samt reparation av motorfordon,30,27
+2022-06-01,46,Parti- och provisionshandel utom med motorfordon,39,21
+2022-06-01,47,Detaljhandel utom med motorfordon,56,97
+2022-06-01,49-53,Transport och magasinsering,32,3
+2022-06-01,55,Hotell- och logiverksamhet,2,2
+2022-06-01,56,"Restaurang-, catering och barverksamhet",48,145
+2022-06-01,58-63,Information och kommunikation,33,17
+2022-06-01,64-82,"Finans-, fastighets- och företagstjänster",131,129
+2022-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,59
+2022-06-01,bransch_ospecificerad,Bransch ospecificerad,58,0
+2022-07-01,01-03,"Jord-, skogsbruk och fiske",6,37
+2022-07-01,05-39,Tillverkningsindustri m.fl.,15,29
+2022-07-01,41-43,Byggindustri,69,271
+2022-07-01,45,Handel med samt reparation av motorfordon,14,39
+2022-07-01,46,Parti- och provisionshandel utom med motorfordon,29,24
+2022-07-01,47,Detaljhandel utom med motorfordon,41,53
+2022-07-01,49-53,Transport och magasinsering,10,7
+2022-07-01,55,Hotell- och logiverksamhet,1,0
+2022-07-01,56,"Restaurang-, catering och barverksamhet",38,75
+2022-07-01,58-63,Information och kommunikation,14,2
+2022-07-01,64-82,"Finans-, fastighets- och företagstjänster",92,72
+2022-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",26,39
+2022-07-01,bransch_ospecificerad,Bransch ospecificerad,29,0
+2022-08-01,01-03,"Jord-, skogsbruk och fiske",3,5
+2022-08-01,05-39,Tillverkningsindustri m.fl.,27,253
+2022-08-01,41-43,Byggindustri,81,280
+2022-08-01,45,Handel med samt reparation av motorfordon,15,84
+2022-08-01,46,Parti- och provisionshandel utom med motorfordon,25,24
+2022-08-01,47,Detaljhandel utom med motorfordon,50,42
+2022-08-01,49-53,Transport och magasinsering,18,25
+2022-08-01,55,Hotell- och logiverksamhet,1,9
+2022-08-01,56,"Restaurang-, catering och barverksamhet",38,79
+2022-08-01,58-63,Information och kommunikation,12,4
+2022-08-01,64-82,"Finans-, fastighets- och företagstjänster",64,124
+2022-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",39,2943
+2022-08-01,bransch_ospecificerad,Bransch ospecificerad,18,0
+2022-09-01,01-03,"Jord-, skogsbruk och fiske",5,2
+2022-09-01,05-39,Tillverkningsindustri m.fl.,23,59
+2022-09-01,41-43,Byggindustri,99,209
+2022-09-01,45,Handel med samt reparation av motorfordon,33,11
+2022-09-01,46,Parti- och provisionshandel utom med motorfordon,30,67
+2022-09-01,47,Detaljhandel utom med motorfordon,68,141
+2022-09-01,49-53,Transport och magasinsering,26,134
+2022-09-01,55,Hotell- och logiverksamhet,3,13
+2022-09-01,56,"Restaurang-, catering och barverksamhet",52,153
+2022-09-01,58-63,Information och kommunikation,25,51
+2022-09-01,64-82,"Finans-, fastighets- och företagstjänster",103,130
+2022-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",42,100
+2022-09-01,bransch_ospecificerad,Bransch ospecificerad,24,0
+2022-10-01,01-03,"Jord-, skogsbruk och fiske",10,1
+2022-10-01,05-39,Tillverkningsindustri m.fl.,30,60
+2022-10-01,41-43,Byggindustri,129,528
+2022-10-01,45,Handel med samt reparation av motorfordon,33,31
+2022-10-01,46,Parti- och provisionshandel utom med motorfordon,59,67
+2022-10-01,47,Detaljhandel utom med motorfordon,81,368
+2022-10-01,49-53,Transport och magasinsering,34,10
+2022-10-01,55,Hotell- och logiverksamhet,5,26
+2022-10-01,56,"Restaurang-, catering och barverksamhet",80,245
+2022-10-01,58-63,Information och kommunikation,20,35
+2022-10-01,64-82,"Finans-, fastighets- och företagstjänster",128,284
+2022-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",71,269
+2022-10-01,bransch_ospecificerad,Bransch ospecificerad,50,0
+2022-11-01,01-03,"Jord-, skogsbruk och fiske",8,13
+2022-11-01,05-39,Tillverkningsindustri m.fl.,37,197
+2022-11-01,41-43,Byggindustri,158,290
+2022-11-01,45,Handel med samt reparation av motorfordon,48,25
+2022-11-01,46,Parti- och provisionshandel utom med motorfordon,55,55
+2022-11-01,47,Detaljhandel utom med motorfordon,92,103
+2022-11-01,49-53,Transport och magasinsering,41,182
+2022-11-01,55,Hotell- och logiverksamhet,2,16
+2022-11-01,56,"Restaurang-, catering och barverksamhet",96,272
+2022-11-01,58-63,Information och kommunikation,32,88
+2022-11-01,64-82,"Finans-, fastighets- och företagstjänster",173,180
+2022-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",76,175
+2022-11-01,bransch_ospecificerad,Bransch ospecificerad,59,0
+2022-12-01,01-03,"Jord-, skogsbruk och fiske",9,14
+2022-12-01,05-39,Tillverkningsindustri m.fl.,30,35
+2022-12-01,41-43,Byggindustri,126,369
+2022-12-01,45,Handel med samt reparation av motorfordon,39,27
+2022-12-01,46,Parti- och provisionshandel utom med motorfordon,39,15
+2022-12-01,47,Detaljhandel utom med motorfordon,73,106
+2022-12-01,49-53,Transport och magasinsering,32,52
+2022-12-01,55,Hotell- och logiverksamhet,2,0
+2022-12-01,56,"Restaurang-, catering och barverksamhet",64,178
+2022-12-01,58-63,Information och kommunikation,31,78
+2022-12-01,64-82,"Finans-, fastighets- och företagstjänster",151,279
+2022-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",77,144
+2022-12-01,bransch_ospecificerad,Bransch ospecificerad,53,0
+2023-01-01,01-03,"Jord-, skogsbruk och fiske",4,0
+2023-01-01,05-39,Tillverkningsindustri m.fl.,29,63
+2023-01-01,41-43,Byggindustri,140,452
+2023-01-01,45,Handel med samt reparation av motorfordon,44,73
+2023-01-01,46,Parti- och provisionshandel utom med motorfordon,48,65
+2023-01-01,47,Detaljhandel utom med motorfordon,80,167
+2023-01-01,49-53,Transport och magasinsering,43,87
+2023-01-01,55,Hotell- och logiverksamhet,3,5
+2023-01-01,56,"Restaurang-, catering och barverksamhet",44,296
+2023-01-01,58-63,Information och kommunikation,26,5
+2023-01-01,64-82,"Finans-, fastighets- och företagstjänster",138,399
+2023-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",70,121
+2023-01-01,bransch_ospecificerad,Bransch ospecificerad,40,0
+2023-02-01,01-03,"Jord-, skogsbruk och fiske",7,8
+2023-02-01,05-39,Tillverkningsindustri m.fl.,34,154
+2023-02-01,41-43,Byggindustri,106,283
+2023-02-01,45,Handel med samt reparation av motorfordon,37,38
+2023-02-01,46,Parti- och provisionshandel utom med motorfordon,28,23
+2023-02-01,47,Detaljhandel utom med motorfordon,72,97
+2023-02-01,49-53,Transport och magasinsering,32,115
+2023-02-01,55,Hotell- och logiverksamhet,3,3
+2023-02-01,56,"Restaurang-, catering och barverksamhet",50,173
+2023-02-01,58-63,Information och kommunikation,20,55
+2023-02-01,64-82,"Finans-, fastighets- och företagstjänster",133,194
+2023-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",55,151
+2023-02-01,bransch_ospecificerad,Bransch ospecificerad,29,0
+2023-03-01,01-03,"Jord-, skogsbruk och fiske",4,2
+2023-03-01,05-39,Tillverkningsindustri m.fl.,43,149
+2023-03-01,41-43,Byggindustri,133,367
+2023-03-01,45,Handel med samt reparation av motorfordon,22,12
+2023-03-01,46,Parti- och provisionshandel utom med motorfordon,40,39
+2023-03-01,47,Detaljhandel utom med motorfordon,87,161
+2023-03-01,49-53,Transport och magasinsering,22,144
+2023-03-01,55,Hotell- och logiverksamhet,4,44
+2023-03-01,56,"Restaurang-, catering och barverksamhet",57,105
+2023-03-01,58-63,Information och kommunikation,23,26
+2023-03-01,64-82,"Finans-, fastighets- och företagstjänster",116,177
+2023-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",54,506
+2023-03-01,bransch_ospecificerad,Bransch ospecificerad,26,0
+2023-04-01,01-03,"Jord-, skogsbruk och fiske",7,0
+2023-04-01,05-39,Tillverkningsindustri m.fl.,26,273
+2023-04-01,41-43,Byggindustri,113,242
+2023-04-01,45,Handel med samt reparation av motorfordon,29,31
+2023-04-01,46,Parti- och provisionshandel utom med motorfordon,43,44
+2023-04-01,47,Detaljhandel utom med motorfordon,61,129
+2023-04-01,49-53,Transport och magasinsering,27,109
+2023-04-01,55,Hotell- och logiverksamhet,5,4
+2023-04-01,56,"Restaurang-, catering och barverksamhet",43,78
+2023-04-01,58-63,Information och kommunikation,21,9
+2023-04-01,64-82,"Finans-, fastighets- och företagstjänster",112,197
+2023-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",56,88
+2023-04-01,bransch_ospecificerad,Bransch ospecificerad,42,0
+2023-05-01,01-03,"Jord-, skogsbruk och fiske",8,1
+2023-05-01,05-39,Tillverkningsindustri m.fl.,29,41
+2023-05-01,41-43,Byggindustri,148,352
+2023-05-01,45,Handel med samt reparation av motorfordon,29,46
+2023-05-01,46,Parti- och provisionshandel utom med motorfordon,64,46
+2023-05-01,47,Detaljhandel utom med motorfordon,77,96
+2023-05-01,49-53,Transport och magasinsering,41,206
+2023-05-01,55,Hotell- och logiverksamhet,4,32
+2023-05-01,56,"Restaurang-, catering och barverksamhet",82,118
+2023-05-01,58-63,Information och kommunikation,33,4
+2023-05-01,64-82,"Finans-, fastighets- och företagstjänster",186,173
+2023-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",76,130
+2023-05-01,bransch_ospecificerad,Bransch ospecificerad,47,0
+2023-06-01,01-03,"Jord-, skogsbruk och fiske",3,4
+2023-06-01,05-39,Tillverkningsindustri m.fl.,43,119
+2023-06-01,41-43,Byggindustri,155,377
+2023-06-01,45,Handel med samt reparation av motorfordon,40,48
+2023-06-01,46,Parti- och provisionshandel utom med motorfordon,51,48
+2023-06-01,47,Detaljhandel utom med motorfordon,80,107
+2023-06-01,49-53,Transport och magasinsering,43,24
+2023-06-01,55,Hotell- och logiverksamhet,5,2
+2023-06-01,56,"Restaurang-, catering och barverksamhet",90,280
+2023-06-01,58-63,Information och kommunikation,50,74
+2023-06-01,64-82,"Finans-, fastighets- och företagstjänster",169,423
+2023-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",94,204
+2023-06-01,bransch_ospecificerad,Bransch ospecificerad,68,0
+2023-07-01,01-03,"Jord-, skogsbruk och fiske",8,0
+2023-07-01,05-39,Tillverkningsindustri m.fl.,23,180
+2023-07-01,41-43,Byggindustri,102,255
+2023-07-01,45,Handel med samt reparation av motorfordon,27,14
+2023-07-01,46,Parti- och provisionshandel utom med motorfordon,42,39
+2023-07-01,47,Detaljhandel utom med motorfordon,77,147
+2023-07-01,49-53,Transport och magasinsering,29,39
+2023-07-01,55,Hotell- och logiverksamhet,5,1
+2023-07-01,56,"Restaurang-, catering och barverksamhet",50,166
+2023-07-01,58-63,Information och kommunikation,32,92
+2023-07-01,64-82,"Finans-, fastighets- och företagstjänster",136,309
+2023-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",74,251
+2023-07-01,bransch_ospecificerad,Bransch ospecificerad,35,0
+2023-08-01,01-03,"Jord-, skogsbruk och fiske",5,3
+2023-08-01,05-39,Tillverkningsindustri m.fl.,34,426
+2023-08-01,41-43,Byggindustri,131,691
+2023-08-01,45,Handel med samt reparation av motorfordon,31,17
+2023-08-01,46,Parti- och provisionshandel utom med motorfordon,19,27
+2023-08-01,47,Detaljhandel utom med motorfordon,62,88
+2023-08-01,49-53,Transport och magasinsering,28,29
+2023-08-01,55,Hotell- och logiverksamhet,4,9
+2023-08-01,56,"Restaurang-, catering och barverksamhet",42,209
+2023-08-01,58-63,Information och kommunikation,23,71
+2023-08-01,64-82,"Finans-, fastighets- och företagstjänster",104,91
+2023-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",46,251
+2023-08-01,bransch_ospecificerad,Bransch ospecificerad,35,0
+2023-09-01,01-03,"Jord-, skogsbruk och fiske",8,5
+2023-09-01,05-39,Tillverkningsindustri m.fl.,20,63
+2023-09-01,41-43,Byggindustri,135,435
+2023-09-01,45,Handel med samt reparation av motorfordon,26,11
+2023-09-01,46,Parti- och provisionshandel utom med motorfordon,39,53
+2023-09-01,47,Detaljhandel utom med motorfordon,69,106
+2023-09-01,49-53,Transport och magasinsering,20,59
+2023-09-01,55,Hotell- och logiverksamhet,2,8
+2023-09-01,56,"Restaurang-, catering och barverksamhet",67,234
+2023-09-01,58-63,Information och kommunikation,34,30
+2023-09-01,64-82,"Finans-, fastighets- och företagstjänster",124,272
+2023-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",59,71
+2023-09-01,bransch_ospecificerad,Bransch ospecificerad,48,0
+2023-10-01,01-03,"Jord-, skogsbruk och fiske",5,0
+2023-10-01,05-39,Tillverkningsindustri m.fl.,43,116
+2023-10-01,41-43,Byggindustri,166,887
+2023-10-01,45,Handel med samt reparation av motorfordon,36,50
+2023-10-01,46,Parti- och provisionshandel utom med motorfordon,46,30
+2023-10-01,47,Detaljhandel utom med motorfordon,84,170
+2023-10-01,49-53,Transport och magasinsering,41,206
+2023-10-01,55,Hotell- och logiverksamhet,7,39
+2023-10-01,56,"Restaurang-, catering och barverksamhet",85,345
+2023-10-01,58-63,Information och kommunikation,47,207
+2023-10-01,64-82,"Finans-, fastighets- och företagstjänster",152,307
+2023-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",78,99
+2023-10-01,bransch_ospecificerad,Bransch ospecificerad,70,0
+2023-11-01,01-03,"Jord-, skogsbruk och fiske",8,15
+2023-11-01,05-39,Tillverkningsindustri m.fl.,48,418
+2023-11-01,41-43,Byggindustri,202,675
+2023-11-01,45,Handel med samt reparation av motorfordon,34,16
+2023-11-01,46,Parti- och provisionshandel utom med motorfordon,49,68
+2023-11-01,47,Detaljhandel utom med motorfordon,107,182
+2023-11-01,49-53,Transport och magasinsering,38,280
+2023-11-01,55,Hotell- och logiverksamhet,8,55
+2023-11-01,56,"Restaurang-, catering och barverksamhet",76,168
+2023-11-01,58-63,Information och kommunikation,49,64
+2023-11-01,64-82,"Finans-, fastighets- och företagstjänster",222,589
+2023-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",70,90
+2023-11-01,bransch_ospecificerad,Bransch ospecificerad,76,0
+2023-12-01,01-03,"Jord-, skogsbruk och fiske",8,42
+2023-12-01,05-39,Tillverkningsindustri m.fl.,32,251
+2023-12-01,41-43,Byggindustri,194,641
+2023-12-01,45,Handel med samt reparation av motorfordon,52,14
+2023-12-01,46,Parti- och provisionshandel utom med motorfordon,55,84
+2023-12-01,47,Detaljhandel utom med motorfordon,89,87
+2023-12-01,49-53,Transport och magasinsering,44,98
+2023-12-01,55,Hotell- och logiverksamhet,3,8
+2023-12-01,56,"Restaurang-, catering och barverksamhet",77,257
+2023-12-01,58-63,Information och kommunikation,43,85
+2023-12-01,64-82,"Finans-, fastighets- och företagstjänster",178,303
+2023-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",76,96
+2023-12-01,bransch_ospecificerad,Bransch ospecificerad,69,0
+2024-01-01,01-03,"Jord-, skogsbruk och fiske",5,111
+2024-01-01,05-39,Tillverkningsindustri m.fl.,53,137
+2024-01-01,41-43,Byggindustri,227,767
+2024-01-01,45,Handel med samt reparation av motorfordon,53,33
+2024-01-01,46,Parti- och provisionshandel utom med motorfordon,69,96
+2024-01-01,47,Detaljhandel utom med motorfordon,97,414
+2024-01-01,49-53,Transport och magasinsering,50,291
+2024-01-01,55,Hotell- och logiverksamhet,9,0
+2024-01-01,56,"Restaurang-, catering och barverksamhet",103,412
+2024-01-01,58-63,Information och kommunikation,50,62
+2024-01-01,64-82,"Finans-, fastighets- och företagstjänster",209,254
+2024-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",87,808
+2024-01-01,bransch_ospecificerad,Bransch ospecificerad,98,0
+2024-02-01,01-03,"Jord-, skogsbruk och fiske",5,40
+2024-02-01,05-39,Tillverkningsindustri m.fl.,44,281
+2024-02-01,41-43,Byggindustri,208,563
+2024-02-01,45,Handel med samt reparation av motorfordon,46,181
+2024-02-01,46,Parti- och provisionshandel utom med motorfordon,47,56
+2024-02-01,47,Detaljhandel utom med motorfordon,81,147
+2024-02-01,49-53,Transport och magasinsering,41,187
+2024-02-01,55,Hotell- och logiverksamhet,3,11
+2024-02-01,56,"Restaurang-, catering och barverksamhet",88,259
+2024-02-01,58-63,Information och kommunikation,37,95
+2024-02-01,64-82,"Finans-, fastighets- och företagstjänster",226,290
+2024-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",77,68
+2024-02-01,bransch_ospecificerad,Bransch ospecificerad,98,0
+2024-03-01,01-03,"Jord-, skogsbruk och fiske",11,4
+2024-03-01,05-39,Tillverkningsindustri m.fl.,41,218
+2024-03-01,41-43,Byggindustri,162,482
+2024-03-01,45,Handel med samt reparation av motorfordon,38,27
+2024-03-01,46,Parti- och provisionshandel utom med motorfordon,38,53
+2024-03-01,47,Detaljhandel utom med motorfordon,82,134
+2024-03-01,49-53,Transport och magasinsering,48,275
+2024-03-01,55,Hotell- och logiverksamhet,6,9
+2024-03-01,56,"Restaurang-, catering och barverksamhet",75,397
+2024-03-01,58-63,Information och kommunikation,39,21
+2024-03-01,64-82,"Finans-, fastighets- och företagstjänster",178,379
+2024-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",72,279
+2024-03-01,bransch_ospecificerad,Bransch ospecificerad,84,0
+2024-04-01,01-03,"Jord-, skogsbruk och fiske",6,2
+2024-04-01,05-39,Tillverkningsindustri m.fl.,37,89
+2024-04-01,41-43,Byggindustri,187,565
+2024-04-01,45,Handel med samt reparation av motorfordon,52,16
+2024-04-01,46,Parti- och provisionshandel utom med motorfordon,47,74
+2024-04-01,47,Detaljhandel utom med motorfordon,107,522
+2024-04-01,49-53,Transport och magasinsering,43,84
+2024-04-01,55,Hotell- och logiverksamhet,8,9
+2024-04-01,56,"Restaurang-, catering och barverksamhet",80,208
+2024-04-01,58-63,Information och kommunikation,58,57
+2024-04-01,64-82,"Finans-, fastighets- och företagstjänster",263,311
+2024-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",75,65
+2024-04-01,bransch_ospecificerad,Bransch ospecificerad,71,0
+2024-05-01,01-03,"Jord-, skogsbruk och fiske",5,7
+2024-05-01,05-39,Tillverkningsindustri m.fl.,49,100
+2024-05-01,41-43,Byggindustri,185,507
+2024-05-01,45,Handel med samt reparation av motorfordon,46,37
+2024-05-01,46,Parti- och provisionshandel utom med motorfordon,38,17
+2024-05-01,47,Detaljhandel utom med motorfordon,84,61
+2024-05-01,49-53,Transport och magasinsering,42,149
+2024-05-01,55,Hotell- och logiverksamhet,2,4
+2024-05-01,56,"Restaurang-, catering och barverksamhet",72,416
+2024-05-01,58-63,Information och kommunikation,39,133
+2024-05-01,64-82,"Finans-, fastighets- och företagstjänster",233,311
+2024-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",84,236
+2024-05-01,bransch_ospecificerad,Bransch ospecificerad,59,0
+2024-06-01,01-03,"Jord-, skogsbruk och fiske",7,22
+2024-06-01,05-39,Tillverkningsindustri m.fl.,28,1509
+2024-06-01,41-43,Byggindustri,181,362
+2024-06-01,45,Handel med samt reparation av motorfordon,38,11
+2024-06-01,46,Parti- och provisionshandel utom med motorfordon,58,68
+2024-06-01,47,Detaljhandel utom med motorfordon,75,50
+2024-06-01,49-53,Transport och magasinsering,43,56
+2024-06-01,55,Hotell- och logiverksamhet,1,0
+2024-06-01,56,"Restaurang-, catering och barverksamhet",73,163
+2024-06-01,58-63,Information och kommunikation,47,48
+2024-06-01,64-82,"Finans-, fastighets- och företagstjänster",208,395
+2024-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",87,170
+2024-06-01,bransch_ospecificerad,Bransch ospecificerad,69,0
+2024-07-01,01-03,"Jord-, skogsbruk och fiske",6,0
+2024-07-01,05-39,Tillverkningsindustri m.fl.,40,272
+2024-07-01,41-43,Byggindustri,122,585
+2024-07-01,45,Handel med samt reparation av motorfordon,34,47
+2024-07-01,46,Parti- och provisionshandel utom med motorfordon,40,109
+2024-07-01,47,Detaljhandel utom med motorfordon,79,191
+2024-07-01,49-53,Transport och magasinsering,37,188
+2024-07-01,55,Hotell- och logiverksamhet,1,0
+2024-07-01,56,"Restaurang-, catering och barverksamhet",61,159
+2024-07-01,58-63,Information och kommunikation,31,112
+2024-07-01,64-82,"Finans-, fastighets- och företagstjänster",166,257
+2024-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",68,195
+2024-07-01,bransch_ospecificerad,Bransch ospecificerad,43,0
+2024-08-01,01-03,"Jord-, skogsbruk och fiske",2,4
+2024-08-01,05-39,Tillverkningsindustri m.fl.,24,120
+2024-08-01,41-43,Byggindustri,111,409
+2024-08-01,45,Handel med samt reparation av motorfordon,28,49
+2024-08-01,46,Parti- och provisionshandel utom med motorfordon,37,57
+2024-08-01,47,Detaljhandel utom med motorfordon,50,152
+2024-08-01,49-53,Transport och magasinsering,21,39
+2024-08-01,55,Hotell- och logiverksamhet,6,3
+2024-08-01,56,"Restaurang-, catering och barverksamhet",40,103
+2024-08-01,58-63,Information och kommunikation,27,24
+2024-08-01,64-82,"Finans-, fastighets- och företagstjänster",117,171
+2024-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",44,121
+2024-08-01,bransch_ospecificerad,Bransch ospecificerad,28,0
+2024-09-01,01-03,"Jord-, skogsbruk och fiske",9,4
+2024-09-01,05-39,Tillverkningsindustri m.fl.,34,239
+2024-09-01,41-43,Byggindustri,118,356
+2024-09-01,45,Handel med samt reparation av motorfordon,33,121
+2024-09-01,46,Parti- och provisionshandel utom med motorfordon,40,57
+2024-09-01,47,Detaljhandel utom med motorfordon,63,99
+2024-09-01,49-53,Transport och magasinsering,28,74
+2024-09-01,55,Hotell- och logiverksamhet,6,15
+2024-09-01,56,"Restaurang-, catering och barverksamhet",62,227
+2024-09-01,58-63,Information och kommunikation,51,170
+2024-09-01,64-82,"Finans-, fastighets- och företagstjänster",182,410
+2024-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",58,276
+2024-09-01,bransch_ospecificerad,Bransch ospecificerad,87,0
+2024-10-01,01-03,"Jord-, skogsbruk och fiske",7,10
+2024-10-01,05-39,Tillverkningsindustri m.fl.,51,162
+2024-10-01,41-43,Byggindustri,145,406
+2024-10-01,45,Handel med samt reparation av motorfordon,44,65
+2024-10-01,46,Parti- och provisionshandel utom med motorfordon,45,159
+2024-10-01,47,Detaljhandel utom med motorfordon,93,206
+2024-10-01,49-53,Transport och magasinsering,37,56
+2024-10-01,55,Hotell- och logiverksamhet,8,166
+2024-10-01,56,"Restaurang-, catering och barverksamhet",79,293
+2024-10-01,58-63,Information och kommunikation,39,23
+2024-10-01,64-82,"Finans-, fastighets- och företagstjänster",181,622
+2024-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",57,117
+2024-10-01,bransch_ospecificerad,Bransch ospecificerad,83,0
+2024-11-01,01-03,"Jord-, skogsbruk och fiske",10,0
+2024-11-01,05-39,Tillverkningsindustri m.fl.,41,85
+2024-11-01,41-43,Byggindustri,192,520
+2024-11-01,45,Handel med samt reparation av motorfordon,51,34
+2024-11-01,46,Parti- och provisionshandel utom med motorfordon,57,69
+2024-11-01,47,Detaljhandel utom med motorfordon,69,54
+2024-11-01,49-53,Transport och magasinsering,43,97
+2024-11-01,55,Hotell- och logiverksamhet,7,41
+2024-11-01,56,"Restaurang-, catering och barverksamhet",94,361
+2024-11-01,58-63,Information och kommunikation,42,30
+2024-11-01,64-82,"Finans-, fastighets- och företagstjänster",211,898
+2024-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",87,152
+2024-11-01,bransch_ospecificerad,Bransch ospecificerad,94,0
+2024-12-01,01-03,"Jord-, skogsbruk och fiske",3,25
+2024-12-01,05-39,Tillverkningsindustri m.fl.,50,184
+2024-12-01,41-43,Byggindustri,194,353
+2024-12-01,45,Handel med samt reparation av motorfordon,49,22
+2024-12-01,46,Parti- och provisionshandel utom med motorfordon,48,50
+2024-12-01,47,Detaljhandel utom med motorfordon,87,104
+2024-12-01,49-53,Transport och magasinsering,40,136
+2024-12-01,55,Hotell- och logiverksamhet,9,19
+2024-12-01,56,"Restaurang-, catering och barverksamhet",116,486
+2024-12-01,58-63,Information och kommunikation,34,159
+2024-12-01,64-82,"Finans-, fastighets- och företagstjänster",214,289
+2024-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",81,285
+2024-12-01,bransch_ospecificerad,Bransch ospecificerad,64,1
+2025-01-01,01-03,"Jord-, skogsbruk och fiske",15,14
+2025-01-01,05-39,Tillverkningsindustri m.fl.,34,50
+2025-01-01,41-43,Byggindustri,198,1356
+2025-01-01,45,Handel med samt reparation av motorfordon,47,35
+2025-01-01,46,Parti- och provisionshandel utom med motorfordon,54,166
+2025-01-01,47,Detaljhandel utom med motorfordon,95,279
+2025-01-01,49-53,Transport och magasinsering,49,157
+2025-01-01,55,Hotell- och logiverksamhet,9,17
+2025-01-01,56,"Restaurang-, catering och barverksamhet",92,377
+2025-01-01,58-63,Information och kommunikation,29,233
+2025-01-01,64-82,"Finans-, fastighets- och företagstjänster",217,318
+2025-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",64,122
+2025-01-01,bransch_ospecificerad,Bransch ospecificerad,52,0
+2025-02-01,01-03,"Jord-, skogsbruk och fiske",5,5
+2025-02-01,05-39,Tillverkningsindustri m.fl.,53,113
+2025-02-01,41-43,Byggindustri,180,402
+2025-02-01,45,Handel med samt reparation av motorfordon,56,27
+2025-02-01,46,Parti- och provisionshandel utom med motorfordon,58,54
+2025-02-01,47,Detaljhandel utom med motorfordon,100,170
+2025-02-01,49-53,Transport och magasinsering,52,112
+2025-02-01,55,Hotell- och logiverksamhet,3,25
+2025-02-01,56,"Restaurang-, catering och barverksamhet",89,183
+2025-02-01,58-63,Information och kommunikation,41,38
+2025-02-01,64-82,"Finans-, fastighets- och företagstjänster",210,251
+2025-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",80,64
+2025-02-01,bransch_ospecificerad,Bransch ospecificerad,51,0
+2025-03-01,01-03,"Jord-, skogsbruk och fiske",3,1
+2025-03-01,05-39,Tillverkningsindustri m.fl.,49,2190
+2025-03-01,41-43,Byggindustri,190,374
+2025-03-01,45,Handel med samt reparation av motorfordon,45,44
+2025-03-01,46,Parti- och provisionshandel utom med motorfordon,49,75
+2025-03-01,47,Detaljhandel utom med motorfordon,86,314
+2025-03-01,49-53,Transport och magasinsering,48,192
+2025-03-01,55,Hotell- och logiverksamhet,9,18
+2025-03-01,56,"Restaurang-, catering och barverksamhet",122,231
+2025-03-01,58-63,Information och kommunikation,42,119
+2025-03-01,64-82,"Finans-, fastighets- och företagstjänster",201,1560
+2025-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",75,291
+2025-03-01,bransch_ospecificerad,Bransch ospecificerad,72,0
+2025-04-01,01-03,"Jord-, skogsbruk och fiske",7,13
+2025-04-01,05-39,Tillverkningsindustri m.fl.,39,148
+2025-04-01,41-43,Byggindustri,192,506
+2025-04-01,45,Handel med samt reparation av motorfordon,41,39
+2025-04-01,46,Parti- och provisionshandel utom med motorfordon,58,17
+2025-04-01,47,Detaljhandel utom med motorfordon,84,218
+2025-04-01,49-53,Transport och magasinsering,53,110
+2025-04-01,55,Hotell- och logiverksamhet,7,48
+2025-04-01,56,"Restaurang-, catering och barverksamhet",85,172
+2025-04-01,58-63,Information och kommunikation,63,130
+2025-04-01,64-82,"Finans-, fastighets- och företagstjänster",217,202
+2025-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",69,473
+2025-04-01,bransch_ospecificerad,Bransch ospecificerad,100,0
+2025-05-01,01-03,"Jord-, skogsbruk och fiske",3,9
+2025-05-01,05-39,Tillverkningsindustri m.fl.,42,77
+2025-05-01,41-43,Byggindustri,188,236
+2025-05-01,45,Handel med samt reparation av motorfordon,53,25
+2025-05-01,46,Parti- och provisionshandel utom med motorfordon,59,64
+2025-05-01,47,Detaljhandel utom med motorfordon,87,112
+2025-05-01,49-53,Transport och magasinsering,41,78
+2025-05-01,55,Hotell- och logiverksamhet,9,12
+2025-05-01,56,"Restaurang-, catering och barverksamhet",82,169
+2025-05-01,58-63,Information och kommunikation,40,95
+2025-05-01,64-82,"Finans-, fastighets- och företagstjänster",226,342
+2025-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",81,128
+2025-05-01,bransch_ospecificerad,Bransch ospecificerad,65,0
+2025-06-01,01-03,"Jord-, skogsbruk och fiske",8,0
+2025-06-01,05-39,Tillverkningsindustri m.fl.,50,70
+2025-06-01,41-43,Byggindustri,149,421
+2025-06-01,45,Handel med samt reparation av motorfordon,38,42
+2025-06-01,46,Parti- och provisionshandel utom med motorfordon,54,58
+2025-06-01,47,Detaljhandel utom med motorfordon,87,368
+2025-06-01,49-53,Transport och magasinsering,48,14
+2025-06-01,55,Hotell- och logiverksamhet,2,1
+2025-06-01,56,"Restaurang-, catering och barverksamhet",78,250
+2025-06-01,58-63,Information och kommunikation,58,77
+2025-06-01,64-82,"Finans-, fastighets- och företagstjänster",234,869
+2025-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",83,504
+2025-06-01,bransch_ospecificerad,Bransch ospecificerad,77,0
+2025-07-01,01-03,"Jord-, skogsbruk och fiske",6,0
+2025-07-01,05-39,Tillverkningsindustri m.fl.,25,117
+2025-07-01,41-43,Byggindustri,98,365
+2025-07-01,45,Handel med samt reparation av motorfordon,21,17
+2025-07-01,46,Parti- och provisionshandel utom med motorfordon,23,4
+2025-07-01,47,Detaljhandel utom med motorfordon,76,91
+2025-07-01,49-53,Transport och magasinsering,23,54
+2025-07-01,55,Hotell- och logiverksamhet,0,0
+2025-07-01,56,"Restaurang-, catering och barverksamhet",46,126
+2025-07-01,58-63,Information och kommunikation,26,19
+2025-07-01,64-82,"Finans-, fastighets- och företagstjänster",132,138
+2025-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",47,408
+2025-07-01,bransch_ospecificerad,Bransch ospecificerad,30,0
+2025-08-01,01-03,"Jord-, skogsbruk och fiske",7,37
+2025-08-01,05-39,Tillverkningsindustri m.fl.,24,168
+2025-08-01,41-43,Byggindustri,89,261
+2025-08-01,45,Handel med samt reparation av motorfordon,23,21
+2025-08-01,46,Parti- och provisionshandel utom med motorfordon,21,28
+2025-08-01,47,Detaljhandel utom med motorfordon,52,97
+2025-08-01,49-53,Transport och magasinsering,14,28
+2025-08-01,55,Hotell- och logiverksamhet,6,18
+2025-08-01,56,"Restaurang-, catering och barverksamhet",46,118
+2025-08-01,58-63,Information och kommunikation,27,37
+2025-08-01,64-82,"Finans-, fastighets- och företagstjänster",98,252
+2025-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",46,137
+2025-08-01,bransch_ospecificerad,Bransch ospecificerad,31,0
+2025-09-01,01-03,"Jord-, skogsbruk och fiske",5,3
+2025-09-01,05-39,Tillverkningsindustri m.fl.,38,216
+2025-09-01,41-43,Byggindustri,138,240
+2025-09-01,45,Handel med samt reparation av motorfordon,39,141
+2025-09-01,46,Parti- och provisionshandel utom med motorfordon,37,28
+2025-09-01,47,Detaljhandel utom med motorfordon,84,93
+2025-09-01,49-53,Transport och magasinsering,40,341
+2025-09-01,55,Hotell- och logiverksamhet,4,44
+2025-09-01,56,"Restaurang-, catering och barverksamhet",78,174
+2025-09-01,58-63,Information och kommunikation,31,14
+2025-09-01,64-82,"Finans-, fastighets- och företagstjänster",168,161
+2025-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",65,43
+2025-09-01,bransch_ospecificerad,Bransch ospecificerad,84,0
+2025-10-01,01-03,"Jord-, skogsbruk och fiske",9,2
+2025-10-01,05-39,Tillverkningsindustri m.fl.,49,180
+2025-10-01,41-43,Byggindustri,186,330
+2025-10-01,45,Handel med samt reparation av motorfordon,49,56
+2025-10-01,46,Parti- och provisionshandel utom med motorfordon,38,8
+2025-10-01,47,Detaljhandel utom med motorfordon,79,110
+2025-10-01,49-53,Transport och magasinsering,57,129
+2025-10-01,55,Hotell- och logiverksamhet,5,43
+2025-10-01,56,"Restaurang-, catering och barverksamhet",87,223
+2025-10-01,58-63,Information och kommunikation,58,35
+2025-10-01,64-82,"Finans-, fastighets- och företagstjänster",230,411
+2025-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",102,201
+2025-10-01,bransch_ospecificerad,Bransch ospecificerad,79,8
+2025-11-01,01-03,"Jord-, skogsbruk och fiske",10,7
+2025-11-01,05-39,Tillverkningsindustri m.fl.,47,86
+2025-11-01,41-43,Byggindustri,156,242
+2025-11-01,45,Handel med samt reparation av motorfordon,32,7
+2025-11-01,46,Parti- och provisionshandel utom med motorfordon,58,54
+2025-11-01,47,Detaljhandel utom med motorfordon,94,106
+2025-11-01,49-53,Transport och magasinsering,47,77
+2025-11-01,55,Hotell- och logiverksamhet,8,68
+2025-11-01,56,"Restaurang-, catering och barverksamhet",82,194
+2025-11-01,58-63,Information och kommunikation,52,49
+2025-11-01,64-82,"Finans-, fastighets- och företagstjänster",219,303
+2025-11-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",87,124
+2025-11-01,bransch_ospecificerad,Bransch ospecificerad,92,0
+2025-12-01,01-03,"Jord-, skogsbruk och fiske",8,7
+2025-12-01,05-39,Tillverkningsindustri m.fl.,40,185
+2025-12-01,41-43,Byggindustri,169,443
+2025-12-01,45,Handel med samt reparation av motorfordon,55,36
+2025-12-01,46,Parti- och provisionshandel utom med motorfordon,56,135
+2025-12-01,47,Detaljhandel utom med motorfordon,94,176
+2025-12-01,49-53,Transport och magasinsering,47,17
+2025-12-01,55,Hotell- och logiverksamhet,9,15
+2025-12-01,56,"Restaurang-, catering och barverksamhet",74,182
+2025-12-01,58-63,Information och kommunikation,54,55
+2025-12-01,64-82,"Finans-, fastighets- och företagstjänster",203,179
+2025-12-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",70,286
+2025-12-01,bransch_ospecificerad,Bransch ospecificerad,111,0
+2026-01-01,01-03,"Jord-, skogsbruk och fiske",8,49
+2026-01-01,05-39,Tillverkningsindustri m.fl.,39,146
+2026-01-01,41-43,Byggindustri,175,470
+2026-01-01,45,Handel med samt reparation av motorfordon,56,62
+2026-01-01,46,Parti- och provisionshandel utom med motorfordon,49,17
+2026-01-01,47,Detaljhandel utom med motorfordon,74,55
+2026-01-01,49-53,Transport och magasinsering,49,24
+2026-01-01,55,Hotell- och logiverksamhet,5,31
+2026-01-01,56,"Restaurang-, catering och barverksamhet",74,154
+2026-01-01,58-63,Information och kommunikation,51,72
+2026-01-01,64-82,"Finans-, fastighets- och företagstjänster",173,264
+2026-01-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",64,118
+2026-01-01,bransch_ospecificerad,Bransch ospecificerad,47,0
+2026-02-01,01-03,"Jord-, skogsbruk och fiske",11,5
+2026-02-01,05-39,Tillverkningsindustri m.fl.,41,106
+2026-02-01,41-43,Byggindustri,182,428
+2026-02-01,45,Handel med samt reparation av motorfordon,43,41
+2026-02-01,46,Parti- och provisionshandel utom med motorfordon,60,73
+2026-02-01,47,Detaljhandel utom med motorfordon,88,127
+2026-02-01,49-53,Transport och magasinsering,57,362
+2026-02-01,55,Hotell- och logiverksamhet,5,9
+2026-02-01,56,"Restaurang-, catering och barverksamhet",79,132
+2026-02-01,58-63,Information och kommunikation,39,30
+2026-02-01,64-82,"Finans-, fastighets- och företagstjänster",193,329
+2026-02-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",63,51
+2026-02-01,bransch_ospecificerad,Bransch ospecificerad,74,32
+2026-03-01,01-03,"Jord-, skogsbruk och fiske",11,11
+2026-03-01,05-39,Tillverkningsindustri m.fl.,45,88
+2026-03-01,41-43,Byggindustri,211,258
+2026-03-01,45,Handel med samt reparation av motorfordon,46,18
+2026-03-01,46,Parti- och provisionshandel utom med motorfordon,55,620
+2026-03-01,47,Detaljhandel utom med motorfordon,94,134
+2026-03-01,49-53,Transport och magasinsering,57,143
+2026-03-01,55,Hotell- och logiverksamhet,3,5
+2026-03-01,56,"Restaurang-, catering och barverksamhet",86,200
+2026-03-01,58-63,Information och kommunikation,51,32
+2026-03-01,64-82,"Finans-, fastighets- och företagstjänster",231,255
+2026-03-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",86,145
+2026-03-01,bransch_ospecificerad,Bransch ospecificerad,47,1
+2026-04-01,01-03,"Jord-, skogsbruk och fiske",13,13
+2026-04-01,05-39,Tillverkningsindustri m.fl.,41,192
+2026-04-01,41-43,Byggindustri,169,274
+2026-04-01,45,Handel med samt reparation av motorfordon,43,14
+2026-04-01,46,Parti- och provisionshandel utom med motorfordon,54,36
+2026-04-01,47,Detaljhandel utom med motorfordon,75,69
+2026-04-01,49-53,Transport och magasinsering,41,150
+2026-04-01,55,Hotell- och logiverksamhet,5,13
+2026-04-01,56,"Restaurang-, catering och barverksamhet",63,172
+2026-04-01,58-63,Information och kommunikation,54,39
+2026-04-01,64-82,"Finans-, fastighets- och företagstjänster",192,305
+2026-04-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",79,568
+2026-04-01,bransch_ospecificerad,Bransch ospecificerad,45,0
+2026-05-01,01-03,"Jord-, skogsbruk och fiske",13,5
+2026-05-01,05-39,Tillverkningsindustri m.fl.,35,17
+2026-05-01,41-43,Byggindustri,166,227
+2026-05-01,45,Handel med samt reparation av motorfordon,49,125
+2026-05-01,46,Parti- och provisionshandel utom med motorfordon,49,9
+2026-05-01,47,Detaljhandel utom med motorfordon,66,27
+2026-05-01,49-53,Transport och magasinsering,53,98
+2026-05-01,55,Hotell- och logiverksamhet,4,0
+2026-05-01,56,"Restaurang-, catering och barverksamhet",77,82
+2026-05-01,58-63,Information och kommunikation,55,46
+2026-05-01,64-82,"Finans-, fastighets- och företagstjänster",214,140
+2026-05-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",69,80
+2026-05-01,bransch_ospecificerad,Bransch ospecificerad,71,0
+2026-06-01,01-03,"Jord-, skogsbruk och fiske",14,27
+2026-06-01,05-39,Tillverkningsindustri m.fl.,48,61
+2026-06-01,41-43,Byggindustri,176,247
+2026-06-01,45,Handel med samt reparation av motorfordon,48,4
+2026-06-01,46,Parti- och provisionshandel utom med motorfordon,48,98
+2026-06-01,47,Detaljhandel utom med motorfordon,74,27
+2026-06-01,49-53,Transport och magasinsering,44,79
+2026-06-01,55,Hotell- och logiverksamhet,2,0
+2026-06-01,56,"Restaurang-, catering och barverksamhet",83,108
+2026-06-01,58-63,Information och kommunikation,61,52
+2026-06-01,64-82,"Finans-, fastighets- och företagstjänster",231,388
+2026-06-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",84,208
+2026-06-01,bransch_ospecificerad,Bransch ospecificerad,70,0
+2026-07-01,01-03,"Jord-, skogsbruk och fiske",4,20
+2026-07-01,05-39,Tillverkningsindustri m.fl.,28,61
+2026-07-01,41-43,Byggindustri,103,322
+2026-07-01,45,Handel med samt reparation av motorfordon,28,33
+2026-07-01,46,Parti- och provisionshandel utom med motorfordon,39,31
+2026-07-01,47,Detaljhandel utom med motorfordon,43,21
+2026-07-01,49-53,Transport och magasinsering,30,84
+2026-07-01,55,Hotell- och logiverksamhet,4,50
+2026-07-01,56,"Restaurang-, catering och barverksamhet",55,129
+2026-07-01,58-63,Information och kommunikation,40,21
+2026-07-01,64-82,"Finans-, fastighets- och företagstjänster",120,183
+2026-07-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",41,46
+2026-07-01,bransch_ospecificerad,Bransch ospecificerad,45,0
+2026-08-01,01-03,"Jord-, skogsbruk och fiske",8,29
+2026-08-01,05-39,Tillverkningsindustri m.fl.,16,30
+2026-08-01,41-43,Byggindustri,85,239
+2026-08-01,45,Handel med samt reparation av motorfordon,23,11
+2026-08-01,46,Parti- och provisionshandel utom med motorfordon,19,29
+2026-08-01,47,Detaljhandel utom med motorfordon,59,48
+2026-08-01,49-53,Transport och magasinsering,15,43
+2026-08-01,55,Hotell- och logiverksamhet,0,0
+2026-08-01,56,"Restaurang-, catering och barverksamhet",37,73
+2026-08-01,58-63,Information och kommunikation,24,35
+2026-08-01,64-82,"Finans-, fastighets- och företagstjänster",116,175
+2026-08-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",51,54
+2026-08-01,bransch_ospecificerad,Bransch ospecificerad,34,0
+2026-09-01,01-03,"Jord-, skogsbruk och fiske",9,4
+2026-09-01,05-39,Tillverkningsindustri m.fl.,34,96
+2026-09-01,41-43,Byggindustri,149,415
+2026-09-01,45,Handel med samt reparation av motorfordon,52,36
+2026-09-01,46,Parti- och provisionshandel utom med motorfordon,59,224
+2026-09-01,47,Detaljhandel utom med motorfordon,73,254
+2026-09-01,49-53,Transport och magasinsering,39,72
+2026-09-01,55,Hotell- och logiverksamhet,6,0
+2026-09-01,56,"Restaurang-, catering och barverksamhet",58,424
+2026-09-01,58-63,Information och kommunikation,43,54
+2026-09-01,64-82,"Finans-, fastighets- och företagstjänster",192,224
+2026-09-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",77,99
+2026-09-01,bransch_ospecificerad,Bransch ospecificerad,81,0
+2026-10-01,01-03,"Jord-, skogsbruk och fiske",9,18
+2026-10-01,05-39,Tillverkningsindustri m.fl.,49,71
+2026-10-01,41-43,Byggindustri,161,301
+2026-10-01,45,Handel med samt reparation av motorfordon,48,21
+2026-10-01,46,Parti- och provisionshandel utom med motorfordon,46,33
+2026-10-01,47,Detaljhandel utom med motorfordon,83,83
+2026-10-01,49-53,Transport och magasinsering,40,7
+2026-10-01,55,Hotell- och logiverksamhet,8,40
+2026-10-01,56,"Restaurang-, catering och barverksamhet",84,195
+2026-10-01,58-63,Information och kommunikation,54,74
+2026-10-01,64-82,"Finans-, fastighets- och företagstjänster",194,140
+2026-10-01,85-99,"Utbildning, hälso- och sjukvård, övriga personliga tjänster",79,126
+2026-10-01,bransch_ospecificerad,Bransch ospecificerad,71,5

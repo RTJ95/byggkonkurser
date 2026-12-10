@@ -1,0 +1,73 @@
+table analysis_counties
+	lineageTag: 1f5d6c14-6d18-4de8-aa23-cacce67799bc
+
+	column county
+		dataType: string
+		lineageTag: 7a4f756b-34e4-4e6c-9914-3f9674baf5a1
+		summarizeBy: none
+		sourceColumn: county
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_per_year_2019_2021
+		dataType: double
+		lineageTag: 5d6d9f05-01cc-4859-a35d-585f42e59e11
+		summarizeBy: sum
+		sourceColumn: avg_per_year_2019_2021
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column avg_per_year_2023_2025
+		dataType: double
+		lineageTag: 213d0ea4-7262-4897-b2d7-a7edd926dbbb
+		summarizeBy: sum
+		sourceColumn: avg_per_year_2023_2025
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column change_pct
+		dataType: double
+		lineageTag: 91f00391-b848-4876-9694-e6dec32bdd1e
+		summarizeBy: sum
+		sourceColumn: change_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column share_of_sweden_pct
+		dataType: double
+		lineageTag: 91dcb5e6-196b-4337-a165-12fc2bdaef71
+		summarizeBy: sum
+		sourceColumn: share_of_sweden_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column rank_by_increase
+		dataType: int64
+		formatString: 0
+		lineageTag: b4a9fd08-7b4b-4236-b560-42ab5aac6693
+		summarizeBy: sum
+		sourceColumn: rank_by_increase
+
+		annotation SummarizationSetBy = Automatic
+
+	partition analysis_counties = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    analysis_counties_Sheet = Källa{[Item="analysis_counties",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(analysis_counties_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"county", type text}, {"avg_per_year_2019_2021", type number}, {"avg_per_year_2023_2025", type number}, {"change_pct", type number}, {"share_of_sweden_pct", type number}, {"rank_by_increase", Int64.Type}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+

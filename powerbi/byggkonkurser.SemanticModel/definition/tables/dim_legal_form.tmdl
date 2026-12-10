@@ -1,0 +1,35 @@
+table dim_legal_form
+	lineageTag: 7ec3a39d-e905-4aa8-b794-f15f9f01fac6
+
+	column legal_form_code
+		dataType: string
+		lineageTag: e4ea9e06-3334-4ad9-85ae-fe0d936bac16
+		summarizeBy: none
+		sourceColumn: legal_form_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_form_name
+		dataType: string
+		lineageTag: 51b7dd40-9f81-4c91-aae6-d77de797a5d0
+		summarizeBy: none
+		sourceColumn: legal_form_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_legal_form = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    dim_legal_form_Sheet = Källa{[Item="dim_legal_form",Kind="Sheet"]}[Data],
+				    #"Ändrad typ" = Table.TransformColumnTypes(dim_legal_form_Sheet,{{"Column1", type text}, {"Column2", type text}}),
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(#"Ändrad typ", [PromoteAllScalars=true]),
+				    #"Ändrad typ1" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"legal_form_code", type text}, {"legal_form_name", type text}})
+				in
+				    #"Ändrad typ1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigering
+

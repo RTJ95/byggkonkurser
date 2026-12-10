@@ -1,0 +1,235 @@
+table _Mått
+	lineageTag: 3dcc6f1d-f1ff-4907-b232-806b9680a09d
+
+	measure 'Senaste datamånad' =
+			
+			CALCULATE (
+			    MAX ( fact_construction_monthly[month_date] ),
+			    REMOVEFILTERS ( dim_date )
+			)
+		formatString: General Date
+		lineageTag: 18cea68d-1e3f-4c6e-b83f-0acc7dbed727
+
+	measure 'Datum text' = ```
+			
+			"Data t.o.m. " & FORMAT ( [Senaste datamånad], "MMMM yyyy" )
+			
+			```
+		lineageTag: 1fcb6818-0cf7-4d48-ac03-eeeedbbbcba0
+
+	measure Byggkonkurser =
+			
+			SUM ( fact_bankruptcies[bankruptcies] )
+		formatString: #,0
+		lineageTag: 370b32a0-f179-4450-9da9-5e394d49a2b6
+
+	measure 'Byggkonkurser 12 mån' =
+			
+			VAR LastDataDate = EOMONTH ( [Senaste datamånad], 0 )
+			VAR EndDate = MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate )
+			RETURN
+			    IF (
+			        MIN ( dim_date[date] ) > LastDataDate,
+			        BLANK (),
+			        CALCULATE (
+			            [Byggkonkurser],
+			            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+			        )
+			    )
+		formatString: #,0
+		lineageTag: e8a3ea92-91ce-4498-b04d-554ca5d4d62e
+
+	measure 'Byggkonkurser 12 mån fg år' =
+			
+			VAR LastDataDate = EOMONTH ( [Senaste datamånad], 0 )
+			VAR EndDate = EOMONTH ( MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate ), -12 )
+			RETURN
+			    IF (
+			        MIN ( dim_date[date] ) > LastDataDate,
+			        BLANK (),
+			        CALCULATE (
+			            [Byggkonkurser],
+			            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+			        )
+			    )
+		formatString: #,0
+		lineageTag: 2daa153f-65a5-480b-93e0-417c7db802c8
+
+	measure 'Förändring 12 mån %' =
+			
+			DIVIDE (
+			    [Byggkonkurser 12 mån] - [Byggkonkurser 12 mån fg år],
+			    [Byggkonkurser 12 mån fg år]
+			)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 5f6e2403-e94e-4937-8f89-b9910b766e27
+
+	measure 'Andel av byggkonkurser %' =
+			
+			DIVIDE (
+			    [Byggkonkurser],
+			    CALCULATE ( [Byggkonkurser], REMOVEFILTERS ( dim_size_class ), REMOVEFILTERS ( dim_legal_form ) )
+			)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: deff4260-7126-47fb-bf4d-e08db2a64838
+
+	measure 'Andel aktiebolag %' =
+			
+			DIVIDE (
+			    CALCULATE ( [Byggkonkurser], dim_legal_form[legal_form_code] = "a" ),
+			    CALCULATE ( [Byggkonkurser], REMOVEFILTERS ( dim_legal_form ) )
+			)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 4229f916-fb85-4987-9740-b1ddb3206bc7
+
+	measure 'Andel av alla konkurser %' =
+			
+			VAR EndDate = MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), EOMONTH ( [Senaste datamånad], 0 ) )
+			VAR Window12 = DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+			RETURN
+			    DIVIDE (
+			        CALCULATE ( SUM ( fact_construction_monthly[bankruptcies_construction] ), Window12 ),
+			        CALCULATE ( SUM ( fact_construction_monthly[bankruptcies_all] ), Window12 )
+			    )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 4d0bb88a-a043-4116-b5a2-823295f64d8a
+
+	measure Styrränta =
+			
+			VAR LastMonth = MAX ( fact_construction_monthly[month_date] )
+			RETURN
+			    CALCULATE (
+			        MAX ( fact_construction_monthly[end_policy_rate] ),
+			        fact_construction_monthly[month_date] = LastMonth
+			    )
+		formatString: 0.00
+		lineageTag: c0b5c499-737e-4c9b-a3b6-274e42e60bec
+
+	measure 'Byggkostnader förändring %' =
+			
+			VAR LastMonth = MAX ( fact_construction_monthly[month_date] )
+			RETURN
+			    CALCULATE (
+			        MAX ( fact_construction_monthly[cost_index_yoy_pct] ),
+			        fact_construction_monthly[month_date] = LastMonth
+			    ) / 100
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 5bcd06d4-5a24-4643-9e1f-2a346a714d8f
+
+	measure 'Barometer bygg' =
+			
+			VAR LastMonth = MAX ( fact_construction_monthly[month_date] )
+			RETURN
+			    CALCULATE (
+			        MAX ( fact_construction_monthly[confidence_construction] ),
+			        fact_construction_monthly[month_date] = LastMonth
+			    )
+		formatString: 0.0
+		lineageTag: 20962372-55eb-4e24-b9bf-a7d9fec13022
+
+	measure 'Påbörjade bostäder' =
+			
+			SUM ( fact_housing_starts[housing_starts] )
+		formatString: #,0
+		lineageTag: 98b8f04e-fe17-4699-8b42-8b61f26bebaf
+
+	measure 'Påbörjade bostäder 12 mån' =
+			
+			VAR LastDataDate =
+			    EOMONTH ( CALCULATE ( MAX ( fact_housing_starts[quarter_date] ), REMOVEFILTERS ( dim_date ) ), 2 )
+			VAR EndDate = MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate )
+			RETURN
+			    IF (
+			        MIN ( dim_date[date] ) > LastDataDate,
+			        BLANK (),
+			        CALCULATE (
+			            [Påbörjade bostäder],
+			            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+			        )
+			    )
+		formatString: #,0
+		lineageTag: 1c16eb61-9356-45f8-bde3-03e2632be087
+
+	measure 'Påbörjade bostäder 12 mån fg år' =
+			
+			VAR LastDataDate =
+			    EOMONTH ( CALCULATE ( MAX ( fact_housing_starts[quarter_date] ), REMOVEFILTERS ( dim_date ) ), 2 )
+			VAR EndDate = EOMONTH ( MIN ( EOMONTH ( MAX ( dim_date[date] ), 0 ), LastDataDate ), -12 )
+			RETURN
+			    IF (
+			        MIN ( dim_date[date] ) > LastDataDate,
+			        BLANK (),
+			        CALCULATE (
+			            [Påbörjade bostäder],
+			            DATESINPERIOD ( dim_date[date], EndDate, -12, MONTH )
+			        )
+			    )
+		formatString: #,0
+		lineageTag: a2f7aa59-5d4e-46e9-af43-7ffc066a09f3
+
+	measure 'Påbörjade bostäder förändring %' =
+			
+			DIVIDE (
+			    [Påbörjade bostäder 12 mån] - [Påbörjade bostäder 12 mån fg år],
+			    [Påbörjade bostäder 12 mån fg år]
+			)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 1a7ab9dc-cf01-4173-8940-9890d4252f7c
+
+	measure 'Konkurser per 1 000 påbörjade bostäder' =
+			
+			DIVIDE ( [Byggkonkurser 12 mån], [Påbörjade bostäder 12 mån] ) * 1000
+		formatString: 0.0
+		lineageTag: 68b8e8ef-13bb-448a-b2d7-02e9f2701818
+
+	measure 'KPI Byggkonkurser 12 mån' =
+			
+			FORMAT ( [Byggkonkurser 12 mån], "#,##0" )
+		lineageTag: 5357734a-0d52-4c58-92a4-3573244729cc
+
+	measure 'KPI Byggkonkurser 12 mån fg år' =
+			
+			FORMAT ( [Byggkonkurser 12 mån fg år], "#,##0" )
+		lineageTag: 4381aff9-d13b-4ffb-a947-240c50cf4ed8
+
+	measure 'KPI Påbörjade bostäder 12 mån' =
+			
+			FORMAT ( [Påbörjade bostäder 12 mån], "#,##0" )
+		lineageTag: b7cebff8-6f88-4a66-ac0a-d8298192868d
+
+	measure 'Byggkonkurser 12 mån (graf)' =
+			
+			VAR FirstFullMonth =
+			    EDATE ( CALCULATE ( MIN ( fact_bankruptcies[month_date] ), REMOVEFILTERS ( dim_date ), REMOVEFILTERS ( dim_region ) ), 11 )
+			RETURN
+			    IF ( MIN ( dim_date[date] ) < FirstFullMonth, BLANK (), [Byggkonkurser 12 mån] )
+		formatString: #,0
+		lineageTag: a6763827-11f7-4c89-86a1-488eac373653
+
+	measure 'Byggkonkurser 20+ anställda' =
+			
+			CALCULATE ( [Byggkonkurser], dim_size_class[size_group] = "20+ anställda" )
+		formatString: #,0
+		lineageTag: 2ac42683-a42e-46e8-bb47-02d3602248ed
+
+	column 'Kolumn 1'
+		dataType: string
+		lineageTag: 0e46fa95-891c-4b00-9cad-b40461b5987a
+		summarizeBy: none
+		sourceColumn: Kolumn 1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Mått = m
+		mode: import
+		source =
+				let
+				    Källa = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Kolumn 1" = _t]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(Källa,{{"Kolumn 1", type text}})
+				in
+				    #"Ändrad typ"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

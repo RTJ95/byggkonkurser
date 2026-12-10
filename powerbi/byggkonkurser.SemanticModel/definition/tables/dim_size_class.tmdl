@@ -1,0 +1,60 @@
+table dim_size_class
+	lineageTag: 1577e3e7-25bb-410e-b2e4-ac84bbded246
+
+	column size_class_code
+		dataType: string
+		lineageTag: a4ed5a1a-d846-428e-9323-a38aa88bec9b
+		summarizeBy: none
+		sourceColumn: size_class_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_class_name
+		dataType: string
+		lineageTag: 7894fee1-b260-40cb-8a5b-88615dee1984
+		summarizeBy: none
+		sourceColumn: size_class_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column sort_order
+		dataType: int64
+		formatString: 0
+		lineageTag: 36c024d6-92e8-4861-ae37-90188cb2bced
+		summarizeBy: none
+		sourceColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_group
+		dataType: string
+		lineageTag: 221624cb-c5db-4993-b88d-1719fa440576
+		summarizeBy: none
+		sourceColumn: size_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_group_sort
+		dataType: int64
+		formatString: 0
+		lineageTag: f9e0f75c-14d5-4e62-9edf-94c6aa124c07
+		summarizeBy: none
+		sourceColumn: size_group_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_size_class = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    dim_size_class_Sheet = Källa{[Item="dim_size_class",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(dim_size_class_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"size_class_code", type text}, {"size_class_name", type text}, {"sort_order", Int64.Type}, {"size_group", type text}, {"size_group_sort", Int64.Type}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_NavigationStepName = Navigering
+
+	annotation PBI_ResultType = Table
+

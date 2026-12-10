@@ -1,0 +1,1809 @@
+month_date,cost_type_code,cost_type_name,index_value
+2008-01-01,ARBL,arbetslön,545.7
+2008-01-01,BYGGKOST,byggherrekostnad,841.3
+2008-01-01,ETTILLFEM,entreprenörens kostnad,1084.3
+2008-01-01,MASK,maskiner,897
+2008-01-01,MATERIAL,material,1486.4
+2008-01-01,OMK,omkostnader,1158.6
+2008-01-01,TOTAL,total byggkostnadsindex,1054.2
+2008-01-01,TRANS,"transporter, drivmedel, elkraft",1752.1
+2008-02-01,ARBL,arbetslön,545.7
+2008-02-01,BYGGKOST,byggherrekostnad,845.8
+2008-02-01,ETTILLFEM,entreprenörens kostnad,1089.3
+2008-02-01,MASK,maskiner,897
+2008-02-01,MATERIAL,material,1498.5
+2008-02-01,OMK,omkostnader,1156
+2008-02-01,TOTAL,total byggkostnadsindex,1059.2
+2008-02-01,TRANS,"transporter, drivmedel, elkraft",1767.2
+2008-03-01,ARBL,arbetslön,545.7
+2008-03-01,BYGGKOST,byggherrekostnad,845.3
+2008-03-01,ETTILLFEM,entreprenörens kostnad,1096.6
+2008-03-01,MASK,maskiner,897
+2008-03-01,MATERIAL,material,1510.6
+2008-03-01,OMK,omkostnader,1157.5
+2008-03-01,TOTAL,total byggkostnadsindex,1065.5
+2008-03-01,TRANS,"transporter, drivmedel, elkraft",1825.6
+2008-04-01,ARBL,arbetslön,563
+2008-04-01,BYGGKOST,byggherrekostnad,859.6
+2008-04-01,ETTILLFEM,entreprenörens kostnad,1111.8
+2008-04-01,MASK,maskiner,897
+2008-04-01,MATERIAL,material,1525.3
+2008-04-01,OMK,omkostnader,1180.7
+2008-04-01,TOTAL,total byggkostnadsindex,1080.6
+2008-04-01,TRANS,"transporter, drivmedel, elkraft",1816.5
+2008-05-01,ARBL,arbetslön,563
+2008-05-01,BYGGKOST,byggherrekostnad,862.9
+2008-05-01,ETTILLFEM,entreprenörens kostnad,1119.7
+2008-05-01,MASK,maskiner,897
+2008-05-01,MATERIAL,material,1539.2
+2008-05-01,OMK,omkostnader,1182.8
+2008-05-01,TOTAL,total byggkostnadsindex,1087.9
+2008-05-01,TRANS,"transporter, drivmedel, elkraft",1869.7
+2008-06-01,ARBL,arbetslön,563.5
+2008-06-01,BYGGKOST,byggherrekostnad,867.1
+2008-06-01,ETTILLFEM,entreprenörens kostnad,1129
+2008-06-01,MASK,maskiner,897
+2008-06-01,MATERIAL,material,1560.3
+2008-06-01,OMK,omkostnader,1184.5
+2008-06-01,TOTAL,total byggkostnadsindex,1096.6
+2008-06-01,TRANS,"transporter, drivmedel, elkraft",1885.9
+2008-07-01,ARBL,arbetslön,563.5
+2008-07-01,BYGGKOST,byggherrekostnad,875.2
+2008-07-01,ETTILLFEM,entreprenörens kostnad,1137.5
+2008-07-01,MASK,maskiner,905.1
+2008-07-01,MATERIAL,material,1577.9
+2008-07-01,OMK,omkostnader,1186.6
+2008-07-01,TOTAL,total byggkostnadsindex,1105
+2008-07-01,TRANS,"transporter, drivmedel, elkraft",1902.6
+2008-08-01,ARBL,arbetslön,563.5
+2008-08-01,BYGGKOST,byggherrekostnad,876.8
+2008-08-01,ETTILLFEM,entreprenörens kostnad,1139.7
+2008-08-01,MASK,maskiner,905.1
+2008-08-01,MATERIAL,material,1588
+2008-08-01,OMK,omkostnader,1186.3
+2008-08-01,TOTAL,total byggkostnadsindex,1107.2
+2008-08-01,TRANS,"transporter, drivmedel, elkraft",1861.6
+2008-09-01,ARBL,arbetslön,563.5
+2008-09-01,BYGGKOST,byggherrekostnad,877
+2008-09-01,ETTILLFEM,entreprenörens kostnad,1138.9
+2008-09-01,MASK,maskiner,905.1
+2008-09-01,MATERIAL,material,1585.2
+2008-09-01,OMK,omkostnader,1186.8
+2008-09-01,TOTAL,total byggkostnadsindex,1106.5
+2008-09-01,TRANS,"transporter, drivmedel, elkraft",1868.5
+2008-10-01,ARBL,arbetslön,563.5
+2008-10-01,BYGGKOST,byggherrekostnad,849.4
+2008-10-01,ETTILLFEM,entreprenörens kostnad,1135.9
+2008-10-01,MASK,maskiner,905.1
+2008-10-01,MATERIAL,material,1576.6
+2008-10-01,OMK,omkostnader,1190.5
+2008-10-01,TOTAL,total byggkostnadsindex,1100.4
+2008-10-01,TRANS,"transporter, drivmedel, elkraft",1864.6
+2008-11-01,ARBL,arbetslön,563.5
+2008-11-01,BYGGKOST,byggherrekostnad,846.5
+2008-11-01,ETTILLFEM,entreprenörens kostnad,1131.3
+2008-11-01,MASK,maskiner,905.1
+2008-11-01,MATERIAL,material,1566.8
+2008-11-01,OMK,omkostnader,1191.5
+2008-11-01,TOTAL,total byggkostnadsindex,1096
+2008-11-01,TRANS,"transporter, drivmedel, elkraft",1841.7
+2008-12-01,ARBL,arbetslön,563.5
+2008-12-01,BYGGKOST,byggherrekostnad,795
+2008-12-01,ETTILLFEM,entreprenörens kostnad,1127.8
+2008-12-01,MASK,maskiner,905.1
+2008-12-01,MATERIAL,material,1564.8
+2008-12-01,OMK,omkostnader,1187.9
+2008-12-01,TOTAL,total byggkostnadsindex,1086.4
+2008-12-01,TRANS,"transporter, drivmedel, elkraft",1786.9
+2009-01-01,ARBL,arbetslön,562.9
+2009-01-01,BYGGKOST,byggherrekostnad,785.4
+2009-01-01,ETTILLFEM,entreprenörens kostnad,1125.9
+2009-01-01,MASK,maskiner,910
+2009-01-01,MATERIAL,material,1563.9
+2009-01-01,OMK,omkostnader,1182.3
+2009-01-01,TOTAL,total byggkostnadsindex,1083.6
+2009-01-01,TRANS,"transporter, drivmedel, elkraft",1767.4
+2009-02-01,ARBL,arbetslön,562.9
+2009-02-01,BYGGKOST,byggherrekostnad,778.8
+2009-02-01,ETTILLFEM,entreprenörens kostnad,1133.7
+2009-02-01,MASK,maskiner,910
+2009-02-01,MATERIAL,material,1571
+2009-02-01,OMK,omkostnader,1219.9
+2009-02-01,TOTAL,total byggkostnadsindex,1089.6
+2009-02-01,TRANS,"transporter, drivmedel, elkraft",1765.1
+2009-03-01,ARBL,arbetslön,562.9
+2009-03-01,BYGGKOST,byggherrekostnad,771.3
+2009-03-01,ETTILLFEM,entreprenörens kostnad,1133.1
+2009-03-01,MASK,maskiner,910
+2009-03-01,MATERIAL,material,1568.2
+2009-03-01,OMK,omkostnader,1219.7
+2009-03-01,TOTAL,total byggkostnadsindex,1088.1
+2009-03-01,TRANS,"transporter, drivmedel, elkraft",1776.7
+2009-04-01,ARBL,arbetslön,581.7
+2009-04-01,BYGGKOST,byggherrekostnad,773.8
+2009-04-01,ETTILLFEM,entreprenörens kostnad,1141.9
+2009-04-01,MASK,maskiner,910
+2009-04-01,MATERIAL,material,1566.5
+2009-04-01,OMK,omkostnader,1246.7
+2009-04-01,TOTAL,total byggkostnadsindex,1096
+2009-04-01,TRANS,"transporter, drivmedel, elkraft",1741.2
+2009-05-01,ARBL,arbetslön,581.7
+2009-05-01,BYGGKOST,byggherrekostnad,780.9
+2009-05-01,ETTILLFEM,entreprenörens kostnad,1142.1
+2009-05-01,MASK,maskiner,910
+2009-05-01,MATERIAL,material,1566.3
+2009-05-01,OMK,omkostnader,1247.3
+2009-05-01,TOTAL,total byggkostnadsindex,1097.2
+2009-05-01,TRANS,"transporter, drivmedel, elkraft",1746.7
+2009-06-01,ARBL,arbetslön,581.8
+2009-06-01,BYGGKOST,byggherrekostnad,781.5
+2009-06-01,ETTILLFEM,entreprenörens kostnad,1141.9
+2009-06-01,MASK,maskiner,910
+2009-06-01,MATERIAL,material,1563.7
+2009-06-01,OMK,omkostnader,1247.6
+2009-06-01,TOTAL,total byggkostnadsindex,1097
+2009-06-01,TRANS,"transporter, drivmedel, elkraft",1764
+2009-07-01,ARBL,arbetslön,581.8
+2009-07-01,BYGGKOST,byggherrekostnad,776.4
+2009-07-01,ETTILLFEM,entreprenörens kostnad,1142.5
+2009-07-01,MASK,maskiner,910.4
+2009-07-01,MATERIAL,material,1565.5
+2009-07-01,OMK,omkostnader,1248.6
+2009-07-01,TOTAL,total byggkostnadsindex,1096.9
+2009-07-01,TRANS,"transporter, drivmedel, elkraft",1757.8
+2009-08-01,ARBL,arbetslön,581.8
+2009-08-01,BYGGKOST,byggherrekostnad,776.1
+2009-08-01,ETTILLFEM,entreprenörens kostnad,1143.5
+2009-08-01,MASK,maskiner,910.4
+2009-08-01,MATERIAL,material,1568
+2009-08-01,OMK,omkostnader,1246.9
+2009-08-01,TOTAL,total byggkostnadsindex,1097.7
+2009-08-01,TRANS,"transporter, drivmedel, elkraft",1763.4
+2009-09-01,ARBL,arbetslön,581.8
+2009-09-01,BYGGKOST,byggherrekostnad,774.8
+2009-09-01,ETTILLFEM,entreprenörens kostnad,1144.7
+2009-09-01,MASK,maskiner,910.4
+2009-09-01,MATERIAL,material,1571.9
+2009-09-01,OMK,omkostnader,1247.5
+2009-09-01,TOTAL,total byggkostnadsindex,1098.6
+2009-09-01,TRANS,"transporter, drivmedel, elkraft",1754.8
+2009-10-01,ARBL,arbetslön,581.8
+2009-10-01,BYGGKOST,byggherrekostnad,778.1
+2009-10-01,ETTILLFEM,entreprenörens kostnad,1150.5
+2009-10-01,MASK,maskiner,910.4
+2009-10-01,MATERIAL,material,1586.8
+2009-10-01,OMK,omkostnader,1248.4
+2009-10-01,TOTAL,total byggkostnadsindex,1104.1
+2009-10-01,TRANS,"transporter, drivmedel, elkraft",1751.6
+2009-11-01,ARBL,arbetslön,581.8
+2009-11-01,BYGGKOST,byggherrekostnad,778.7
+2009-11-01,ETTILLFEM,entreprenörens kostnad,1151.1
+2009-11-01,MASK,maskiner,910.4
+2009-11-01,MATERIAL,material,1587.1
+2009-11-01,OMK,omkostnader,1249.1
+2009-11-01,TOTAL,total byggkostnadsindex,1104.7
+2009-11-01,TRANS,"transporter, drivmedel, elkraft",1759.5
+2009-12-01,ARBL,arbetslön,581.8
+2009-12-01,BYGGKOST,byggherrekostnad,777.1
+2009-12-01,ETTILLFEM,entreprenörens kostnad,1151.8
+2009-12-01,MASK,maskiner,910.4
+2009-12-01,MATERIAL,material,1589.2
+2009-12-01,OMK,omkostnader,1248.9
+2009-12-01,TOTAL,total byggkostnadsindex,1105.2
+2009-12-01,TRANS,"transporter, drivmedel, elkraft",1758.5
+2010-01-01,ARBL,arbetslön,577.3
+2010-01-01,BYGGKOST,byggherrekostnad,778.9
+2010-01-01,ETTILLFEM,entreprenörens kostnad,1152
+2010-01-01,MASK,maskiner,903.9
+2010-01-01,MATERIAL,material,1592.3
+2010-01-01,OMK,omkostnader,1249.7
+2010-01-01,TOTAL,total byggkostnadsindex,1105.6
+2010-01-01,TRANS,"transporter, drivmedel, elkraft",1784.7
+2010-02-01,ARBL,arbetslön,577.3
+2010-02-01,BYGGKOST,byggherrekostnad,778.1
+2010-02-01,ETTILLFEM,entreprenörens kostnad,1153.4
+2010-02-01,MASK,maskiner,903.9
+2010-02-01,MATERIAL,material,1598.4
+2010-02-01,OMK,omkostnader,1247.1
+2010-02-01,TOTAL,total byggkostnadsindex,1106.7
+2010-02-01,TRANS,"transporter, drivmedel, elkraft",1769.5
+2010-03-01,ARBL,arbetslön,577.3
+2010-03-01,BYGGKOST,byggherrekostnad,780.7
+2010-03-01,ETTILLFEM,entreprenörens kostnad,1155.1
+2010-03-01,MASK,maskiner,903.9
+2010-03-01,MATERIAL,material,1598.9
+2010-03-01,OMK,omkostnader,1249.4
+2010-03-01,TOTAL,total byggkostnadsindex,1108.4
+2010-03-01,TRANS,"transporter, drivmedel, elkraft",1796.6
+2010-04-01,ARBL,arbetslön,577.3
+2010-04-01,BYGGKOST,byggherrekostnad,783.6
+2010-04-01,ETTILLFEM,entreprenörens kostnad,1166.6
+2010-04-01,MASK,maskiner,903.9
+2010-04-01,MATERIAL,material,1619.1
+2010-04-01,OMK,omkostnader,1250.3
+2010-04-01,TOTAL,total byggkostnadsindex,1118.9
+2010-04-01,TRANS,"transporter, drivmedel, elkraft",1881.9
+2010-05-01,ARBL,arbetslön,580.9
+2010-05-01,BYGGKOST,byggherrekostnad,790
+2010-05-01,ETTILLFEM,entreprenörens kostnad,1176.8
+2010-05-01,MASK,maskiner,903.9
+2010-05-01,MATERIAL,material,1638.7
+2010-05-01,OMK,omkostnader,1257.4
+2010-05-01,TOTAL,total byggkostnadsindex,1128.6
+2010-05-01,TRANS,"transporter, drivmedel, elkraft",1886.6
+2010-06-01,ARBL,arbetslön,586.3
+2010-06-01,BYGGKOST,byggherrekostnad,790.3
+2010-06-01,ETTILLFEM,entreprenörens kostnad,1179.5
+2010-06-01,MASK,maskiner,903.9
+2010-06-01,MATERIAL,material,1640.1
+2010-06-01,OMK,omkostnader,1258.5
+2010-06-01,TOTAL,total byggkostnadsindex,1131
+2010-06-01,TRANS,"transporter, drivmedel, elkraft",1886
+2010-07-01,ARBL,arbetslön,586.3
+2010-07-01,BYGGKOST,byggherrekostnad,794.7
+2010-07-01,ETTILLFEM,entreprenörens kostnad,1179
+2010-07-01,MASK,maskiner,903.1
+2010-07-01,MATERIAL,material,1640.7
+2010-07-01,OMK,omkostnader,1258.7
+2010-07-01,TOTAL,total byggkostnadsindex,1131.1
+2010-07-01,TRANS,"transporter, drivmedel, elkraft",1867.9
+2010-08-01,ARBL,arbetslön,586.4
+2010-08-01,BYGGKOST,byggherrekostnad,795
+2010-08-01,ETTILLFEM,entreprenörens kostnad,1178.8
+2010-08-01,MASK,maskiner,906.5
+2010-08-01,MATERIAL,material,1640.6
+2010-08-01,OMK,omkostnader,1257.8
+2010-08-01,TOTAL,total byggkostnadsindex,1131
+2010-08-01,TRANS,"transporter, drivmedel, elkraft",1860.4
+2010-09-01,ARBL,arbetslön,586.4
+2010-09-01,BYGGKOST,byggherrekostnad,797.8
+2010-09-01,ETTILLFEM,entreprenörens kostnad,1179.5
+2010-09-01,MASK,maskiner,906.5
+2010-09-01,MATERIAL,material,1642.4
+2010-09-01,OMK,omkostnader,1257.7
+2010-09-01,TOTAL,total byggkostnadsindex,1132
+2010-09-01,TRANS,"transporter, drivmedel, elkraft",1862.6
+2010-10-01,ARBL,arbetslön,586.4
+2010-10-01,BYGGKOST,byggherrekostnad,806.5
+2010-10-01,ETTILLFEM,entreprenörens kostnad,1180.1
+2010-10-01,MASK,maskiner,906.5
+2010-10-01,MATERIAL,material,1642.9
+2010-10-01,OMK,omkostnader,1260.8
+2010-10-01,TOTAL,total byggkostnadsindex,1133.6
+2010-10-01,TRANS,"transporter, drivmedel, elkraft",1862.5
+2010-11-01,ARBL,arbetslön,586.4
+2010-11-01,BYGGKOST,byggherrekostnad,817.9
+2010-11-01,ETTILLFEM,entreprenörens kostnad,1179.4
+2010-11-01,MASK,maskiner,906.5
+2010-11-01,MATERIAL,material,1639.3
+2010-11-01,OMK,omkostnader,1261.7
+2010-11-01,TOTAL,total byggkostnadsindex,1134.4
+2010-11-01,TRANS,"transporter, drivmedel, elkraft",1875
+2010-12-01,ARBL,arbetslön,586.4
+2010-12-01,BYGGKOST,byggherrekostnad,824.3
+2010-12-01,ETTILLFEM,entreprenörens kostnad,1180.6
+2010-12-01,MASK,maskiner,906.5
+2010-12-01,MATERIAL,material,1640.4
+2010-12-01,OMK,omkostnader,1262.9
+2010-12-01,TOTAL,total byggkostnadsindex,1136.3
+2010-12-01,TRANS,"transporter, drivmedel, elkraft",1891.3
+2011-01-01,ARBL,arbetslön,587.5
+2011-01-01,BYGGKOST,byggherrekostnad,832
+2011-01-01,ETTILLFEM,entreprenörens kostnad,1187.6
+2011-01-01,MASK,maskiner,927.4
+2011-01-01,MATERIAL,material,1646.7
+2011-01-01,OMK,omkostnader,1265.6
+2011-01-01,TOTAL,total byggkostnadsindex,1143.4
+2011-01-01,TRANS,"transporter, drivmedel, elkraft",1943.6
+2011-02-01,ARBL,arbetslön,587.5
+2011-02-01,BYGGKOST,byggherrekostnad,844.5
+2011-02-01,ETTILLFEM,entreprenörens kostnad,1192.9
+2011-02-01,MASK,maskiner,927.4
+2011-02-01,MATERIAL,material,1654.5
+2011-02-01,OMK,omkostnader,1278.8
+2011-02-01,TOTAL,total byggkostnadsindex,1149.6
+2011-02-01,TRANS,"transporter, drivmedel, elkraft",1954.4
+2011-03-01,ARBL,arbetslön,587.5
+2011-03-01,BYGGKOST,byggherrekostnad,845.5
+2011-03-01,ETTILLFEM,entreprenörens kostnad,1194.8
+2011-03-01,MASK,maskiner,927.4
+2011-03-01,MATERIAL,material,1656.5
+2011-03-01,OMK,omkostnader,1281.4
+2011-03-01,TOTAL,total byggkostnadsindex,1151.3
+2011-03-01,TRANS,"transporter, drivmedel, elkraft",1972.3
+2011-04-01,ARBL,arbetslön,601.6
+2011-04-01,BYGGKOST,byggherrekostnad,862.9
+2011-04-01,ETTILLFEM,entreprenörens kostnad,1207.5
+2011-04-01,MASK,maskiner,927.4
+2011-04-01,MATERIAL,material,1668.8
+2011-04-01,OMK,omkostnader,1301
+2011-04-01,TOTAL,total byggkostnadsindex,1164.7
+2011-04-01,TRANS,"transporter, drivmedel, elkraft",1970
+2011-05-01,ARBL,arbetslön,601.6
+2011-05-01,BYGGKOST,byggherrekostnad,866.6
+2011-05-01,ETTILLFEM,entreprenörens kostnad,1207.4
+2011-05-01,MASK,maskiner,927.4
+2011-05-01,MATERIAL,material,1669.5
+2011-05-01,OMK,omkostnader,1302.9
+2011-05-01,TOTAL,total byggkostnadsindex,1165.1
+2011-05-01,TRANS,"transporter, drivmedel, elkraft",1954.5
+2011-06-01,ARBL,arbetslön,602.2
+2011-06-01,BYGGKOST,byggherrekostnad,865.3
+2011-06-01,ETTILLFEM,entreprenörens kostnad,1208.3
+2011-06-01,MASK,maskiner,927.4
+2011-06-01,MATERIAL,material,1668.6
+2011-06-01,OMK,omkostnader,1304
+2011-06-01,TOTAL,total byggkostnadsindex,1165.6
+2011-06-01,TRANS,"transporter, drivmedel, elkraft",1974.9
+2011-07-01,ARBL,arbetslön,602.2
+2011-07-01,BYGGKOST,byggherrekostnad,863.2
+2011-07-01,ETTILLFEM,entreprenörens kostnad,1209.7
+2011-07-01,MASK,maskiner,934.5
+2011-07-01,MATERIAL,material,1670.3
+2011-07-01,OMK,omkostnader,1303.3
+2011-07-01,TOTAL,total byggkostnadsindex,1166.6
+2011-07-01,TRANS,"transporter, drivmedel, elkraft",1982.8
+2011-08-01,ARBL,arbetslön,602.2
+2011-08-01,BYGGKOST,byggherrekostnad,863.6
+2011-08-01,ETTILLFEM,entreprenörens kostnad,1213.1
+2011-08-01,MASK,maskiner,943.8
+2011-08-01,MATERIAL,material,1677.4
+2011-08-01,OMK,omkostnader,1303.5
+2011-08-01,TOTAL,total byggkostnadsindex,1169.7
+2011-08-01,TRANS,"transporter, drivmedel, elkraft",1981.6
+2011-09-01,ARBL,arbetslön,602.2
+2011-09-01,BYGGKOST,byggherrekostnad,856.1
+2011-09-01,ETTILLFEM,entreprenörens kostnad,1215.4
+2011-09-01,MASK,maskiner,943.8
+2011-09-01,MATERIAL,material,1681.5
+2011-09-01,OMK,omkostnader,1303.5
+2011-09-01,TOTAL,total byggkostnadsindex,1170.8
+2011-09-01,TRANS,"transporter, drivmedel, elkraft",1999.5
+2011-10-01,ARBL,arbetslön,602.2
+2011-10-01,BYGGKOST,byggherrekostnad,851.7
+2011-10-01,ETTILLFEM,entreprenörens kostnad,1215.7
+2011-10-01,MASK,maskiner,943.8
+2011-10-01,MATERIAL,material,1682.2
+2011-10-01,OMK,omkostnader,1306.1
+2011-10-01,TOTAL,total byggkostnadsindex,1170.5
+2011-10-01,TRANS,"transporter, drivmedel, elkraft",1991.3
+2011-11-01,ARBL,arbetslön,602.2
+2011-11-01,BYGGKOST,byggherrekostnad,853.2
+2011-11-01,ETTILLFEM,entreprenörens kostnad,1216.4
+2011-11-01,MASK,maskiner,943.8
+2011-11-01,MATERIAL,material,1682.1
+2011-11-01,OMK,omkostnader,1305.9
+2011-11-01,TOTAL,total byggkostnadsindex,1171.3
+2011-11-01,TRANS,"transporter, drivmedel, elkraft",2009.8
+2011-12-01,ARBL,arbetslön,602.2
+2011-12-01,BYGGKOST,byggherrekostnad,852.2
+2011-12-01,ETTILLFEM,entreprenörens kostnad,1216.3
+2011-12-01,MASK,maskiner,943.8
+2011-12-01,MATERIAL,material,1682.3
+2011-12-01,OMK,omkostnader,1306.7
+2011-12-01,TOTAL,total byggkostnadsindex,1171.1
+2011-12-01,TRANS,"transporter, drivmedel, elkraft",2002.7
+2012-01-01,ARBL,arbetslön,601
+2012-01-01,BYGGKOST,byggherrekostnad,861.8
+2012-01-01,ETTILLFEM,entreprenörens kostnad,1218.7
+2012-01-01,MASK,maskiner,943.8
+2012-01-01,MATERIAL,material,1687.4
+2012-01-01,OMK,omkostnader,1308.6
+2012-01-01,TOTAL,total byggkostnadsindex,1174.3
+2012-01-01,TRANS,"transporter, drivmedel, elkraft",2016.9
+2012-02-01,ARBL,arbetslön,601.4
+2012-02-01,BYGGKOST,byggherrekostnad,861.4
+2012-02-01,ETTILLFEM,entreprenörens kostnad,1220.7
+2012-02-01,MASK,maskiner,940.6
+2012-02-01,MATERIAL,material,1693.2
+2012-02-01,OMK,omkostnader,1306.5
+2012-02-01,TOTAL,total byggkostnadsindex,1176
+2012-02-01,TRANS,"transporter, drivmedel, elkraft",2019.4
+2012-03-01,ARBL,arbetslön,612.6
+2012-03-01,BYGGKOST,byggherrekostnad,872
+2012-03-01,ETTILLFEM,entreprenörens kostnad,1233.2
+2012-03-01,MASK,maskiner,940.6
+2012-03-01,MATERIAL,material,1698.6
+2012-03-01,OMK,omkostnader,1347.4
+2012-03-01,TOTAL,total byggkostnadsindex,1188.3
+2012-03-01,TRANS,"transporter, drivmedel, elkraft",2031.8
+2012-04-01,ARBL,arbetslön,615.7
+2012-04-01,BYGGKOST,byggherrekostnad,871.3
+2012-04-01,ETTILLFEM,entreprenörens kostnad,1236.5
+2012-04-01,MASK,maskiner,940.6
+2012-04-01,MATERIAL,material,1704
+2012-04-01,OMK,omkostnader,1348.4
+2012-04-01,TOTAL,total byggkostnadsindex,1191.1
+2012-04-01,TRANS,"transporter, drivmedel, elkraft",2029.6
+2012-05-01,ARBL,arbetslön,616.9
+2012-05-01,BYGGKOST,byggherrekostnad,874.9
+2012-05-01,ETTILLFEM,entreprenörens kostnad,1240
+2012-05-01,MASK,maskiner,940.6
+2012-05-01,MATERIAL,material,1711.7
+2012-05-01,OMK,omkostnader,1349.5
+2012-05-01,TOTAL,total byggkostnadsindex,1194.6
+2012-05-01,TRANS,"transporter, drivmedel, elkraft",2025.6
+2012-06-01,ARBL,arbetslön,616.9
+2012-06-01,BYGGKOST,byggherrekostnad,872.5
+2012-06-01,ETTILLFEM,entreprenörens kostnad,1238.9
+2012-06-01,MASK,maskiner,941.5
+2012-06-01,MATERIAL,material,1710.9
+2012-06-01,OMK,omkostnader,1349.6
+2012-06-01,TOTAL,total byggkostnadsindex,1193.4
+2012-06-01,TRANS,"transporter, drivmedel, elkraft",2006.8
+2012-07-01,ARBL,arbetslön,616.9
+2012-07-01,BYGGKOST,byggherrekostnad,867.3
+2012-07-01,ETTILLFEM,entreprenörens kostnad,1239.3
+2012-07-01,MASK,maskiner,941.5
+2012-07-01,MATERIAL,material,1713.4
+2012-07-01,OMK,omkostnader,1349
+2012-07-01,TOTAL,total byggkostnadsindex,1193
+2012-07-01,TRANS,"transporter, drivmedel, elkraft",1993.5
+2012-08-01,ARBL,arbetslön,616.9
+2012-08-01,BYGGKOST,byggherrekostnad,867.7
+2012-08-01,ETTILLFEM,entreprenörens kostnad,1239
+2012-08-01,MASK,maskiner,948.3
+2012-08-01,MATERIAL,material,1711.3
+2012-08-01,OMK,omkostnader,1347.6
+2012-08-01,TOTAL,total byggkostnadsindex,1192.8
+2012-08-01,TRANS,"transporter, drivmedel, elkraft",1998.5
+2012-09-01,ARBL,arbetslön,616.9
+2012-09-01,BYGGKOST,byggherrekostnad,861.2
+2012-09-01,ETTILLFEM,entreprenörens kostnad,1239
+2012-09-01,MASK,maskiner,948.3
+2012-09-01,MATERIAL,material,1710.7
+2012-09-01,OMK,omkostnader,1347.8
+2012-09-01,TOTAL,total byggkostnadsindex,1192
+2012-09-01,TRANS,"transporter, drivmedel, elkraft",2004.2
+2012-10-01,ARBL,arbetslön,616.9
+2012-10-01,BYGGKOST,byggherrekostnad,858.6
+2012-10-01,ETTILLFEM,entreprenörens kostnad,1238.7
+2012-10-01,MASK,maskiner,948.3
+2012-10-01,MATERIAL,material,1712.1
+2012-10-01,OMK,omkostnader,1349
+2012-10-01,TOTAL,total byggkostnadsindex,1191.4
+2012-10-01,TRANS,"transporter, drivmedel, elkraft",1979.5
+2012-11-01,ARBL,arbetslön,616.9
+2012-11-01,BYGGKOST,byggherrekostnad,862.9
+2012-11-01,ETTILLFEM,entreprenörens kostnad,1238
+2012-11-01,MASK,maskiner,945.4
+2012-11-01,MATERIAL,material,1710.4
+2012-11-01,OMK,omkostnader,1348.3
+2012-11-01,TOTAL,total byggkostnadsindex,1191.4
+2012-11-01,TRANS,"transporter, drivmedel, elkraft",1985.8
+2012-12-01,ARBL,arbetslön,616.9
+2012-12-01,BYGGKOST,byggherrekostnad,860.4
+2012-12-01,ETTILLFEM,entreprenörens kostnad,1238.1
+2012-12-01,MASK,maskiner,945.4
+2012-12-01,MATERIAL,material,1711.8
+2012-12-01,OMK,omkostnader,1347.2
+2012-12-01,TOTAL,total byggkostnadsindex,1191.2
+2012-12-01,TRANS,"transporter, drivmedel, elkraft",1974.8
+2013-01-01,ARBL,arbetslön,615.8
+2013-01-01,BYGGKOST,byggherrekostnad,860.1
+2013-01-01,ETTILLFEM,entreprenörens kostnad,1242.4
+2013-01-01,MASK,maskiner,945.4
+2013-01-01,MATERIAL,material,1723.5
+2013-01-01,OMK,omkostnader,1348.2
+2013-01-01,TOTAL,total byggkostnadsindex,1194.8
+2013-01-01,TRANS,"transporter, drivmedel, elkraft",1978.4
+2013-02-01,ARBL,arbetslön,615.8
+2013-02-01,BYGGKOST,byggherrekostnad,859.5
+2013-02-01,ETTILLFEM,entreprenörens kostnad,1244.6
+2013-02-01,MASK,maskiner,949.7
+2013-02-01,MATERIAL,material,1728
+2013-02-01,OMK,omkostnader,1345
+2013-02-01,TOTAL,total byggkostnadsindex,1196.7
+2013-02-01,TRANS,"transporter, drivmedel, elkraft",1992.4
+2013-03-01,ARBL,arbetslön,615.8
+2013-03-01,BYGGKOST,byggherrekostnad,857.8
+2013-03-01,ETTILLFEM,entreprenörens kostnad,1243.9
+2013-03-01,MASK,maskiner,949.7
+2013-03-01,MATERIAL,material,1727.5
+2013-03-01,OMK,omkostnader,1346.7
+2013-03-01,TOTAL,total byggkostnadsindex,1195.9
+2013-03-01,TRANS,"transporter, drivmedel, elkraft",1975
+2013-04-01,ARBL,arbetslön,627.8
+2013-04-01,BYGGKOST,byggherrekostnad,871.1
+2013-04-01,ETTILLFEM,entreprenörens kostnad,1251
+2013-04-01,MASK,maskiner,949.7
+2013-04-01,MATERIAL,material,1727.4
+2013-04-01,OMK,omkostnader,1367.2
+2013-04-01,TOTAL,total byggkostnadsindex,1203.7
+2013-04-01,TRANS,"transporter, drivmedel, elkraft",1967.7
+2013-05-01,ARBL,arbetslön,627.8
+2013-05-01,BYGGKOST,byggherrekostnad,870.1
+2013-05-01,ETTILLFEM,entreprenörens kostnad,1252.5
+2013-05-01,MASK,maskiner,954.4
+2013-05-01,MATERIAL,material,1729.4
+2013-05-01,OMK,omkostnader,1366.6
+2013-05-01,TOTAL,total byggkostnadsindex,1204.9
+2013-05-01,TRANS,"transporter, drivmedel, elkraft",1979
+2013-06-01,ARBL,arbetslön,628.2
+2013-06-01,BYGGKOST,byggherrekostnad,870.8
+2013-06-01,ETTILLFEM,entreprenörens kostnad,1253.7
+2013-06-01,MASK,maskiner,954.4
+2013-06-01,MATERIAL,material,1731.5
+2013-06-01,OMK,omkostnader,1367.6
+2013-06-01,TOTAL,total byggkostnadsindex,1206.1
+2013-06-01,TRANS,"transporter, drivmedel, elkraft",1983.3
+2013-07-01,ARBL,arbetslön,628.2
+2013-07-01,BYGGKOST,byggherrekostnad,868.4
+2013-07-01,ETTILLFEM,entreprenörens kostnad,1256.2
+2013-07-01,MASK,maskiner,954.4
+2013-07-01,MATERIAL,material,1736.8
+2013-07-01,OMK,omkostnader,1367.3
+2013-07-01,TOTAL,total byggkostnadsindex,1207.9
+2013-07-01,TRANS,"transporter, drivmedel, elkraft",1993.1
+2013-08-01,ARBL,arbetslön,628.2
+2013-08-01,BYGGKOST,byggherrekostnad,870.5
+2013-08-01,ETTILLFEM,entreprenörens kostnad,1256.1
+2013-08-01,MASK,maskiner,954.4
+2013-08-01,MATERIAL,material,1736.9
+2013-08-01,OMK,omkostnader,1366.8
+2013-08-01,TOTAL,total byggkostnadsindex,1208.2
+2013-08-01,TRANS,"transporter, drivmedel, elkraft",1992.6
+2013-09-01,ARBL,arbetslön,628.2
+2013-09-01,BYGGKOST,byggherrekostnad,868.5
+2013-09-01,ETTILLFEM,entreprenörens kostnad,1256.4
+2013-09-01,MASK,maskiner,954.4
+2013-09-01,MATERIAL,material,1737.1
+2013-09-01,OMK,omkostnader,1366.9
+2013-09-01,TOTAL,total byggkostnadsindex,1208.2
+2013-09-01,TRANS,"transporter, drivmedel, elkraft",1997.1
+2013-10-01,ARBL,arbetslön,628.2
+2013-10-01,BYGGKOST,byggherrekostnad,871.5
+2013-10-01,ETTILLFEM,entreprenörens kostnad,1257.3
+2013-10-01,MASK,maskiner,954.4
+2013-10-01,MATERIAL,material,1740.7
+2013-10-01,OMK,omkostnader,1368.2
+2013-10-01,TOTAL,total byggkostnadsindex,1209.3
+2013-10-01,TRANS,"transporter, drivmedel, elkraft",1981.4
+2013-11-01,ARBL,arbetslön,628.2
+2013-11-01,BYGGKOST,byggherrekostnad,870.1
+2013-11-01,ETTILLFEM,entreprenörens kostnad,1257.5
+2013-11-01,MASK,maskiner,957.2
+2013-11-01,MATERIAL,material,1741.4
+2013-11-01,OMK,omkostnader,1367
+2013-11-01,TOTAL,total byggkostnadsindex,1209.3
+2013-11-01,TRANS,"transporter, drivmedel, elkraft",1977.6
+2013-12-01,ARBL,arbetslön,628.2
+2013-12-01,BYGGKOST,byggherrekostnad,865.7
+2013-12-01,ETTILLFEM,entreprenörens kostnad,1258.3
+2013-12-01,MASK,maskiner,957.2
+2013-12-01,MATERIAL,material,1743.4
+2013-12-01,OMK,omkostnader,1366.6
+2013-12-01,TOTAL,total byggkostnadsindex,1209.4
+2013-12-01,TRANS,"transporter, drivmedel, elkraft",1979.3
+2014-01-01,ARBL,arbetslön,628.2
+2014-01-01,BYGGKOST,byggherrekostnad,863.6
+2014-01-01,ETTILLFEM,entreprenörens kostnad,1257.4
+2014-01-01,MASK,maskiner,957.2
+2014-01-01,MATERIAL,material,1742
+2014-01-01,OMK,omkostnader,1367.7
+2014-01-01,TOTAL,total byggkostnadsindex,1208.4
+2014-01-01,TRANS,"transporter, drivmedel, elkraft",1968.1
+2014-02-01,ARBL,arbetslön,628.2
+2014-02-01,BYGGKOST,byggherrekostnad,860.6
+2014-02-01,ETTILLFEM,entreprenörens kostnad,1258.5
+2014-02-01,MASK,maskiner,962.3
+2014-02-01,MATERIAL,material,1745.5
+2014-02-01,OMK,omkostnader,1363.4
+2014-02-01,TOTAL,total byggkostnadsindex,1209
+2014-02-01,TRANS,"transporter, drivmedel, elkraft",1967
+2014-03-01,ARBL,arbetslön,628.2
+2014-03-01,BYGGKOST,byggherrekostnad,861.6
+2014-03-01,ETTILLFEM,entreprenörens kostnad,1258.4
+2014-03-01,MASK,maskiner,962.3
+2014-03-01,MATERIAL,material,1744.7
+2014-03-01,OMK,omkostnader,1365.1
+2014-03-01,TOTAL,total byggkostnadsindex,1209
+2014-03-01,TRANS,"transporter, drivmedel, elkraft",1965.8
+2014-04-01,ARBL,arbetslön,643
+2014-04-01,BYGGKOST,byggherrekostnad,873.4
+2014-04-01,ETTILLFEM,entreprenörens kostnad,1269
+2014-04-01,MASK,maskiner,962.3
+2014-04-01,MATERIAL,material,1748.7
+2014-04-01,OMK,omkostnader,1387.3
+2014-04-01,TOTAL,total byggkostnadsindex,1219.8
+2014-04-01,TRANS,"transporter, drivmedel, elkraft",1973.2
+2014-05-01,ARBL,arbetslön,643.4
+2014-05-01,BYGGKOST,byggherrekostnad,872.7
+2014-05-01,ETTILLFEM,entreprenörens kostnad,1271
+2014-05-01,MASK,maskiner,962.7
+2014-05-01,MATERIAL,material,1752.8
+2014-05-01,OMK,omkostnader,1389.1
+2014-05-01,TOTAL,total byggkostnadsindex,1221.4
+2014-05-01,TRANS,"transporter, drivmedel, elkraft",1972.1
+2014-06-01,ARBL,arbetslön,643.4
+2014-06-01,BYGGKOST,byggherrekostnad,870
+2014-06-01,ETTILLFEM,entreprenörens kostnad,1272.8
+2014-06-01,MASK,maskiner,962.7
+2014-06-01,MATERIAL,material,1756.9
+2014-06-01,OMK,omkostnader,1389.6
+2014-06-01,TOTAL,total byggkostnadsindex,1222.7
+2014-06-01,TRANS,"transporter, drivmedel, elkraft",1975.6
+2014-07-01,ARBL,arbetslön,643.4
+2014-07-01,BYGGKOST,byggherrekostnad,859.8
+2014-07-01,ETTILLFEM,entreprenörens kostnad,1271.8
+2014-07-01,MASK,maskiner,962.7
+2014-07-01,MATERIAL,material,1754.9
+2014-07-01,OMK,omkostnader,1390.7
+2014-07-01,TOTAL,total byggkostnadsindex,1220.5
+2014-07-01,TRANS,"transporter, drivmedel, elkraft",1967
+2014-08-01,ARBL,arbetslön,643.4
+2014-08-01,BYGGKOST,byggherrekostnad,859
+2014-08-01,ETTILLFEM,entreprenörens kostnad,1271.3
+2014-08-01,MASK,maskiner,963.8
+2014-08-01,MATERIAL,material,1753.8
+2014-08-01,OMK,omkostnader,1389.6
+2014-08-01,TOTAL,total byggkostnadsindex,1220
+2014-08-01,TRANS,"transporter, drivmedel, elkraft",1966.3
+2014-09-01,ARBL,arbetslön,643.4
+2014-09-01,BYGGKOST,byggherrekostnad,855.6
+2014-09-01,ETTILLFEM,entreprenörens kostnad,1272.3
+2014-09-01,MASK,maskiner,963.8
+2014-09-01,MATERIAL,material,1756.8
+2014-09-01,OMK,omkostnader,1388.9
+2014-09-01,TOTAL,total byggkostnadsindex,1220.4
+2014-09-01,TRANS,"transporter, drivmedel, elkraft",1965.5
+2014-10-01,ARBL,arbetslön,643.4
+2014-10-01,BYGGKOST,byggherrekostnad,856.2
+2014-10-01,ETTILLFEM,entreprenörens kostnad,1273.2
+2014-10-01,MASK,maskiner,963.8
+2014-10-01,MATERIAL,material,1761
+2014-10-01,OMK,omkostnader,1389.2
+2014-10-01,TOTAL,total byggkostnadsindex,1221.2
+2014-10-01,TRANS,"transporter, drivmedel, elkraft",1944
+2014-11-01,ARBL,arbetslön,643.4
+2014-11-01,BYGGKOST,byggherrekostnad,851.1
+2014-11-01,ETTILLFEM,entreprenörens kostnad,1273.2
+2014-11-01,MASK,maskiner,962.8
+2014-11-01,MATERIAL,material,1762.4
+2014-11-01,OMK,omkostnader,1389.2
+2014-11-01,TOTAL,total byggkostnadsindex,1220.7
+2014-11-01,TRANS,"transporter, drivmedel, elkraft",1934.6
+2014-12-01,ARBL,arbetslön,643.4
+2014-12-01,BYGGKOST,byggherrekostnad,850.4
+2014-12-01,ETTILLFEM,entreprenörens kostnad,1271.9
+2014-12-01,MASK,maskiner,962.8
+2014-12-01,MATERIAL,material,1762
+2014-12-01,OMK,omkostnader,1388.3
+2014-12-01,TOTAL,total byggkostnadsindex,1219.4
+2014-12-01,TRANS,"transporter, drivmedel, elkraft",1909
+2015-01-01,ARBL,arbetslön,643.4
+2015-01-01,BYGGKOST,byggherrekostnad,853.3
+2015-01-01,ETTILLFEM,entreprenörens kostnad,1271.6
+2015-01-01,MASK,maskiner,962.8
+2015-01-01,MATERIAL,material,1762.9
+2015-01-01,OMK,omkostnader,1389.1
+2015-01-01,TOTAL,total byggkostnadsindex,1219.6
+2015-01-01,TRANS,"transporter, drivmedel, elkraft",1891.5
+2015-02-01,ARBL,arbetslön,643.4
+2015-02-01,BYGGKOST,byggherrekostnad,847.5
+2015-02-01,ETTILLFEM,entreprenörens kostnad,1274.2
+2015-02-01,MASK,maskiner,964.5
+2015-02-01,MATERIAL,material,1766
+2015-02-01,OMK,omkostnader,1389.8
+2015-02-01,TOTAL,total byggkostnadsindex,1221
+2015-02-01,TRANS,"transporter, drivmedel, elkraft",1918.5
+2015-03-01,ARBL,arbetslön,643.4
+2015-03-01,BYGGKOST,byggherrekostnad,845.6
+2015-03-01,ETTILLFEM,entreprenörens kostnad,1274.6
+2015-03-01,MASK,maskiner,964.5
+2015-03-01,MATERIAL,material,1768.4
+2015-03-01,OMK,omkostnader,1385.4
+2015-03-01,TOTAL,total byggkostnadsindex,1221.1
+2015-03-01,TRANS,"transporter, drivmedel, elkraft",1920
+2015-04-01,ARBL,arbetslön,658
+2015-04-01,BYGGKOST,byggherrekostnad,854.8
+2015-04-01,ETTILLFEM,entreprenörens kostnad,1289
+2015-04-01,MASK,maskiner,964.5
+2015-04-01,MATERIAL,material,1777.9
+2015-04-01,OMK,omkostnader,1418.8
+2015-04-01,TOTAL,total byggkostnadsindex,1234.9
+2015-04-01,TRANS,"transporter, drivmedel, elkraft",1933.9
+2015-05-01,ARBL,arbetslön,658.4
+2015-05-01,BYGGKOST,byggherrekostnad,854.8
+2015-05-01,ETTILLFEM,entreprenörens kostnad,1291.1
+2015-05-01,MASK,maskiner,970.1
+2015-05-01,MATERIAL,material,1780.6
+2015-05-01,OMK,omkostnader,1419.1
+2015-05-01,TOTAL,total byggkostnadsindex,1236.8
+2015-05-01,TRANS,"transporter, drivmedel, elkraft",1946.8
+2015-06-01,ARBL,arbetslön,658.5
+2015-06-01,BYGGKOST,byggherrekostnad,852.9
+2015-06-01,ETTILLFEM,entreprenörens kostnad,1293.3
+2015-06-01,MASK,maskiner,970.1
+2015-06-01,MATERIAL,material,1786.9
+2015-06-01,OMK,omkostnader,1419.1
+2015-06-01,TOTAL,total byggkostnadsindex,1238.5
+2015-06-01,TRANS,"transporter, drivmedel, elkraft",1938.6
+2015-07-01,ARBL,arbetslön,658.5
+2015-07-01,BYGGKOST,byggherrekostnad,849.5
+2015-07-01,ETTILLFEM,entreprenörens kostnad,1295.1
+2015-07-01,MASK,maskiner,970.1
+2015-07-01,MATERIAL,material,1792.2
+2015-07-01,OMK,omkostnader,1420.9
+2015-07-01,TOTAL,total byggkostnadsindex,1239.6
+2015-07-01,TRANS,"transporter, drivmedel, elkraft",1925.3
+2015-08-01,ARBL,arbetslön,658.5
+2015-08-01,BYGGKOST,byggherrekostnad,849.8
+2015-08-01,ETTILLFEM,entreprenörens kostnad,1293.7
+2015-08-01,MASK,maskiner,969.6
+2015-08-01,MATERIAL,material,1791.4
+2015-08-01,OMK,omkostnader,1420.2
+2015-08-01,TOTAL,total byggkostnadsindex,1238.4
+2015-08-01,TRANS,"transporter, drivmedel, elkraft",1901.8
+2015-09-01,ARBL,arbetslön,658.5
+2015-09-01,BYGGKOST,byggherrekostnad,848.9
+2015-09-01,ETTILLFEM,entreprenörens kostnad,1293.8
+2015-09-01,MASK,maskiner,969.6
+2015-09-01,MATERIAL,material,1792.7
+2015-09-01,OMK,omkostnader,1420.6
+2015-09-01,TOTAL,total byggkostnadsindex,1238.4
+2015-09-01,TRANS,"transporter, drivmedel, elkraft",1891.3
+2015-10-01,ARBL,arbetslön,658.5
+2015-10-01,BYGGKOST,byggherrekostnad,848.9
+2015-10-01,ETTILLFEM,entreprenörens kostnad,1296.1
+2015-10-01,MASK,maskiner,969.6
+2015-10-01,MATERIAL,material,1798.8
+2015-10-01,OMK,omkostnader,1419.4
+2015-10-01,TOTAL,total byggkostnadsindex,1240.4
+2015-10-01,TRANS,"transporter, drivmedel, elkraft",1892.9
+2015-11-01,ARBL,arbetslön,658.5
+2015-11-01,BYGGKOST,byggherrekostnad,854
+2015-11-01,ETTILLFEM,entreprenörens kostnad,1296.5
+2015-11-01,MASK,maskiner,976.6
+2015-11-01,MATERIAL,material,1797.9
+2015-11-01,OMK,omkostnader,1420.8
+2015-11-01,TOTAL,total byggkostnadsindex,1241.3
+2015-11-01,TRANS,"transporter, drivmedel, elkraft",1893.1
+2015-12-01,ARBL,arbetslön,658.5
+2015-12-01,BYGGKOST,byggherrekostnad,852
+2015-12-01,ETTILLFEM,entreprenörens kostnad,1296.9
+2015-12-01,MASK,maskiner,976.6
+2015-12-01,MATERIAL,material,1799.5
+2015-12-01,OMK,omkostnader,1420.7
+2015-12-01,TOTAL,total byggkostnadsindex,1240.8
+2015-12-01,TRANS,"transporter, drivmedel, elkraft",1871.8
+2016-01-01,ARBL,arbetslön,658.5
+2016-01-01,BYGGKOST,byggherrekostnad,849
+2016-01-01,ETTILLFEM,entreprenörens kostnad,1299.3
+2016-01-01,MASK,maskiner,976.6
+2016-01-01,MATERIAL,material,1804.2
+2016-01-01,OMK,omkostnader,1433
+2016-01-01,TOTAL,total byggkostnadsindex,1242.6
+2016-01-01,TRANS,"transporter, drivmedel, elkraft",1867.2
+2016-02-01,ARBL,arbetslön,659.2
+2016-02-01,BYGGKOST,byggherrekostnad,843.6
+2016-02-01,ETTILLFEM,entreprenörens kostnad,1301.5
+2016-02-01,MASK,maskiner,980.6
+2016-02-01,MATERIAL,material,1805.7
+2016-02-01,OMK,omkostnader,1438.2
+2016-02-01,TOTAL,total byggkostnadsindex,1242.9
+2016-02-01,TRANS,"transporter, drivmedel, elkraft",1871.5
+2016-03-01,ARBL,arbetslön,659.2
+2016-03-01,BYGGKOST,byggherrekostnad,835.1
+2016-03-01,ETTILLFEM,entreprenörens kostnad,1301.5
+2016-03-01,MASK,maskiner,980.6
+2016-03-01,MATERIAL,material,1804.9
+2016-03-01,OMK,omkostnader,1436.5
+2016-03-01,TOTAL,total byggkostnadsindex,1240.7
+2016-03-01,TRANS,"transporter, drivmedel, elkraft",1882.8
+2016-04-01,ARBL,arbetslön,673.7
+2016-04-01,BYGGKOST,byggherrekostnad,846.8
+2016-04-01,ETTILLFEM,entreprenörens kostnad,1314.7
+2016-04-01,MASK,maskiner,980.6
+2016-04-01,MATERIAL,material,1807.8
+2016-04-01,OMK,omkostnader,1456.5
+2016-04-01,TOTAL,total byggkostnadsindex,1254.1
+2016-04-01,TRANS,"transporter, drivmedel, elkraft",1908.1
+2016-05-01,ARBL,arbetslön,674
+2016-05-01,BYGGKOST,byggherrekostnad,848.5
+2016-05-01,ETTILLFEM,entreprenörens kostnad,1317.7
+2016-05-01,MASK,maskiner,981.3
+2016-05-01,MATERIAL,material,1813.8
+2016-05-01,OMK,omkostnader,1459.2
+2016-05-01,TOTAL,total byggkostnadsindex,1256.9
+2016-05-01,TRANS,"transporter, drivmedel, elkraft",1919.9
+2016-06-01,ARBL,arbetslön,674.1
+2016-06-01,BYGGKOST,byggherrekostnad,845.5
+2016-06-01,ETTILLFEM,entreprenörens kostnad,1322.5
+2016-06-01,MASK,maskiner,981.3
+2016-06-01,MATERIAL,material,1827.8
+2016-06-01,OMK,omkostnader,1459.5
+2016-06-01,TOTAL,total byggkostnadsindex,1259.9
+2016-06-01,TRANS,"transporter, drivmedel, elkraft",1932.4
+2016-07-01,ARBL,arbetslön,674.1
+2016-07-01,BYGGKOST,byggherrekostnad,841.8
+2016-07-01,ETTILLFEM,entreprenörens kostnad,1324.6
+2016-07-01,MASK,maskiner,981.3
+2016-07-01,MATERIAL,material,1832.1
+2016-07-01,OMK,omkostnader,1460.8
+2016-07-01,TOTAL,total byggkostnadsindex,1260.5
+2016-07-01,TRANS,"transporter, drivmedel, elkraft",1945.3
+2016-08-01,ARBL,arbetslön,674.1
+2016-08-01,BYGGKOST,byggherrekostnad,835.8
+2016-08-01,ETTILLFEM,entreprenörens kostnad,1325.5
+2016-08-01,MASK,maskiner,981.4
+2016-08-01,MATERIAL,material,1835.1
+2016-08-01,OMK,omkostnader,1461.8
+2016-08-01,TOTAL,total byggkostnadsindex,1259.8
+2016-08-01,TRANS,"transporter, drivmedel, elkraft",1943.2
+2016-09-01,ARBL,arbetslön,674.1
+2016-09-01,BYGGKOST,byggherrekostnad,835.1
+2016-09-01,ETTILLFEM,entreprenörens kostnad,1327.2
+2016-09-01,MASK,maskiner,981.4
+2016-09-01,MATERIAL,material,1839.9
+2016-09-01,OMK,omkostnader,1462.5
+2016-09-01,TOTAL,total byggkostnadsindex,1260.9
+2016-09-01,TRANS,"transporter, drivmedel, elkraft",1945.8
+2016-10-01,ARBL,arbetslön,674.1
+2016-10-01,BYGGKOST,byggherrekostnad,836.2
+2016-10-01,ETTILLFEM,entreprenörens kostnad,1329.2
+2016-10-01,MASK,maskiner,981.4
+2016-10-01,MATERIAL,material,1844.8
+2016-10-01,OMK,omkostnader,1461.4
+2016-10-01,TOTAL,total byggkostnadsindex,1262.7
+2016-10-01,TRANS,"transporter, drivmedel, elkraft",1962.3
+2016-11-01,ARBL,arbetslön,674.1
+2016-11-01,BYGGKOST,byggherrekostnad,833.3
+2016-11-01,ETTILLFEM,entreprenörens kostnad,1333.1
+2016-11-01,MASK,maskiner,988.2
+2016-11-01,MATERIAL,material,1856.2
+2016-11-01,OMK,omkostnader,1462.1
+2016-11-01,TOTAL,total byggkostnadsindex,1265.1
+2016-11-01,TRANS,"transporter, drivmedel, elkraft",1957.9
+2016-12-01,ARBL,arbetslön,674.1
+2016-12-01,BYGGKOST,byggherrekostnad,823.2
+2016-12-01,ETTILLFEM,entreprenörens kostnad,1335
+2016-12-01,MASK,maskiner,987.2
+2016-12-01,MATERIAL,material,1860.2
+2016-12-01,OMK,omkostnader,1463.2
+2016-12-01,TOTAL,total byggkostnadsindex,1264
+2016-12-01,TRANS,"transporter, drivmedel, elkraft",1973.8
+2017-01-01,ARBL,arbetslön,674.1
+2017-01-01,BYGGKOST,byggherrekostnad,832.4
+2017-01-01,ETTILLFEM,entreprenörens kostnad,1339.3
+2017-01-01,MASK,maskiner,988.2
+2017-01-01,MATERIAL,material,1869.8
+2017-01-01,OMK,omkostnader,1463.1
+2017-01-01,TOTAL,total byggkostnadsindex,1269.7
+2017-01-01,TRANS,"transporter, drivmedel, elkraft",2005.4
+2017-02-01,ARBL,arbetslön,674.1
+2017-02-01,BYGGKOST,byggherrekostnad,847.1
+2017-02-01,ETTILLFEM,entreprenörens kostnad,1343.5
+2017-02-01,MASK,maskiner,990.9
+2017-02-01,MATERIAL,material,1879.2
+2017-02-01,OMK,omkostnader,1469.2
+2017-02-01,TOTAL,total byggkostnadsindex,1276.8
+2017-02-01,TRANS,"transporter, drivmedel, elkraft",2008.5
+2017-03-01,ARBL,arbetslön,674.1
+2017-03-01,BYGGKOST,byggherrekostnad,849.9
+2017-03-01,ETTILLFEM,entreprenörens kostnad,1341.8
+2017-03-01,MASK,maskiner,990.9
+2017-03-01,MATERIAL,material,1876.6
+2017-03-01,OMK,omkostnader,1465.4
+2017-03-01,TOTAL,total byggkostnadsindex,1276.2
+2017-03-01,TRANS,"transporter, drivmedel, elkraft",2001.1
+2017-04-01,ARBL,arbetslön,674.9
+2017-04-01,BYGGKOST,byggherrekostnad,862.3
+2017-04-01,ETTILLFEM,entreprenörens kostnad,1347.7
+2017-04-01,MASK,maskiner,990.9
+2017-04-01,MATERIAL,material,1883.5
+2017-04-01,OMK,omkostnader,1487.9
+2017-04-01,TOTAL,total byggkostnadsindex,1284.1
+2017-04-01,TRANS,"transporter, drivmedel, elkraft",1998.4
+2017-05-01,ARBL,arbetslön,685.9
+2017-05-01,BYGGKOST,byggherrekostnad,863.5
+2017-05-01,ETTILLFEM,entreprenörens kostnad,1356.1
+2017-05-01,MASK,maskiner,1003.7
+2017-05-01,MATERIAL,material,1885.9
+2017-05-01,OMK,omkostnader,1487.8
+2017-05-01,TOTAL,total byggkostnadsindex,1291
+2017-05-01,TRANS,"transporter, drivmedel, elkraft",2006.9
+2017-06-01,ARBL,arbetslön,686.6
+2017-06-01,BYGGKOST,byggherrekostnad,862.3
+2017-06-01,ETTILLFEM,entreprenörens kostnad,1357.5
+2017-06-01,MASK,maskiner,1003.7
+2017-06-01,MATERIAL,material,1889.2
+2017-06-01,OMK,omkostnader,1491.6
+2017-06-01,TOTAL,total byggkostnadsindex,1292
+2017-06-01,TRANS,"transporter, drivmedel, elkraft",1997.3
+2017-07-01,ARBL,arbetslön,686.6
+2017-07-01,BYGGKOST,byggherrekostnad,853.8
+2017-07-01,ETTILLFEM,entreprenörens kostnad,1358.5
+2017-07-01,MASK,maskiner,1003.7
+2017-07-01,MATERIAL,material,1890.6
+2017-07-01,OMK,omkostnader,1492.5
+2017-07-01,TOTAL,total byggkostnadsindex,1290.4
+2017-07-01,TRANS,"transporter, drivmedel, elkraft",2004
+2017-08-01,ARBL,arbetslön,686.7
+2017-08-01,BYGGKOST,byggherrekostnad,856.4
+2017-08-01,ETTILLFEM,entreprenörens kostnad,1359.9
+2017-08-01,MASK,maskiner,1012.5
+2017-08-01,MATERIAL,material,1891.5
+2017-08-01,OMK,omkostnader,1493.6
+2017-08-01,TOTAL,total byggkostnadsindex,1292.2
+2017-08-01,TRANS,"transporter, drivmedel, elkraft",2008.3
+2017-09-01,ARBL,arbetslön,686.6
+2017-09-01,BYGGKOST,byggherrekostnad,859.5
+2017-09-01,ETTILLFEM,entreprenörens kostnad,1361.3
+2017-09-01,MASK,maskiner,1012.5
+2017-09-01,MATERIAL,material,1893.9
+2017-09-01,OMK,omkostnader,1496.9
+2017-09-01,TOTAL,total byggkostnadsindex,1294.1
+2017-09-01,TRANS,"transporter, drivmedel, elkraft",2013.4
+2017-10-01,ARBL,arbetslön,686.6
+2017-10-01,BYGGKOST,byggherrekostnad,862.9
+2017-10-01,ETTILLFEM,entreprenörens kostnad,1363.7
+2017-10-01,MASK,maskiner,1012.5
+2017-10-01,MATERIAL,material,1900.7
+2017-10-01,OMK,omkostnader,1495.3
+2017-10-01,TOTAL,total byggkostnadsindex,1296.9
+2017-10-01,TRANS,"transporter, drivmedel, elkraft",2028.3
+2017-11-01,ARBL,arbetslön,686.6
+2017-11-01,BYGGKOST,byggherrekostnad,859.3
+2017-11-01,ETTILLFEM,entreprenörens kostnad,1366.8
+2017-11-01,MASK,maskiner,1015.6
+2017-11-01,MATERIAL,material,1908.5
+2017-11-01,OMK,omkostnader,1495.7
+2017-11-01,TOTAL,total byggkostnadsindex,1298.3
+2017-11-01,TRANS,"transporter, drivmedel, elkraft",2037.6
+2017-12-01,ARBL,arbetslön,686.6
+2017-12-01,BYGGKOST,byggherrekostnad,853.9
+2017-12-01,ETTILLFEM,entreprenörens kostnad,1369.5
+2017-12-01,MASK,maskiner,1015.6
+2017-12-01,MATERIAL,material,1917.6
+2017-12-01,OMK,omkostnader,1494.8
+2017-12-01,TOTAL,total byggkostnadsindex,1299.1
+2017-12-01,TRANS,"transporter, drivmedel, elkraft",2041.7
+2018-01-01,ARBL,arbetslön,686.6
+2018-01-01,BYGGKOST,byggherrekostnad,861.6
+2018-01-01,ETTILLFEM,entreprenörens kostnad,1375.9
+2018-01-01,MASK,maskiner,1015.6
+2018-01-01,MATERIAL,material,1936.4
+2018-01-01,OMK,omkostnader,1495.5
+2018-01-01,TOTAL,total byggkostnadsindex,1306.1
+2018-01-01,TRANS,"transporter, drivmedel, elkraft",2055.3
+2018-02-01,ARBL,arbetslön,685.2
+2018-02-01,BYGGKOST,byggherrekostnad,870.9
+2018-02-01,ETTILLFEM,entreprenörens kostnad,1378.7
+2018-02-01,MASK,maskiner,1019.9
+2018-02-01,MATERIAL,material,1937.3
+2018-02-01,OMK,omkostnader,1515.9
+2018-02-01,TOTAL,total byggkostnadsindex,1310.7
+2018-02-01,TRANS,"transporter, drivmedel, elkraft",2051.5
+2018-03-01,ARBL,arbetslön,685.2
+2018-03-01,BYGGKOST,byggherrekostnad,868
+2018-03-01,ETTILLFEM,entreprenörens kostnad,1378.4
+2018-03-01,MASK,maskiner,1019.9
+2018-03-01,MATERIAL,material,1938.6
+2018-03-01,OMK,omkostnader,1511.3
+2018-03-01,TOTAL,total byggkostnadsindex,1309.7
+2018-03-01,TRANS,"transporter, drivmedel, elkraft",2050
+2018-04-01,ARBL,arbetslön,685.8
+2018-04-01,BYGGKOST,byggherrekostnad,878.1
+2018-04-01,ETTILLFEM,entreprenörens kostnad,1388.7
+2018-04-01,MASK,maskiner,1019.9
+2018-04-01,MATERIAL,material,1954
+2018-04-01,OMK,omkostnader,1534.8
+2018-04-01,TOTAL,total byggkostnadsindex,1320.5
+2018-04-01,TRANS,"transporter, drivmedel, elkraft",2091
+2018-05-01,ARBL,arbetslön,697.9
+2018-05-01,BYGGKOST,byggherrekostnad,879.8
+2018-05-01,ETTILLFEM,entreprenörens kostnad,1400.8
+2018-05-01,MASK,maskiner,1027.8
+2018-05-01,MATERIAL,material,1965.6
+2018-05-01,OMK,omkostnader,1536.1
+2018-05-01,TOTAL,total byggkostnadsindex,1330.4
+2018-05-01,TRANS,"transporter, drivmedel, elkraft",2111.5
+2018-06-01,ARBL,arbetslön,697.9
+2018-06-01,BYGGKOST,byggherrekostnad,882.1
+2018-06-01,ETTILLFEM,entreprenörens kostnad,1403.5
+2018-06-01,MASK,maskiner,1027.8
+2018-06-01,MATERIAL,material,1973
+2018-06-01,OMK,omkostnader,1539
+2018-06-01,TOTAL,total byggkostnadsindex,1333.1
+2018-06-01,TRANS,"transporter, drivmedel, elkraft",2111.3
+2018-07-01,ARBL,arbetslön,697.9
+2018-07-01,BYGGKOST,byggherrekostnad,887.3
+2018-07-01,ETTILLFEM,entreprenörens kostnad,1406.9
+2018-07-01,MASK,maskiner,1027.8
+2018-07-01,MATERIAL,material,1980.5
+2018-07-01,OMK,omkostnader,1540.8
+2018-07-01,TOTAL,total byggkostnadsindex,1337.1
+2018-07-01,TRANS,"transporter, drivmedel, elkraft",2131.8
+2018-08-01,ARBL,arbetslön,697.9
+2018-08-01,BYGGKOST,byggherrekostnad,886.1
+2018-08-01,ETTILLFEM,entreprenörens kostnad,1411.7
+2018-08-01,MASK,maskiner,1031.7
+2018-08-01,MATERIAL,material,1993.7
+2018-08-01,OMK,omkostnader,1542.8
+2018-08-01,TOTAL,total byggkostnadsindex,1340.7
+2018-08-01,TRANS,"transporter, drivmedel, elkraft",2138.3
+2018-09-01,ARBL,arbetslön,697.9
+2018-09-01,BYGGKOST,byggherrekostnad,882.5
+2018-09-01,ETTILLFEM,entreprenörens kostnad,1413.9
+2018-09-01,MASK,maskiner,1031.7
+2018-09-01,MATERIAL,material,1997.9
+2018-09-01,OMK,omkostnader,1546.1
+2018-09-01,TOTAL,total byggkostnadsindex,1341.4
+2018-09-01,TRANS,"transporter, drivmedel, elkraft",2146.7
+2018-10-01,ARBL,arbetslön,697.9
+2018-10-01,BYGGKOST,byggherrekostnad,885
+2018-10-01,ETTILLFEM,entreprenörens kostnad,1416.6
+2018-10-01,MASK,maskiner,1031.7
+2018-10-01,MATERIAL,material,2002.3
+2018-10-01,OMK,omkostnader,1544.1
+2018-10-01,TOTAL,total byggkostnadsindex,1344.2
+2018-10-01,TRANS,"transporter, drivmedel, elkraft",2188
+2018-11-01,ARBL,arbetslön,697.9
+2018-11-01,BYGGKOST,byggherrekostnad,883.1
+2018-11-01,ETTILLFEM,entreprenörens kostnad,1418.4
+2018-11-01,MASK,maskiner,1035.4
+2018-11-01,MATERIAL,material,2007
+2018-11-01,OMK,omkostnader,1546
+2018-11-01,TOTAL,total byggkostnadsindex,1345.1
+2018-11-01,TRANS,"transporter, drivmedel, elkraft",2184.1
+2018-12-01,ARBL,arbetslön,697.9
+2018-12-01,BYGGKOST,byggherrekostnad,890.5
+2018-12-01,ETTILLFEM,entreprenörens kostnad,1415.6
+2018-12-01,MASK,maskiner,1035.4
+2018-12-01,MATERIAL,material,2001.5
+2018-12-01,OMK,omkostnader,1544.7
+2018-12-01,TOTAL,total byggkostnadsindex,1344.8
+2018-12-01,TRANS,"transporter, drivmedel, elkraft",2160.6
+2019-01-01,ARBL,arbetslön,697.9
+2019-01-01,BYGGKOST,byggherrekostnad,916.7
+2019-01-01,ETTILLFEM,entreprenörens kostnad,1419.8
+2019-01-01,MASK,maskiner,1035.4
+2019-01-01,MATERIAL,material,2012
+2019-01-01,OMK,omkostnader,1543.7
+2019-01-01,TOTAL,total byggkostnadsindex,1354.9
+2019-01-01,TRANS,"transporter, drivmedel, elkraft",2189
+2019-02-01,ARBL,arbetslön,697.9
+2019-02-01,BYGGKOST,byggherrekostnad,919
+2019-02-01,ETTILLFEM,entreprenörens kostnad,1423.1
+2019-02-01,MASK,maskiner,1045.3
+2019-02-01,MATERIAL,material,2014.4
+2019-02-01,OMK,omkostnader,1550
+2019-02-01,TOTAL,total byggkostnadsindex,1358.1
+2019-02-01,TRANS,"transporter, drivmedel, elkraft",2208.3
+2019-03-01,ARBL,arbetslön,697.9
+2019-03-01,BYGGKOST,byggherrekostnad,921.8
+2019-03-01,ETTILLFEM,entreprenörens kostnad,1425.8
+2019-03-01,MASK,maskiner,1045.3
+2019-03-01,MATERIAL,material,2020.5
+2019-03-01,OMK,omkostnader,1554.2
+2019-03-01,TOTAL,total byggkostnadsindex,1361
+2019-03-01,TRANS,"transporter, drivmedel, elkraft",2214.9
+2019-04-01,ARBL,arbetslön,698.7
+2019-04-01,BYGGKOST,byggherrekostnad,936.1
+2019-04-01,ETTILLFEM,entreprenörens kostnad,1440.6
+2019-04-01,MASK,maskiner,1045.3
+2019-04-01,MATERIAL,material,2052.7
+2019-04-01,OMK,omkostnader,1583.5
+2019-04-01,TOTAL,total byggkostnadsindex,1376.3
+2019-04-01,TRANS,"transporter, drivmedel, elkraft",2212.7
+2019-05-01,ARBL,arbetslön,711.2
+2019-05-01,BYGGKOST,byggherrekostnad,939
+2019-05-01,ETTILLFEM,entreprenörens kostnad,1450.3
+2019-05-01,MASK,maskiner,1050.1
+2019-05-01,MATERIAL,material,2056.6
+2019-05-01,OMK,omkostnader,1587.5
+2019-05-01,TOTAL,total byggkostnadsindex,1384.7
+2019-05-01,TRANS,"transporter, drivmedel, elkraft",2224.3
+2019-06-01,ARBL,arbetslön,711.3
+2019-06-01,BYGGKOST,byggherrekostnad,939.9
+2019-06-01,ETTILLFEM,entreprenörens kostnad,1450.8
+2019-06-01,MASK,maskiner,1050.1
+2019-06-01,MATERIAL,material,2059.6
+2019-06-01,OMK,omkostnader,1588.9
+2019-06-01,TOTAL,total byggkostnadsindex,1385.4
+2019-06-01,TRANS,"transporter, drivmedel, elkraft",2208.5
+2019-07-01,ARBL,arbetslön,711.3
+2019-07-01,BYGGKOST,byggherrekostnad,939.4
+2019-07-01,ETTILLFEM,entreprenörens kostnad,1450.5
+2019-07-01,MASK,maskiner,1050.1
+2019-07-01,MATERIAL,material,2061.8
+2019-07-01,OMK,omkostnader,1588
+2019-07-01,TOTAL,total byggkostnadsindex,1385
+2019-07-01,TRANS,"transporter, drivmedel, elkraft",2187.6
+2019-08-01,ARBL,arbetslön,711.3
+2019-08-01,BYGGKOST,byggherrekostnad,935.8
+2019-08-01,ETTILLFEM,entreprenörens kostnad,1452.1
+2019-08-01,MASK,maskiner,1050.2
+2019-08-01,MATERIAL,material,2066
+2019-08-01,OMK,omkostnader,1591.7
+2019-08-01,TOTAL,total byggkostnadsindex,1385.3
+2019-08-01,TRANS,"transporter, drivmedel, elkraft",2181.9
+2019-09-01,ARBL,arbetslön,711.3
+2019-09-01,BYGGKOST,byggherrekostnad,940
+2019-09-01,ETTILLFEM,entreprenörens kostnad,1451
+2019-09-01,MASK,maskiner,1050.2
+2019-09-01,MATERIAL,material,2062.3
+2019-09-01,OMK,omkostnader,1588.9
+2019-09-01,TOTAL,total byggkostnadsindex,1385.5
+2019-09-01,TRANS,"transporter, drivmedel, elkraft",2193
+2019-10-01,ARBL,arbetslön,711.3
+2019-10-01,BYGGKOST,byggherrekostnad,935.7
+2019-10-01,ETTILLFEM,entreprenörens kostnad,1451.1
+2019-10-01,MASK,maskiner,1050.2
+2019-10-01,MATERIAL,material,2061.3
+2019-10-01,OMK,omkostnader,1591.4
+2019-10-01,TOTAL,total byggkostnadsindex,1384.4
+2019-10-01,TRANS,"transporter, drivmedel, elkraft",2191.8
+2019-11-01,ARBL,arbetslön,711.3
+2019-11-01,BYGGKOST,byggherrekostnad,935.4
+2019-11-01,ETTILLFEM,entreprenörens kostnad,1451.2
+2019-11-01,MASK,maskiner,1052.9
+2019-11-01,MATERIAL,material,2059.9
+2019-11-01,OMK,omkostnader,1591.5
+2019-11-01,TOTAL,total byggkostnadsindex,1384.5
+2019-11-01,TRANS,"transporter, drivmedel, elkraft",2200.7
+2019-12-01,ARBL,arbetslön,711.3
+2019-12-01,BYGGKOST,byggherrekostnad,936
+2019-12-01,ETTILLFEM,entreprenörens kostnad,1450
+2019-12-01,MASK,maskiner,1052.9
+2019-12-01,MATERIAL,material,2056.2
+2019-12-01,OMK,omkostnader,1592
+2019-12-01,TOTAL,total byggkostnadsindex,1383.7
+2019-12-01,TRANS,"transporter, drivmedel, elkraft",2196.4
+2020-01-01,ARBL,arbetslön,711.3
+2020-01-01,BYGGKOST,byggherrekostnad,969.9
+2020-01-01,ETTILLFEM,entreprenörens kostnad,1453.6
+2020-01-01,MASK,maskiner,1052.9
+2020-01-01,MATERIAL,material,2064.4
+2020-01-01,OMK,omkostnader,1594.2
+2020-01-01,TOTAL,total byggkostnadsindex,1395.2
+2020-01-01,TRANS,"transporter, drivmedel, elkraft",2214.1
+2020-02-01,ARBL,arbetslön,711.6
+2020-02-01,BYGGKOST,byggherrekostnad,964.8
+2020-02-01,ETTILLFEM,entreprenörens kostnad,1451.6
+2020-02-01,MASK,maskiner,1054.6
+2020-02-01,MATERIAL,material,2064.5
+2020-02-01,OMK,omkostnader,1584
+2020-02-01,TOTAL,total byggkostnadsindex,1392.4
+2020-02-01,TRANS,"transporter, drivmedel, elkraft",2197.4
+2020-03-01,ARBL,arbetslön,711.6
+2020-03-01,BYGGKOST,byggherrekostnad,966.4
+2020-03-01,ETTILLFEM,entreprenörens kostnad,1451.5
+2020-03-01,MASK,maskiner,1054.6
+2020-03-01,MATERIAL,material,2067.3
+2020-03-01,OMK,omkostnader,1586.8
+2020-03-01,TOTAL,total byggkostnadsindex,1392.8
+2020-03-01,TRANS,"transporter, drivmedel, elkraft",2163.6
+2020-04-01,ARBL,arbetslön,650.6
+2020-04-01,BYGGKOST,byggherrekostnad,936.4
+2020-04-01,ETTILLFEM,entreprenörens kostnad,1409.3
+2020-04-01,MASK,maskiner,1054.6
+2020-04-01,MATERIAL,material,2075.8
+2020-04-01,OMK,omkostnader,1540.3
+2020-04-01,TOTAL,total byggkostnadsindex,1351.7
+2020-04-01,TRANS,"transporter, drivmedel, elkraft",2091.2
+2020-05-01,ARBL,arbetslön,650.6
+2020-05-01,BYGGKOST,byggherrekostnad,935.6
+2020-05-01,ETTILLFEM,entreprenörens kostnad,1410
+2020-05-01,MASK,maskiner,1055
+2020-05-01,MATERIAL,material,2080.5
+2020-05-01,OMK,omkostnader,1538.5
+2020-05-01,TOTAL,total byggkostnadsindex,1352.1
+2020-05-01,TRANS,"transporter, drivmedel, elkraft",2078.4
+2020-06-01,ARBL,arbetslön,632.8
+2020-06-01,BYGGKOST,byggherrekostnad,942.9
+2020-06-01,ETTILLFEM,entreprenörens kostnad,1397.8
+2020-06-01,MASK,maskiner,1055
+2020-06-01,MATERIAL,material,2074.7
+2020-06-01,OMK,omkostnader,1533.2
+2020-06-01,TOTAL,total byggkostnadsindex,1344.3
+2020-06-01,TRANS,"transporter, drivmedel, elkraft",2090.6
+2020-07-01,ARBL,arbetslön,692.1
+2020-07-01,BYGGKOST,byggherrekostnad,968.9
+2020-07-01,ETTILLFEM,entreprenörens kostnad,1439.2
+2020-07-01,MASK,maskiner,1055
+2020-07-01,MATERIAL,material,2075.9
+2020-07-01,OMK,omkostnader,1581.6
+2020-07-01,TOTAL,total byggkostnadsindex,1383.7
+2020-07-01,TRANS,"transporter, drivmedel, elkraft",2086.6
+2020-08-01,ARBL,arbetslön,711.6
+2020-08-01,BYGGKOST,byggherrekostnad,971.5
+2020-08-01,ETTILLFEM,entreprenörens kostnad,1450.4
+2020-08-01,MASK,maskiner,1055.1
+2020-08-01,MATERIAL,material,2071.4
+2020-08-01,OMK,omkostnader,1592.9
+2020-08-01,TOTAL,total byggkostnadsindex,1393.2
+2020-08-01,TRANS,"transporter, drivmedel, elkraft",2080.1
+2020-09-01,ARBL,arbetslön,711.6
+2020-09-01,BYGGKOST,byggherrekostnad,970.4
+2020-09-01,ETTILLFEM,entreprenörens kostnad,1447.5
+2020-09-01,MASK,maskiner,1044.8
+2020-09-01,MATERIAL,material,2066.8
+2020-09-01,OMK,omkostnader,1591.9
+2020-09-01,TOTAL,total byggkostnadsindex,1390.6
+2020-09-01,TRANS,"transporter, drivmedel, elkraft",2066.6
+2020-10-01,ARBL,arbetslön,711.6
+2020-10-01,BYGGKOST,byggherrekostnad,972.2
+2020-10-01,ETTILLFEM,entreprenörens kostnad,1451.1
+2020-10-01,MASK,maskiner,1044.8
+2020-10-01,MATERIAL,material,2073.1
+2020-10-01,OMK,omkostnader,1592.1
+2020-10-01,TOTAL,total byggkostnadsindex,1393.9
+2020-10-01,TRANS,"transporter, drivmedel, elkraft",2107.5
+2020-11-01,ARBL,arbetslön,712.6
+2020-11-01,BYGGKOST,byggherrekostnad,988.7
+2020-11-01,ETTILLFEM,entreprenörens kostnad,1456.4
+2020-11-01,MASK,maskiner,1030.7
+2020-11-01,MATERIAL,material,2075.2
+2020-11-01,OMK,omkostnader,1620.2
+2020-11-01,TOTAL,total byggkostnadsindex,1402.3
+2020-11-01,TRANS,"transporter, drivmedel, elkraft",2127.5
+2020-12-01,ARBL,arbetslön,731.6
+2020-12-01,BYGGKOST,byggherrekostnad,980.4
+2020-12-01,ETTILLFEM,entreprenörens kostnad,1469.1
+2020-12-01,MASK,maskiner,1030.7
+2020-12-01,MATERIAL,material,2080.1
+2020-12-01,OMK,omkostnader,1620.2
+2020-12-01,TOTAL,total byggkostnadsindex,1410.2
+2020-12-01,TRANS,"transporter, drivmedel, elkraft",2139
+2021-01-01,ARBL,arbetslön,732.5
+2021-01-01,BYGGKOST,byggherrekostnad,990.4
+2021-01-01,ETTILLFEM,entreprenörens kostnad,1481.8
+2021-01-01,MASK,maskiner,1030.7
+2021-01-01,MATERIAL,material,2116.3
+2021-01-01,OMK,omkostnader,1624.2
+2021-01-01,TOTAL,total byggkostnadsindex,1422.8
+2021-01-01,TRANS,"transporter, drivmedel, elkraft",2154.6
+2021-02-01,ARBL,arbetslön,732.9
+2021-02-01,BYGGKOST,byggherrekostnad,991
+2021-02-01,ETTILLFEM,entreprenörens kostnad,1488.8
+2021-02-01,MASK,maskiner,1033.2
+2021-02-01,MATERIAL,material,2139.2
+2021-02-01,OMK,omkostnader,1616.3
+2021-02-01,TOTAL,total byggkostnadsindex,1428.4
+2021-02-01,TRANS,"transporter, drivmedel, elkraft",2176.2
+2021-03-01,ARBL,arbetslön,732.9
+2021-03-01,BYGGKOST,byggherrekostnad,986.7
+2021-03-01,ETTILLFEM,entreprenörens kostnad,1493.3
+2021-03-01,MASK,maskiner,1033.2
+2021-03-01,MATERIAL,material,2151
+2021-03-01,OMK,omkostnader,1617.8
+2021-03-01,TOTAL,total byggkostnadsindex,1430.9
+2021-03-01,TRANS,"transporter, drivmedel, elkraft",2194.5
+2021-04-01,ARBL,arbetslön,732.9
+2021-04-01,BYGGKOST,byggherrekostnad,991.3
+2021-04-01,ETTILLFEM,entreprenörens kostnad,1508.7
+2021-04-01,MASK,maskiner,1033.2
+2021-04-01,MATERIAL,material,2198.5
+2021-04-01,OMK,omkostnader,1618.5
+2021-04-01,TOTAL,total byggkostnadsindex,1444.2
+2021-04-01,TRANS,"transporter, drivmedel, elkraft",2217
+2021-05-01,ARBL,arbetslön,732.9
+2021-05-01,BYGGKOST,byggherrekostnad,992.3
+2021-05-01,ETTILLFEM,entreprenörens kostnad,1514.2
+2021-05-01,MASK,maskiner,1034.4
+2021-05-01,MATERIAL,material,2215
+2021-05-01,OMK,omkostnader,1619.9
+2021-05-01,TOTAL,total byggkostnadsindex,1448.8
+2021-05-01,TRANS,"transporter, drivmedel, elkraft",2222
+2021-06-01,ARBL,arbetslön,732.9
+2021-06-01,BYGGKOST,byggherrekostnad,992.2
+2021-06-01,ETTILLFEM,entreprenörens kostnad,1526.5
+2021-06-01,MASK,maskiner,1034.4
+2021-06-01,MATERIAL,material,2253.2
+2021-06-01,OMK,omkostnader,1621.1
+2021-06-01,TOTAL,total byggkostnadsindex,1458.4
+2021-06-01,TRANS,"transporter, drivmedel, elkraft",2236.1
+2021-07-01,ARBL,arbetslön,732.9
+2021-07-01,BYGGKOST,byggherrekostnad,995.8
+2021-07-01,ETTILLFEM,entreprenörens kostnad,1548.7
+2021-07-01,MASK,maskiner,1034.4
+2021-07-01,MATERIAL,material,2322.2
+2021-07-01,OMK,omkostnader,1621.6
+2021-07-01,TOTAL,total byggkostnadsindex,1476.9
+2021-07-01,TRANS,"transporter, drivmedel, elkraft",2267.7
+2021-08-01,ARBL,arbetslön,732.9
+2021-08-01,BYGGKOST,byggherrekostnad,997.7
+2021-08-01,ETTILLFEM,entreprenörens kostnad,1565.4
+2021-08-01,MASK,maskiner,1048.7
+2021-08-01,MATERIAL,material,2369.4
+2021-08-01,OMK,omkostnader,1624
+2021-08-01,TOTAL,total byggkostnadsindex,1490.5
+2021-08-01,TRANS,"transporter, drivmedel, elkraft",2289.5
+2021-09-01,ARBL,arbetslön,732.9
+2021-09-01,BYGGKOST,byggherrekostnad,999.8
+2021-09-01,ETTILLFEM,entreprenörens kostnad,1574.8
+2021-09-01,MASK,maskiner,1048.7
+2021-09-01,MATERIAL,material,2396.9
+2021-09-01,OMK,omkostnader,1627
+2021-09-01,TOTAL,total byggkostnadsindex,1498.4
+2021-09-01,TRANS,"transporter, drivmedel, elkraft",2304.1
+2021-10-01,ARBL,arbetslön,732.9
+2021-10-01,BYGGKOST,byggherrekostnad,999.7
+2021-10-01,ETTILLFEM,entreprenörens kostnad,1587.1
+2021-10-01,MASK,maskiner,1048.7
+2021-10-01,MATERIAL,material,2418.1
+2021-10-01,OMK,omkostnader,1629.8
+2021-10-01,TOTAL,total byggkostnadsindex,1508.1
+2021-10-01,TRANS,"transporter, drivmedel, elkraft",2440
+2021-11-01,ARBL,arbetslön,732.9
+2021-11-01,BYGGKOST,byggherrekostnad,982.4
+2021-11-01,ETTILLFEM,entreprenörens kostnad,1592.9
+2021-11-01,MASK,maskiner,1052.6
+2021-11-01,MATERIAL,material,2434
+2021-11-01,OMK,omkostnader,1630.9
+2021-11-01,TOTAL,total byggkostnadsindex,1508.2
+2021-11-01,TRANS,"transporter, drivmedel, elkraft",2450.6
+2021-12-01,ARBL,arbetslön,732.9
+2021-12-01,BYGGKOST,byggherrekostnad,981.6
+2021-12-01,ETTILLFEM,entreprenörens kostnad,1594.1
+2021-12-01,MASK,maskiner,1052.6
+2021-12-01,MATERIAL,material,2437.3
+2021-12-01,OMK,omkostnader,1633.6
+2021-12-01,TOTAL,total byggkostnadsindex,1508.9
+2021-12-01,TRANS,"transporter, drivmedel, elkraft",2445.2
+2022-01-01,ARBL,arbetslön,732.9
+2022-01-01,BYGGKOST,byggherrekostnad,1011.6
+2022-01-01,ETTILLFEM,entreprenörens kostnad,1613
+2022-01-01,MASK,maskiner,1052.6
+2022-01-01,MATERIAL,material,2467.4
+2022-01-01,OMK,omkostnader,1641.3
+2022-01-01,TOTAL,total byggkostnadsindex,1531.6
+2022-01-01,TRANS,"transporter, drivmedel, elkraft",2659
+2022-02-01,ARBL,arbetslön,733.7
+2022-02-01,BYGGKOST,byggherrekostnad,1016.8
+2022-02-01,ETTILLFEM,entreprenörens kostnad,1628.9
+2022-02-01,MASK,maskiner,1070.3
+2022-02-01,MATERIAL,material,2501.5
+2022-02-01,OMK,omkostnader,1653.7
+2022-02-01,TOTAL,total byggkostnadsindex,1545.5
+2022-02-01,TRANS,"transporter, drivmedel, elkraft",2702.9
+2022-03-01,ARBL,arbetslön,733.7
+2022-03-01,BYGGKOST,byggherrekostnad,1011.3
+2022-03-01,ETTILLFEM,entreprenörens kostnad,1659.4
+2022-03-01,MASK,maskiner,1070.3
+2022-03-01,MATERIAL,material,2589.1
+2022-03-01,OMK,omkostnader,1658.8
+2022-03-01,TOTAL,total byggkostnadsindex,1568
+2022-03-01,TRANS,"transporter, drivmedel, elkraft",2780.8
+2022-04-01,ARBL,arbetslön,736.7
+2022-04-01,BYGGKOST,byggherrekostnad,1053.8
+2022-04-01,ETTILLFEM,entreprenörens kostnad,1712.3
+2022-04-01,MASK,maskiner,1070.3
+2022-04-01,MATERIAL,material,2735.2
+2022-04-01,OMK,omkostnader,1693
+2022-04-01,TOTAL,total byggkostnadsindex,1620.7
+2022-04-01,TRANS,"transporter, drivmedel, elkraft",2823.7
+2022-05-01,ARBL,arbetslön,749.7
+2022-05-01,BYGGKOST,byggherrekostnad,1113.6
+2022-05-01,ETTILLFEM,entreprenörens kostnad,1730.2
+2022-05-01,MASK,maskiner,1088.8
+2022-05-01,MATERIAL,material,2765.1
+2022-05-01,OMK,omkostnader,1696.8
+2022-05-01,TOTAL,total byggkostnadsindex,1650.2
+2022-05-01,TRANS,"transporter, drivmedel, elkraft",2806.9
+2022-06-01,ARBL,arbetslön,749.7
+2022-06-01,BYGGKOST,byggherrekostnad,1142.7
+2022-06-01,ETTILLFEM,entreprenörens kostnad,1743.8
+2022-06-01,MASK,maskiner,1088.8
+2022-06-01,MATERIAL,material,2797.4
+2022-06-01,OMK,omkostnader,1704.8
+2022-06-01,TOTAL,total byggkostnadsindex,1668.4
+2022-06-01,TRANS,"transporter, drivmedel, elkraft",2870.7
+2022-07-01,ARBL,arbetslön,749.7
+2022-07-01,BYGGKOST,byggherrekostnad,1213.5
+2022-07-01,ETTILLFEM,entreprenörens kostnad,1751.1
+2022-07-01,MASK,maskiner,1088.8
+2022-07-01,MATERIAL,material,2803.9
+2022-07-01,OMK,omkostnader,1713.6
+2022-07-01,TOTAL,total byggkostnadsindex,1692.4
+2022-07-01,TRANS,"transporter, drivmedel, elkraft",2966.6
+2022-08-01,ARBL,arbetslön,749.7
+2022-08-01,BYGGKOST,byggherrekostnad,1210.6
+2022-08-01,ETTILLFEM,entreprenörens kostnad,1756.5
+2022-08-01,MASK,maskiner,1128.4
+2022-08-01,MATERIAL,material,2817.6
+2022-08-01,OMK,omkostnader,1715.2
+2022-08-01,TOTAL,total byggkostnadsindex,1696
+2022-08-01,TRANS,"transporter, drivmedel, elkraft",2913.2
+2022-09-01,ARBL,arbetslön,749.7
+2022-09-01,BYGGKOST,byggherrekostnad,1269.2
+2022-09-01,ETTILLFEM,entreprenörens kostnad,1763.4
+2022-09-01,MASK,maskiner,1171
+2022-09-01,MATERIAL,material,2823.1
+2022-09-01,OMK,omkostnader,1726.4
+2022-09-01,TOTAL,total byggkostnadsindex,1716.5
+2022-09-01,TRANS,"transporter, drivmedel, elkraft",2912.4
+2022-10-01,ARBL,arbetslön,749.7
+2022-10-01,BYGGKOST,byggherrekostnad,1294.6
+2022-10-01,ETTILLFEM,entreprenörens kostnad,1783.2
+2022-10-01,MASK,maskiner,1201.6
+2022-10-01,MATERIAL,material,2819.1
+2022-10-01,OMK,omkostnader,1735.5
+2022-10-01,TOTAL,total byggkostnadsindex,1738.7
+2022-10-01,TRANS,"transporter, drivmedel, elkraft",3336
+2022-11-01,ARBL,arbetslön,749.7
+2022-11-01,BYGGKOST,byggherrekostnad,1308.2
+2022-11-01,ETTILLFEM,entreprenörens kostnad,1777.4
+2022-11-01,MASK,maskiner,1221.8
+2022-11-01,MATERIAL,material,2798
+2022-11-01,OMK,omkostnader,1735.7
+2022-11-01,TOTAL,total byggkostnadsindex,1737.7
+2022-11-01,TRANS,"transporter, drivmedel, elkraft",3310.4
+2022-12-01,ARBL,arbetslön,749.8
+2022-12-01,BYGGKOST,byggherrekostnad,1364.4
+2022-12-01,ETTILLFEM,entreprenörens kostnad,1768.1
+2022-12-01,MASK,maskiner,1221.2
+2022-12-01,MATERIAL,material,2771
+2022-12-01,OMK,omkostnader,1742.4
+2022-12-01,TOTAL,total byggkostnadsindex,1744.8
+2022-12-01,TRANS,"transporter, drivmedel, elkraft",3256.8
+2023-01-01,ARBL,arbetslön,752.2
+2023-01-01,BYGGKOST,byggherrekostnad,1455.2
+2023-01-01,ETTILLFEM,entreprenörens kostnad,1787.8
+2023-01-01,MASK,maskiner,1221.2
+2023-01-01,MATERIAL,material,2787.3
+2023-01-01,OMK,omkostnader,1756.2
+2023-01-01,TOTAL,total byggkostnadsindex,1783.8
+2023-01-01,TRANS,"transporter, drivmedel, elkraft",3534.3
+2023-02-01,ARBL,arbetslön,751.9
+2023-02-01,BYGGKOST,byggherrekostnad,1502.9
+2023-02-01,ETTILLFEM,entreprenörens kostnad,1795.2
+2023-02-01,MASK,maskiner,1258
+2023-02-01,MATERIAL,material,2813.4
+2023-02-01,OMK,omkostnader,1742.7
+2023-02-01,TOTAL,total byggkostnadsindex,1801.9
+2023-02-01,TRANS,"transporter, drivmedel, elkraft",3505.1
+2023-03-01,ARBL,arbetslön,751.9
+2023-03-01,BYGGKOST,byggherrekostnad,1507.4
+2023-03-01,ETTILLFEM,entreprenörens kostnad,1795.7
+2023-03-01,MASK,maskiner,1258
+2023-03-01,MATERIAL,material,2814.7
+2023-03-01,OMK,omkostnader,1750.1
+2023-03-01,TOTAL,total byggkostnadsindex,1803.5
+2023-03-01,TRANS,"transporter, drivmedel, elkraft",3479.8
+2023-04-01,ARBL,arbetslön,753.4
+2023-04-01,BYGGKOST,byggherrekostnad,1560.4
+2023-04-01,ETTILLFEM,entreprenörens kostnad,1786
+2023-04-01,MASK,maskiner,1258
+2023-04-01,MATERIAL,material,2838.3
+2023-04-01,OMK,omkostnader,1791.1
+2023-04-01,TOTAL,total byggkostnadsindex,1809.5
+2023-04-01,TRANS,"transporter, drivmedel, elkraft",2879
+2023-05-01,ARBL,arbetslön,781.9
+2023-05-01,BYGGKOST,byggherrekostnad,1579.8
+2023-05-01,ETTILLFEM,entreprenörens kostnad,1808.1
+2023-05-01,MASK,maskiner,1268.7
+2023-05-01,MATERIAL,material,2858
+2023-05-01,OMK,omkostnader,1794.3
+2023-05-01,TOTAL,total byggkostnadsindex,1831.9
+2023-05-01,TRANS,"transporter, drivmedel, elkraft",2846.7
+2023-06-01,ARBL,arbetslön,782.7
+2023-06-01,BYGGKOST,byggherrekostnad,1588.1
+2023-06-01,ETTILLFEM,entreprenörens kostnad,1803.1
+2023-06-01,MASK,maskiner,1268.7
+2023-06-01,MATERIAL,material,2836.3
+2023-06-01,OMK,omkostnader,1796.4
+2023-06-01,TOTAL,total byggkostnadsindex,1830.1
+2023-06-01,TRANS,"transporter, drivmedel, elkraft",2865.3
+2023-07-01,ARBL,arbetslön,782.7
+2023-07-01,BYGGKOST,byggherrekostnad,1618.8
+2023-07-01,ETTILLFEM,entreprenörens kostnad,1803.4
+2023-07-01,MASK,maskiner,1268.7
+2023-07-01,MATERIAL,material,2835
+2023-07-01,OMK,omkostnader,1803.8
+2023-07-01,TOTAL,total byggkostnadsindex,1838.3
+2023-07-01,TRANS,"transporter, drivmedel, elkraft",2853.9
+2023-08-01,ARBL,arbetslön,782.7
+2023-08-01,BYGGKOST,byggherrekostnad,1630.9
+2023-08-01,ETTILLFEM,entreprenörens kostnad,1814.9
+2023-08-01,MASK,maskiner,1276.4
+2023-08-01,MATERIAL,material,2861.7
+2023-08-01,OMK,omkostnader,1805.3
+2023-08-01,TOTAL,total byggkostnadsindex,1850.5
+2023-08-01,TRANS,"transporter, drivmedel, elkraft",2915.9
+2023-09-01,ARBL,arbetslön,782.7
+2023-09-01,BYGGKOST,byggherrekostnad,1620.9
+2023-09-01,ETTILLFEM,entreprenörens kostnad,1813.5
+2023-09-01,MASK,maskiner,1276.4
+2023-09-01,MATERIAL,material,2849.5
+2023-09-01,OMK,omkostnader,1805.4
+2023-09-01,TOTAL,total byggkostnadsindex,1846.8
+2023-09-01,TRANS,"transporter, drivmedel, elkraft",2973
+2023-10-01,ARBL,arbetslön,782.7
+2023-10-01,BYGGKOST,byggherrekostnad,1652.8
+2023-10-01,ETTILLFEM,entreprenörens kostnad,1812.1
+2023-10-01,MASK,maskiner,1276.4
+2023-10-01,MATERIAL,material,2854.7
+2023-10-01,OMK,omkostnader,1808.8
+2023-10-01,TOTAL,total byggkostnadsindex,1853.9
+2023-10-01,TRANS,"transporter, drivmedel, elkraft",2884.5
+2023-11-01,ARBL,arbetslön,782.7
+2023-11-01,BYGGKOST,byggherrekostnad,1677.9
+2023-11-01,ETTILLFEM,entreprenörens kostnad,1813.1
+2023-11-01,MASK,maskiner,1283.7
+2023-11-01,MATERIAL,material,2860.3
+2023-11-01,OMK,omkostnader,1810.4
+2023-11-01,TOTAL,total byggkostnadsindex,1861.2
+2023-11-01,TRANS,"transporter, drivmedel, elkraft",2847.6
+2023-12-01,ARBL,arbetslön,782.7
+2023-12-01,BYGGKOST,byggherrekostnad,1661.6
+2023-12-01,ETTILLFEM,entreprenörens kostnad,1801.5
+2023-12-01,MASK,maskiner,1283.7
+2023-12-01,MATERIAL,material,2827.3
+2023-12-01,OMK,omkostnader,1812.6
+2023-12-01,TOTAL,total byggkostnadsindex,1847.8
+2023-12-01,TRANS,"transporter, drivmedel, elkraft",2798.2
+2024-01-01,ARBL,arbetslön,783.2
+2024-01-01,BYGGKOST,byggherrekostnad,1663.3
+2024-01-01,ETTILLFEM,entreprenörens kostnad,1802.3
+2024-01-01,MASK,maskiner,1283.7
+2024-01-01,MATERIAL,material,2832.4
+2024-01-01,OMK,omkostnader,1832.6
+2024-01-01,TOTAL,total byggkostnadsindex,1848.9
+2024-01-01,TRANS,"transporter, drivmedel, elkraft",2696
+2024-02-01,ARBL,arbetslön,783.2
+2024-02-01,BYGGKOST,byggherrekostnad,1669.7
+2024-02-01,ETTILLFEM,entreprenörens kostnad,1805.3
+2024-02-01,MASK,maskiner,1278.7
+2024-02-01,MATERIAL,material,2853
+2024-02-01,OMK,omkostnader,1831.1
+2024-02-01,TOTAL,total byggkostnadsindex,1852.9
+2024-02-01,TRANS,"transporter, drivmedel, elkraft",2632
+2024-03-01,ARBL,arbetslön,783.2
+2024-03-01,BYGGKOST,byggherrekostnad,1672.6
+2024-03-01,ETTILLFEM,entreprenörens kostnad,1809
+2024-03-01,MASK,maskiner,1278.7
+2024-03-01,MATERIAL,material,2861.7
+2024-03-01,OMK,omkostnader,1832.8
+2024-03-01,TOTAL,total byggkostnadsindex,1856.6
+2024-03-01,TRANS,"transporter, drivmedel, elkraft",2651.3
+2024-04-01,ARBL,arbetslön,784.5
+2024-04-01,BYGGKOST,byggherrekostnad,1669.8
+2024-04-01,ETTILLFEM,entreprenörens kostnad,1817.8
+2024-04-01,MASK,maskiner,1278.7
+2024-04-01,MATERIAL,material,2868
+2024-04-01,OMK,omkostnader,1871
+2024-04-01,TOTAL,total byggkostnadsindex,1862.8
+2024-04-01,TRANS,"transporter, drivmedel, elkraft",2655.5
+2024-05-01,ARBL,arbetslön,808.6
+2024-05-01,BYGGKOST,byggherrekostnad,1674.7
+2024-05-01,ETTILLFEM,entreprenörens kostnad,1830.8
+2024-05-01,MASK,maskiner,1285.2
+2024-05-01,MATERIAL,material,2875.9
+2024-05-01,OMK,omkostnader,1873.1
+2024-05-01,TOTAL,total byggkostnadsindex,1874.3
+2024-05-01,TRANS,"transporter, drivmedel, elkraft",2556.3
+2024-06-01,ARBL,arbetslön,808.8
+2024-06-01,BYGGKOST,byggherrekostnad,1666.5
+2024-06-01,ETTILLFEM,entreprenörens kostnad,1839.2
+2024-06-01,MASK,maskiner,1285.2
+2024-06-01,MATERIAL,material,2902.7
+2024-06-01,OMK,omkostnader,1874.2
+2024-06-01,TOTAL,total byggkostnadsindex,1878.8
+2024-06-01,TRANS,"transporter, drivmedel, elkraft",2560.1
+2024-07-01,ARBL,arbetslön,808.8
+2024-07-01,BYGGKOST,byggherrekostnad,1653.5
+2024-07-01,ETTILLFEM,entreprenörens kostnad,1837.2
+2024-07-01,MASK,maskiner,1285.2
+2024-07-01,MATERIAL,material,2899
+2024-07-01,OMK,omkostnader,1873.6
+2024-07-01,TOTAL,total byggkostnadsindex,1873.9
+2024-07-01,TRANS,"transporter, drivmedel, elkraft",2539.7
+2024-08-01,ARBL,arbetslön,808.8
+2024-08-01,BYGGKOST,byggherrekostnad,1625.6
+2024-08-01,ETTILLFEM,entreprenörens kostnad,1843.8
+2024-08-01,MASK,maskiner,1285.2
+2024-08-01,MATERIAL,material,2925.7
+2024-08-01,OMK,omkostnader,1875.6
+2024-08-01,TOTAL,total byggkostnadsindex,1871.9
+2024-08-01,TRANS,"transporter, drivmedel, elkraft",2494.9
+2024-09-01,ARBL,arbetslön,808.8
+2024-09-01,BYGGKOST,byggherrekostnad,1595.9
+2024-09-01,ETTILLFEM,entreprenörens kostnad,1837.3
+2024-09-01,MASK,maskiner,1285.2
+2024-09-01,MATERIAL,material,2909.8
+2024-09-01,OMK,omkostnader,1871
+2024-09-01,TOTAL,total byggkostnadsindex,1859.1
+2024-09-01,TRANS,"transporter, drivmedel, elkraft",2469.7
+2024-10-01,ARBL,arbetslön,808.8
+2024-10-01,BYGGKOST,byggherrekostnad,1558.3
+2024-10-01,ETTILLFEM,entreprenörens kostnad,1836.5
+2024-10-01,MASK,maskiner,1285.2
+2024-10-01,MATERIAL,material,2905.1
+2024-10-01,OMK,omkostnader,1872.1
+2024-10-01,TOTAL,total byggkostnadsindex,1848.8
+2024-10-01,TRANS,"transporter, drivmedel, elkraft",2482.2
+2024-11-01,ARBL,arbetslön,808.8
+2024-11-01,BYGGKOST,byggherrekostnad,1534.4
+2024-11-01,ETTILLFEM,entreprenörens kostnad,1841.5
+2024-11-01,MASK,maskiner,1277
+2024-11-01,MATERIAL,material,2905.7
+2024-11-01,OMK,omkostnader,1873.6
+2024-11-01,TOTAL,total byggkostnadsindex,1846.5
+2024-11-01,TRANS,"transporter, drivmedel, elkraft",2612.3
+2024-12-01,ARBL,arbetslön,808.8
+2024-12-01,BYGGKOST,byggherrekostnad,1493.8
+2024-12-01,ETTILLFEM,entreprenörens kostnad,1841.5
+2024-12-01,MASK,maskiner,1277
+2024-12-01,MATERIAL,material,2907.8
+2024-12-01,OMK,omkostnader,1875.7
+2024-12-01,TOTAL,total byggkostnadsindex,1836
+2024-12-01,TRANS,"transporter, drivmedel, elkraft",2588.3
+2025-01-01,ARBL,arbetslön,809.7
+2025-01-01,BYGGKOST,byggherrekostnad,1488.9
+2025-01-01,ETTILLFEM,entreprenörens kostnad,1852.6
+2025-01-01,MASK,maskiner,1277
+2025-01-01,MATERIAL,material,2931.1
+2025-01-01,OMK,omkostnader,1885.2
+2025-01-01,TOTAL,total byggkostnadsindex,1843.5
+2025-01-01,TRANS,"transporter, drivmedel, elkraft",2638
+2025-02-01,ARBL,arbetslön,809.7
+2025-02-01,BYGGKOST,byggherrekostnad,1486.2
+2025-02-01,ETTILLFEM,entreprenörens kostnad,1860.4
+2025-02-01,MASK,maskiner,1278.1
+2025-02-01,MATERIAL,material,2952.6
+2025-02-01,OMK,omkostnader,1885
+2025-02-01,TOTAL,total byggkostnadsindex,1848.9
+2025-02-01,TRANS,"transporter, drivmedel, elkraft",2669.7
+2025-03-01,ARBL,arbetslön,809.7
+2025-03-01,BYGGKOST,byggherrekostnad,1491
+2025-03-01,ETTILLFEM,entreprenörens kostnad,1858.8
+2025-03-01,MASK,maskiner,1278.1
+2025-03-01,MATERIAL,material,2959.1
+2025-03-01,OMK,omkostnader,1889.2
+2025-03-01,TOTAL,total byggkostnadsindex,1848.9
+2025-03-01,TRANS,"transporter, drivmedel, elkraft",2564.8
+2025-04-01,ARBL,arbetslön,811
+2025-04-01,BYGGKOST,byggherrekostnad,1480.4
+2025-04-01,ETTILLFEM,entreprenörens kostnad,1856.9
+2025-04-01,MASK,maskiner,1278.1
+2025-04-01,MATERIAL,material,2958.6
+2025-04-01,OMK,omkostnader,1884.1
+2025-04-01,TOTAL,total byggkostnadsindex,1844.7
+2025-04-01,TRANS,"transporter, drivmedel, elkraft",2522
+2025-05-01,ARBL,arbetslön,836.7
+2025-05-01,BYGGKOST,byggherrekostnad,1513.7
+2025-05-01,ETTILLFEM,entreprenörens kostnad,1876.9
+2025-05-01,MASK,maskiner,1280
+2025-05-01,MATERIAL,material,2959.3
+2025-05-01,OMK,omkostnader,1919.2
+2025-05-01,TOTAL,total byggkostnadsindex,1869
+2025-05-01,TRANS,"transporter, drivmedel, elkraft",2510
+2025-06-01,ARBL,arbetslön,836.9
+2025-06-01,BYGGKOST,byggherrekostnad,1498.5
+2025-06-01,ETTILLFEM,entreprenörens kostnad,1876.1
+2025-06-01,MASK,maskiner,1280
+2025-06-01,MATERIAL,material,2962.5
+2025-06-01,OMK,omkostnader,1921
+2025-06-01,TOTAL,total byggkostnadsindex,1864.5
+2025-06-01,TRANS,"transporter, drivmedel, elkraft",2459.6
+2025-07-01,ARBL,arbetslön,836.9
+2025-07-01,BYGGKOST,byggherrekostnad,1484.2
+2025-07-01,ETTILLFEM,entreprenörens kostnad,1877.4
+2025-07-01,MASK,maskiner,1280
+2025-07-01,MATERIAL,material,2962.4
+2025-07-01,OMK,omkostnader,1924.4
+2025-07-01,TOTAL,total byggkostnadsindex,1861.8
+2025-07-01,TRANS,"transporter, drivmedel, elkraft",2477
+2025-08-01,ARBL,arbetslön,836.9
+2025-08-01,BYGGKOST,byggherrekostnad,1483.1
+2025-08-01,ETTILLFEM,entreprenörens kostnad,1886.2
+2025-08-01,MASK,maskiner,1275.1
+2025-08-01,MATERIAL,material,2979.9
+2025-08-01,OMK,omkostnader,1927.5
+2025-08-01,TOTAL,total byggkostnadsindex,1868.4
+2025-08-01,TRANS,"transporter, drivmedel, elkraft",2561.2
+2025-09-01,ARBL,arbetslön,836.9
+2025-09-01,BYGGKOST,byggherrekostnad,1479.2
+2025-09-01,ETTILLFEM,entreprenörens kostnad,1880.8
+2025-09-01,MASK,maskiner,1275.1
+2025-09-01,MATERIAL,material,2964.1
+2025-09-01,OMK,omkostnader,1924.2
+2025-09-01,TOTAL,total byggkostnadsindex,1863.2
+2025-09-01,TRANS,"transporter, drivmedel, elkraft",2559
+2025-10-01,ARBL,arbetslön,836.9
+2025-10-01,BYGGKOST,byggherrekostnad,1456.9
+2025-10-01,ETTILLFEM,entreprenörens kostnad,1881.7
+2025-10-01,MASK,maskiner,1275.1
+2025-10-01,MATERIAL,material,2963.1
+2025-10-01,OMK,omkostnader,1924.1
+2025-10-01,TOTAL,total byggkostnadsindex,1858.1
+2025-10-01,TRANS,"transporter, drivmedel, elkraft",2588.6
+2025-11-01,ARBL,arbetslön,836.9
+2025-11-01,BYGGKOST,byggherrekostnad,1461
+2025-11-01,ETTILLFEM,entreprenörens kostnad,1885.8
+2025-11-01,MASK,maskiner,1275.5
+2025-11-01,MATERIAL,material,2967.6
+2025-11-01,OMK,omkostnader,1925.9
+2025-11-01,TOTAL,total byggkostnadsindex,1862.4
+2025-11-01,TRANS,"transporter, drivmedel, elkraft",2648.6
+2025-12-01,ARBL,arbetslön,836.9
+2025-12-01,BYGGKOST,byggherrekostnad,1467.2
+2025-12-01,ETTILLFEM,entreprenörens kostnad,1880.8
+2025-12-01,MASK,maskiner,1275.5
+2025-12-01,MATERIAL,material,2960.9
+2025-12-01,OMK,omkostnader,1923.2
+2025-12-01,TOTAL,total byggkostnadsindex,1860.1
+2025-12-01,TRANS,"transporter, drivmedel, elkraft",2586.4
+2026-01-01,ARBL,arbetslön,836.8
+2026-01-01,BYGGKOST,byggherrekostnad,1473.2
+2026-01-01,ETTILLFEM,entreprenörens kostnad,1886.5
+2026-01-01,MASK,maskiner,1275.5
+2026-01-01,MATERIAL,material,2965.4
+2026-01-01,OMK,omkostnader,1931.4
+2026-01-01,TOTAL,total byggkostnadsindex,1866.1
+2026-01-01,TRANS,"transporter, drivmedel, elkraft",2662.6
+2026-02-01,ARBL,arbetslön,836.8
+2026-02-01,BYGGKOST,byggherrekostnad,1466.6
+2026-02-01,ETTILLFEM,entreprenörens kostnad,1889.4
+2026-02-01,MASK,maskiner,1277.3
+2026-02-01,MATERIAL,material,2972.4
+2026-02-01,OMK,omkostnader,1933
+2026-02-01,TOTAL,total byggkostnadsindex,1866.8
+2026-02-01,TRANS,"transporter, drivmedel, elkraft",2674.1
+2026-03-01,ARBL,arbetslön,836.8
+2026-03-01,BYGGKOST,byggherrekostnad,1470.3
+2026-03-01,ETTILLFEM,entreprenörens kostnad,1897.2
+2026-03-01,MASK,maskiner,1277.3
+2026-03-01,MATERIAL,material,2985.3
+2026-03-01,OMK,omkostnader,1937.5
+2026-03-01,TOTAL,total byggkostnadsindex,1873.8
+2026-03-01,TRANS,"transporter, drivmedel, elkraft",2752.2
+2026-04-01,ARBL,arbetslön,835.8
+2026-04-01,BYGGKOST,byggherrekostnad,1488.2
+2026-04-01,ETTILLFEM,entreprenörens kostnad,1910.9
+2026-04-01,MASK,maskiner,1277.3
+2026-04-01,MATERIAL,material,3013.2
+2026-04-01,OMK,omkostnader,1969.6
+2026-04-01,TOTAL,total byggkostnadsindex,1889.3
+2026-04-01,TRANS,"transporter, drivmedel, elkraft",2771.7
+2026-05-01,ARBL,arbetslön,859.2
+2026-05-01,BYGGKOST,byggherrekostnad,1505.7
+2026-05-01,ETTILLFEM,entreprenörens kostnad,1933.2
+2026-05-01,MASK,maskiner,1280.4
+2026-05-01,MATERIAL,material,3041.3
+2026-05-01,OMK,omkostnader,1971
+2026-05-01,TOTAL,total byggkostnadsindex,1911.3
+2026-05-01,TRANS,"transporter, drivmedel, elkraft",2773.5
+2026-06-01,ARBL,arbetslön,859.3
+2026-06-01,BYGGKOST,byggherrekostnad,1508.2
+2026-06-01,ETTILLFEM,entreprenörens kostnad,1942.5
+2026-06-01,MASK,maskiner,1280.4
+2026-06-01,MATERIAL,material,3071.7
+2026-06-01,OMK,omkostnader,1978.9
+2026-06-01,TOTAL,total byggkostnadsindex,1919.3
+2026-06-01,TRANS,"transporter, drivmedel, elkraft",2742.8
+2026-07-01,ARBL,arbetslön,859.3
+2026-07-01,BYGGKOST,byggherrekostnad,1513.1
+2026-07-01,ETTILLFEM,entreprenörens kostnad,1944.5
+2026-07-01,MASK,maskiner,1280.4
+2026-07-01,MATERIAL,material,3089.5
+2026-07-01,OMK,omkostnader,1981.6
+2026-07-01,TOTAL,total byggkostnadsindex,1922.1
+2026-07-01,TRANS,"transporter, drivmedel, elkraft",2649.1
+2026-08-01,ARBL,arbetslön,859.3
+2026-08-01,BYGGKOST,byggherrekostnad,1525
+2026-08-01,ETTILLFEM,entreprenörens kostnad,1955.9
+2026-08-01,MASK,maskiner,1276.5
+2026-08-01,MATERIAL,material,3117.9
+2026-08-01,OMK,omkostnader,1983.5
+2026-08-01,TOTAL,total byggkostnadsindex,1934.2
+2026-08-01,TRANS,"transporter, drivmedel, elkraft",2718.4
+2026-09-01,ARBL,arbetslön,859.3
+2026-09-01,BYGGKOST,byggherrekostnad,1523.1
+2026-09-01,ETTILLFEM,entreprenörens kostnad,1958.5
+2026-09-01,MASK,maskiner,1276.5
+2026-09-01,MATERIAL,material,3109.8
+2026-09-01,OMK,omkostnader,1981.1
+2026-09-01,TOTAL,total byggkostnadsindex,1935.7
+2026-09-01,TRANS,"transporter, drivmedel, elkraft",2853.4
+2026-10-01,ARBL,arbetslön,859.3
+2026-10-01,BYGGKOST,byggherrekostnad,1532.5
+2026-10-01,ETTILLFEM,entreprenörens kostnad,1970.2
+2026-10-01,MASK,maskiner,1276.5
+2026-10-01,MATERIAL,material,3136.9
+2026-10-01,OMK,omkostnader,1987.3
+2026-10-01,TOTAL,total byggkostnadsindex,1947.4
+2026-10-01,TRANS,"transporter, drivmedel, elkraft",2915

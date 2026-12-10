@@ -1,0 +1,35 @@
+table dim_house_type
+	lineageTag: ae0fd6ca-bd02-43b8-8be9-341f7fc5bf64
+
+	column house_type_code
+		dataType: string
+		lineageTag: e9537b51-0757-49b8-bf98-b96ae4dd4c69
+		summarizeBy: none
+		sourceColumn: house_type_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column house_type_name
+		dataType: string
+		lineageTag: f2e9f291-7b6b-4b93-8ff6-e864b882367c
+		summarizeBy: none
+		sourceColumn: house_type_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_house_type = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    dim_house_type_Sheet = Källa{[Item="dim_house_type",Kind="Sheet"]}[Data],
+				    #"Ändrad typ" = Table.TransformColumnTypes(dim_house_type_Sheet,{{"Column1", type text}, {"Column2", type text}}),
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(#"Ändrad typ", [PromoteAllScalars=true]),
+				    #"Ändrad typ1" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"house_type_code", type text}, {"house_type_name", type text}})
+				in
+				    #"Ändrad typ1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigering
+

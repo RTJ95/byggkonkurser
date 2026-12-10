@@ -1,0 +1,36 @@
+relationship AutoDetected_12563438-0cd1-4275-b527-6c767a2618e7
+	fromColumn: fact_bankruptcies.region_code
+	toColumn: dim_region.region_code
+
+relationship AutoDetected_ce59ff52-e909-4989-a4b4-621829909a21
+	fromColumn: fact_housing_starts.region_code
+	toColumn: dim_region.region_code
+
+relationship AutoDetected_2d3dcd67-055d-4ac6-80b9-5e8535992bc4
+	fromColumn: fact_bankruptcies.size_class_code
+	toColumn: dim_size_class.size_class_code
+
+relationship f80fa87d-d02f-ef26-0b54-13ced2da0a85
+	fromColumn: fact_bankruptcies.month_date
+	toColumn: dim_date.date
+
+relationship dfb9de32-1864-a124-424b-9340b64cb974
+	fromColumn: fact_housing_starts.quarter_date
+	toColumn: dim_date.date
+
+relationship 791921e1-6faa-26ef-11fb-e155da10df6d
+	fromColumn: fact_construction_monthly.month_date
+	toColumn: dim_date.date
+
+relationship AutoDetected_8a7996dc-362b-43bc-80d6-54e9c8fb4bef
+	fromColumn: fact_housing_starts.house_type_code
+	toColumn: dim_house_type.house_type_code
+
+relationship AutoDetected_31ba727e-73dd-4569-8172-8c57f366b09f
+	fromColumn: fact_bankruptcies.legal_form_code
+	toColumn: dim_legal_form.legal_form_code
+
+relationship 7b78a83f-3a5a-fc31-a572-616b316cc1e4
+	fromColumn: fact_construction_quarterly.quarter_date
+	toColumn: dim_date.date
+

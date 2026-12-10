@@ -1,0 +1,124 @@
+table fact_construction_monthly
+	lineageTag: e7db9560-0b5c-458a-8591-cb4881555cd8
+
+	column month_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: be666de4-5bc6-4102-be12-d6783a860048
+		summarizeBy: none
+		sourceColumn: month_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column bankruptcies_construction
+		dataType: int64
+		formatString: 0
+		lineageTag: 06b1ba57-21f3-4664-a71e-ff94b2b67154
+		summarizeBy: sum
+		sourceColumn: bankruptcies_construction
+
+		annotation SummarizationSetBy = Automatic
+
+	column affected_employees
+		dataType: int64
+		formatString: 0
+		lineageTag: f07b8dff-9cca-487b-9e75-8fd37f102a0f
+		summarizeBy: sum
+		sourceColumn: affected_employees
+
+		annotation SummarizationSetBy = Automatic
+
+	column bankruptcies_all
+		dataType: int64
+		formatString: 0
+		lineageTag: 7fcf828a-d576-4c5c-9920-bc304ac4ae87
+		summarizeBy: sum
+		sourceColumn: bankruptcies_all
+
+		annotation SummarizationSetBy = Automatic
+
+	column rolling_12m_bankruptcies
+		dataType: int64
+		formatString: 0
+		lineageTag: b048127f-fe11-416d-8249-3a03de61a133
+		summarizeBy: sum
+		sourceColumn: rolling_12m_bankruptcies
+
+		annotation SummarizationSetBy = Automatic
+
+	column rolling_12m_bankruptcies_all_industries
+		dataType: int64
+		formatString: 0
+		lineageTag: 725a6a21-91fb-40fb-b5e8-96aca442288b
+		summarizeBy: sum
+		sourceColumn: rolling_12m_bankruptcies_all_industries
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_policy_rate
+		dataType: double
+		lineageTag: c6384e4b-877f-4d0d-a46e-1aa12e6af2db
+		summarizeBy: sum
+		sourceColumn: avg_policy_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column end_policy_rate
+		dataType: double
+		lineageTag: b790688a-9c30-4279-8819-9d86d4b640de
+		summarizeBy: sum
+		sourceColumn: end_policy_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cost_index_total
+		dataType: double
+		lineageTag: f396a3a5-c86b-4799-9afc-6ac0339618c8
+		summarizeBy: sum
+		sourceColumn: cost_index_total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cost_index_yoy_pct
+		dataType: double
+		lineageTag: 7fa13d33-4daf-44a9-9f68-8a15804e065d
+		summarizeBy: sum
+		sourceColumn: cost_index_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column confidence_construction
+		dataType: double
+		lineageTag: 695b47ad-3111-4763-8f84-15baac112973
+		summarizeBy: sum
+		sourceColumn: confidence_construction
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_construction_monthly = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    fact_construction_monthly_Sheet = Källa{[Item="fact_construction_monthly",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(fact_construction_monthly_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"month_date", type date}, {"bankruptcies_construction", Int64.Type}, {"affected_employees", Int64.Type}, {"bankruptcies_all", Int64.Type}, {"rolling_12m_bankruptcies", Int64.Type}, {"rolling_12m_bankruptcies_all_industries", Int64.Type}, {"avg_policy_rate", type number}, {"end_policy_rate", type number}, {"cost_index_total", type number}, {"cost_index_yoy_pct", type number}, {"confidence_construction", type number}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigering
+

@@ -1,0 +1,112 @@
+table fact_construction_quarterly
+	lineageTag: 14d3b836-0a7a-4e7a-8697-c28e83b48988
+
+	column quarter_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 187b5a5c-f05d-47fb-a217-29954946fad1
+		summarizeBy: none
+		sourceColumn: quarter_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column quarter_label
+		dataType: string
+		lineageTag: 130cbbf8-e7c5-4d65-a186-9755096ec02e
+		summarizeBy: none
+		sourceColumn: quarter_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column months_in_data
+		dataType: int64
+		formatString: 0
+		lineageTag: d81ed3fa-848f-4a50-b79d-fad938cda30e
+		summarizeBy: sum
+		sourceColumn: months_in_data
+
+		annotation SummarizationSetBy = Automatic
+
+	column bankruptcies
+		dataType: int64
+		formatString: 0
+		lineageTag: 9209b7ee-c486-4f84-8c61-01360dffd950
+		summarizeBy: sum
+		sourceColumn: bankruptcies
+
+		annotation SummarizationSetBy = Automatic
+
+	column rolling_4q_bankruptcies
+		dataType: int64
+		formatString: 0
+		lineageTag: b5cf16b4-f9c8-4094-8297-92f64573ed6f
+		summarizeBy: sum
+		sourceColumn: rolling_4q_bankruptcies
+
+		annotation SummarizationSetBy = Automatic
+
+	column housing_starts
+		dataType: int64
+		formatString: 0
+		lineageTag: b783e33b-299d-453f-acd7-6b24e78c584c
+		summarizeBy: sum
+		sourceColumn: housing_starts
+
+		annotation SummarizationSetBy = Automatic
+
+	column rolling_4q_housing_starts
+		dataType: int64
+		formatString: 0
+		lineageTag: 56e31b82-c3f5-432d-be2f-551d52efd504
+		summarizeBy: sum
+		sourceColumn: rolling_4q_housing_starts
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_policy_rate
+		dataType: double
+		lineageTag: 4b0202fd-9601-4aaa-a632-4930412b545a
+		summarizeBy: sum
+		sourceColumn: avg_policy_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cost_index_yoy_pct
+		dataType: double
+		lineageTag: f79738a3-bdd5-478e-855b-9da5991f62b8
+		summarizeBy: sum
+		sourceColumn: cost_index_yoy_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column confidence_construction
+		dataType: double
+		lineageTag: 40db4955-bc6a-4bef-ae0e-5af7d872801a
+		summarizeBy: sum
+		sourceColumn: confidence_construction
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_construction_quarterly = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    fact_construction_quarterly_Sheet = Källa{[Item="fact_construction_quarterly",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(fact_construction_quarterly_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"quarter_date", type date}, {"quarter_label", type text}, {"months_in_data", Int64.Type}, {"bankruptcies", Int64.Type}, {"rolling_4q_bankruptcies", Int64.Type}, {"housing_starts", Int64.Type}, {"rolling_4q_housing_starts", Int64.Type}, {"avg_policy_rate", type number}, {"cost_index_yoy_pct", type number}, {"confidence_construction", type number}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigering
+

@@ -1,0 +1,64 @@
+table fact_housing_starts
+	lineageTag: f062cc25-e786-411f-8377-50b178653e7e
+
+	column quarter_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6be17ab1-fc8b-4bd8-a643-94fe6023d2bb
+		summarizeBy: none
+		sourceColumn: quarter_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column region_code
+		dataType: int64
+		formatString: 0
+		lineageTag: b91bf059-cfc1-4d35-abd2-a066c5a8123a
+		summarizeBy: none
+		sourceColumn: region_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column house_type_code
+		dataType: string
+		lineageTag: 0329db34-0ad7-40b8-b093-3d206bd6ccb2
+		summarizeBy: none
+		sourceColumn: house_type_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column housing_starts
+		dataType: int64
+		formatString: 0
+		lineageTag: 340b9434-8035-4b1a-9068-de6154034ae4
+		summarizeBy: sum
+		sourceColumn: housing_starts
+
+		annotation SummarizationSetBy = Automatic
+
+	column housing_completions
+		dataType: int64
+		formatString: 0
+		lineageTag: 692d1a30-ba7f-42d6-b084-7a7790805f27
+		summarizeBy: sum
+		sourceColumn: housing_completions
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_housing_starts = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    fact_housing_starts_Sheet = Källa{[Item="fact_housing_starts",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(fact_housing_starts_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"quarter_date", type date}, {"region_code", Int64.Type}, {"house_type_code", type text}, {"housing_starts", Int64.Type}, {"housing_completions", Int64.Type}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigering
+

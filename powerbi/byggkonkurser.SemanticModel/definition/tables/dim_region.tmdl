@@ -1,0 +1,58 @@
+table dim_region
+	lineageTag: b65b7daa-17af-423f-8246-e72f9948a437
+
+	column region_code
+		dataType: int64
+		formatString: 0
+		lineageTag: cafa10b0-9149-497a-b3d7-38758ad5ea33
+		summarizeBy: none
+		sourceColumn: region_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_name
+		dataType: string
+		lineageTag: 3e6a9138-eef3-4598-990f-3c51c2244d83
+		summarizeBy: none
+		sourceColumn: region_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column region_level
+		dataType: string
+		lineageTag: dc5db91c-426b-4972-9fb3-200fd8d27088
+		summarizeBy: none
+		sourceColumn: region_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column county_code
+		dataType: int64
+		formatString: 0
+		lineageTag: 40ffdc7d-5199-4280-99da-5371fda39017
+		summarizeBy: sum
+		sourceColumn: county_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column county_name
+		dataType: string
+		lineageTag: 46660adc-07e2-45bc-ad8c-49f03e4ca4e8
+		summarizeBy: none
+		sourceColumn: county_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_region = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    dim_region_Sheet = Källa{[Item="dim_region",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(dim_region_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"region_code", Int64.Type}, {"region_name", type text}, {"region_level", type text}, {"county_code", Int64.Type}, {"county_name", type text}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+

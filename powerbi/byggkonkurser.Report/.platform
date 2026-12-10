@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "byggkonkurser"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "da11fbd7-ee9c-451a-b2a8-59bb1f33929a"
+  }
+}

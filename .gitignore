@@ -1,0 +1,14 @@
+# Generated files - rebuild with the scripts in src/
+byggkonkurser.db
+output/
+__pycache__/
+.venv/
+
+# Power BI export (rebuild with src/export_powerbi.py)
+powerbi/data/
+powerbi/byggkonkurser_powerbi.xlsx
+
+# Power BI - lokala filer som Power BI skapar själv
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+powerbi/byggkonkurser.pbix

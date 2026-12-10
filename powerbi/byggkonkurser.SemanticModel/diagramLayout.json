@@ -1,0 +1,177 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 1352,
+        "y": 75
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 50,
+            "y": -50
+          },
+          "nodeIndex": "analysis_counties",
+          "nodeLineageTag": "1f5d6c14-6d18-4de8-aa23-cacce67799bc",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 900.05856829600953,
+            "y": 320.501682942102
+          },
+          "nodeIndex": "analysis_lead_lag",
+          "nodeLineageTag": "8752ecd1-2c71-4135-a76d-4d067e917456",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1184.0585682960095,
+            "y": 296.501682942102
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "1f116954-f186-4933-aa2a-e7c977cef9c6",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1468.0585682960095,
+            "y": 368.501682942102
+          },
+          "nodeIndex": "dim_house_type",
+          "nodeLineageTag": "ae0fd6ca-bd02-43b8-8be9-341f7fc5bf64",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1752.0585682960095,
+            "y": 368.501682942102
+          },
+          "nodeIndex": "dim_legal_form",
+          "nodeLineageTag": "7ec3a39d-e905-4aa8-b794-f15f9f01fac6",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 351.57053149917306,
+            "y": 110.85515791549983
+          },
+          "nodeIndex": "dim_region",
+          "nodeLineageTag": "b65b7daa-17af-423f-8246-e72f9948a437",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 666.05856829600941,
+            "y": 615.00336588420407
+          },
+          "nodeIndex": "dim_size_class",
+          "nodeLineageTag": "1577e3e7-25bb-410e-b2e4-ac84bbded246",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 379.0500622489144,
+            "y": 362.58071025389734
+          },
+          "nodeIndex": "fact_bankruptcies",
+          "nodeLineageTag": "fb36623a-beea-4c37-a2e1-bd8e0c791b4c",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 647.30431839684877,
+            "y": 9.3967227005520044
+          },
+          "nodeIndex": "fact_construction_monthly",
+          "nodeLineageTag": "e7db9560-0b5c-458a-8591-cb4881555cd8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2036.0585682960095,
+            "y": 282.501682942102
+          },
+          "nodeIndex": "fact_construction_quarterly",
+          "nodeLineageTag": "14d3b836-0a7a-4e7a-8697-c28e83b48988",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 92.440095383027824,
+            "y": 447.80696237233258
+          },
+          "nodeIndex": "fact_housing_starts",
+          "nodeLineageTag": "f062cc25-e786-411f-8377-50b178653e7e",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2270.0585682960095,
+            "y": 380.50168294210204
+          },
+          "nodeIndex": "_Mått",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Alla tabeller",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Alla tabeller",
+  "defaultDiagram": "Alla tabeller"
+}

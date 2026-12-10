@@ -1,0 +1,909 @@
+month_date,indicator_code,indicator_name,confidence_index
+2008-01-01,B41000,Byggande av hus (SNI 41),111.1
+2008-01-01,B42000,Anläggningsarbeten (SNI 42),108.2
+2008-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),115.2
+2008-01-01,BBYG,Byggverksamhet (SNI 41-43),114.8
+2008-02-01,B41000,Byggande av hus (SNI 41),112.3
+2008-02-01,B42000,Anläggningsarbeten (SNI 42),107.7
+2008-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),113.7
+2008-02-01,BBYG,Byggverksamhet (SNI 41-43),113.4
+2008-03-01,B41000,Byggande av hus (SNI 41),112.7
+2008-03-01,B42000,Anläggningsarbeten (SNI 42),106.4
+2008-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),112.4
+2008-03-01,BBYG,Byggverksamhet (SNI 41-43),112.2
+2008-04-01,B41000,Byggande av hus (SNI 41),109.8
+2008-04-01,B42000,Anläggningsarbeten (SNI 42),104.5
+2008-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.9
+2008-04-01,BBYG,Byggverksamhet (SNI 41-43),110.3
+2008-05-01,B41000,Byggande av hus (SNI 41),106.9
+2008-05-01,B42000,Anläggningsarbeten (SNI 42),104.4
+2008-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.9
+2008-05-01,BBYG,Byggverksamhet (SNI 41-43),107.9
+2008-06-01,B41000,Byggande av hus (SNI 41),106.1
+2008-06-01,B42000,Anläggningsarbeten (SNI 42),105.9
+2008-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.6
+2008-06-01,BBYG,Byggverksamhet (SNI 41-43),108.2
+2008-07-01,B41000,Byggande av hus (SNI 41),110.8
+2008-07-01,B42000,Anläggningsarbeten (SNI 42),117.7
+2008-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.7
+2008-07-01,BBYG,Byggverksamhet (SNI 41-43),112.9
+2008-08-01,B41000,Byggande av hus (SNI 41),102.9
+2008-08-01,B42000,Anläggningsarbeten (SNI 42),112.7
+2008-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),109.2
+2008-08-01,BBYG,Byggverksamhet (SNI 41-43),108.6
+2008-09-01,B41000,Byggande av hus (SNI 41),107.2
+2008-09-01,B42000,Anläggningsarbeten (SNI 42),109.5
+2008-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),109
+2008-09-01,BBYG,Byggverksamhet (SNI 41-43),108.5
+2008-10-01,B41000,Byggande av hus (SNI 41),96.6
+2008-10-01,B42000,Anläggningsarbeten (SNI 42),119
+2008-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),107.8
+2008-10-01,BBYG,Byggverksamhet (SNI 41-43),106.8
+2008-11-01,B41000,Byggande av hus (SNI 41),82.4
+2008-11-01,B42000,Anläggningsarbeten (SNI 42),116.4
+2008-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.2
+2008-11-01,BBYG,Byggverksamhet (SNI 41-43),99.8
+2008-12-01,B41000,Byggande av hus (SNI 41),84.4
+2008-12-01,B42000,Anläggningsarbeten (SNI 42),113.4
+2008-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99.6
+2008-12-01,BBYG,Byggverksamhet (SNI 41-43),97.6
+2009-01-01,B41000,Byggande av hus (SNI 41),85.4
+2009-01-01,B42000,Anläggningsarbeten (SNI 42),99.1
+2009-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97
+2009-01-01,BBYG,Byggverksamhet (SNI 41-43),94.9
+2009-02-01,B41000,Byggande av hus (SNI 41),83
+2009-02-01,B42000,Anläggningsarbeten (SNI 42),98.8
+2009-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93.7
+2009-02-01,BBYG,Byggverksamhet (SNI 41-43),91.8
+2009-03-01,B41000,Byggande av hus (SNI 41),78.9
+2009-03-01,B42000,Anläggningsarbeten (SNI 42),109
+2009-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92
+2009-03-01,BBYG,Byggverksamhet (SNI 41-43),90.3
+2009-04-01,B41000,Byggande av hus (SNI 41),77.5
+2009-04-01,B42000,Anläggningsarbeten (SNI 42),93.4
+2009-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.2
+2009-04-01,BBYG,Byggverksamhet (SNI 41-43),85.8
+2009-05-01,B41000,Byggande av hus (SNI 41),77.1
+2009-05-01,B42000,Anläggningsarbeten (SNI 42),100.2
+2009-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),86.6
+2009-05-01,BBYG,Byggverksamhet (SNI 41-43),85.2
+2009-06-01,B41000,Byggande av hus (SNI 41),81
+2009-06-01,B42000,Anläggningsarbeten (SNI 42),93.2
+2009-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.4
+2009-06-01,BBYG,Byggverksamhet (SNI 41-43),85.8
+2009-07-01,B41000,Byggande av hus (SNI 41),80.9
+2009-07-01,B42000,Anläggningsarbeten (SNI 42),85.1
+2009-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),84.8
+2009-07-01,BBYG,Byggverksamhet (SNI 41-43),83.8
+2009-08-01,B41000,Byggande av hus (SNI 41),83.7
+2009-08-01,B42000,Anläggningsarbeten (SNI 42),88.4
+2009-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),85.9
+2009-08-01,BBYG,Byggverksamhet (SNI 41-43),85
+2009-09-01,B41000,Byggande av hus (SNI 41),82.1
+2009-09-01,B42000,Anläggningsarbeten (SNI 42),88.4
+2009-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),86
+2009-09-01,BBYG,Byggverksamhet (SNI 41-43),84
+2009-10-01,B41000,Byggande av hus (SNI 41),84.5
+2009-10-01,B42000,Anläggningsarbeten (SNI 42),87.2
+2009-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.5
+2009-10-01,BBYG,Byggverksamhet (SNI 41-43),86.2
+2009-11-01,B41000,Byggande av hus (SNI 41),85.3
+2009-11-01,B42000,Anläggningsarbeten (SNI 42),88.9
+2009-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89
+2009-11-01,BBYG,Byggverksamhet (SNI 41-43),87.3
+2009-12-01,B41000,Byggande av hus (SNI 41),83.9
+2009-12-01,B42000,Anläggningsarbeten (SNI 42),96
+2009-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.1
+2009-12-01,BBYG,Byggverksamhet (SNI 41-43),87.4
+2010-01-01,B41000,Byggande av hus (SNI 41),86.5
+2010-01-01,B42000,Anläggningsarbeten (SNI 42),95.1
+2010-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.1
+2010-01-01,BBYG,Byggverksamhet (SNI 41-43),89.4
+2010-02-01,B41000,Byggande av hus (SNI 41),86.9
+2010-02-01,B42000,Anläggningsarbeten (SNI 42),103.5
+2010-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.7
+2010-02-01,BBYG,Byggverksamhet (SNI 41-43),90.7
+2010-03-01,B41000,Byggande av hus (SNI 41),90.6
+2010-03-01,B42000,Anläggningsarbeten (SNI 42),99.6
+2010-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.4
+2010-03-01,BBYG,Byggverksamhet (SNI 41-43),90
+2010-04-01,B41000,Byggande av hus (SNI 41),93.3
+2010-04-01,B42000,Anläggningsarbeten (SNI 42),105.1
+2010-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93.6
+2010-04-01,BBYG,Byggverksamhet (SNI 41-43),95
+2010-05-01,B41000,Byggande av hus (SNI 41),101.2
+2010-05-01,B42000,Anläggningsarbeten (SNI 42),92.1
+2010-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.9
+2010-05-01,BBYG,Byggverksamhet (SNI 41-43),101.2
+2010-06-01,B41000,Byggande av hus (SNI 41),100.3
+2010-06-01,B42000,Anläggningsarbeten (SNI 42),107.9
+2010-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99.8
+2010-06-01,BBYG,Byggverksamhet (SNI 41-43),101.1
+2010-07-01,B41000,Byggande av hus (SNI 41),99.9
+2010-07-01,B42000,Anläggningsarbeten (SNI 42),99
+2010-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.8
+2010-07-01,BBYG,Byggverksamhet (SNI 41-43),101.5
+2010-08-01,B41000,Byggande av hus (SNI 41),100.6
+2010-08-01,B42000,Anläggningsarbeten (SNI 42),102.3
+2010-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.4
+2010-08-01,BBYG,Byggverksamhet (SNI 41-43),102.9
+2010-09-01,B41000,Byggande av hus (SNI 41),105
+2010-09-01,B42000,Anläggningsarbeten (SNI 42),108.2
+2010-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106.3
+2010-09-01,BBYG,Byggverksamhet (SNI 41-43),106.9
+2010-10-01,B41000,Byggande av hus (SNI 41),104
+2010-10-01,B42000,Anläggningsarbeten (SNI 42),101.7
+2010-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106.8
+2010-10-01,BBYG,Byggverksamhet (SNI 41-43),105.9
+2010-11-01,B41000,Byggande av hus (SNI 41),106
+2010-11-01,B42000,Anläggningsarbeten (SNI 42),106.6
+2010-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.4
+2010-11-01,BBYG,Byggverksamhet (SNI 41-43),107.6
+2010-12-01,B41000,Byggande av hus (SNI 41),109.9
+2010-12-01,B42000,Anläggningsarbeten (SNI 42),101.9
+2010-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.2
+2010-12-01,BBYG,Byggverksamhet (SNI 41-43),108.9
+2011-01-01,B41000,Byggande av hus (SNI 41),107.4
+2011-01-01,B42000,Anläggningsarbeten (SNI 42),106
+2011-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106.1
+2011-01-01,BBYG,Byggverksamhet (SNI 41-43),107.7
+2011-02-01,B41000,Byggande av hus (SNI 41),107.6
+2011-02-01,B42000,Anläggningsarbeten (SNI 42),105.7
+2011-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111.6
+2011-02-01,BBYG,Byggverksamhet (SNI 41-43),111
+2011-03-01,B41000,Byggande av hus (SNI 41),106.7
+2011-03-01,B42000,Anläggningsarbeten (SNI 42),115.6
+2011-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.9
+2011-03-01,BBYG,Byggverksamhet (SNI 41-43),110
+2011-04-01,B41000,Byggande av hus (SNI 41),109.2
+2011-04-01,B42000,Anläggningsarbeten (SNI 42),105.3
+2011-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.7
+2011-04-01,BBYG,Byggverksamhet (SNI 41-43),110.5
+2011-05-01,B41000,Byggande av hus (SNI 41),106.3
+2011-05-01,B42000,Anläggningsarbeten (SNI 42),115.8
+2011-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111.1
+2011-05-01,BBYG,Byggverksamhet (SNI 41-43),110.5
+2011-06-01,B41000,Byggande av hus (SNI 41),104
+2011-06-01,B42000,Anläggningsarbeten (SNI 42),100.9
+2011-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.7
+2011-06-01,BBYG,Byggverksamhet (SNI 41-43),108.3
+2011-07-01,B41000,Byggande av hus (SNI 41),105
+2011-07-01,B42000,Anläggningsarbeten (SNI 42),108.3
+2011-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103
+2011-07-01,BBYG,Byggverksamhet (SNI 41-43),105.3
+2011-08-01,B41000,Byggande av hus (SNI 41),103.1
+2011-08-01,B42000,Anläggningsarbeten (SNI 42),113.2
+2011-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),96.8
+2011-08-01,BBYG,Byggverksamhet (SNI 41-43),101.9
+2011-09-01,B41000,Byggande av hus (SNI 41),102.6
+2011-09-01,B42000,Anläggningsarbeten (SNI 42),115.4
+2011-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.6
+2011-09-01,BBYG,Byggverksamhet (SNI 41-43),101.4
+2011-10-01,B41000,Byggande av hus (SNI 41),103.3
+2011-10-01,B42000,Anläggningsarbeten (SNI 42),105
+2011-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.8
+2011-10-01,BBYG,Byggverksamhet (SNI 41-43),103.1
+2011-11-01,B41000,Byggande av hus (SNI 41),102.6
+2011-11-01,B42000,Anläggningsarbeten (SNI 42),111.7
+2011-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),95.1
+2011-11-01,BBYG,Byggverksamhet (SNI 41-43),99.7
+2011-12-01,B41000,Byggande av hus (SNI 41),100.1
+2011-12-01,B42000,Anläggningsarbeten (SNI 42),103.3
+2011-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),98.5
+2011-12-01,BBYG,Byggverksamhet (SNI 41-43),99.1
+2012-01-01,B41000,Byggande av hus (SNI 41),101
+2012-01-01,B42000,Anläggningsarbeten (SNI 42),111.6
+2012-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97
+2012-01-01,BBYG,Byggverksamhet (SNI 41-43),100
+2012-02-01,B41000,Byggande av hus (SNI 41),94.3
+2012-02-01,B42000,Anläggningsarbeten (SNI 42),100.2
+2012-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.9
+2012-02-01,BBYG,Byggverksamhet (SNI 41-43),96.9
+2012-03-01,B41000,Byggande av hus (SNI 41),102.9
+2012-03-01,B42000,Anläggningsarbeten (SNI 42),102.2
+2012-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),98.6
+2012-03-01,BBYG,Byggverksamhet (SNI 41-43),99.8
+2012-04-01,B41000,Byggande av hus (SNI 41),102.4
+2012-04-01,B42000,Anläggningsarbeten (SNI 42),103.7
+2012-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.4
+2012-04-01,BBYG,Byggverksamhet (SNI 41-43),102.7
+2012-05-01,B41000,Byggande av hus (SNI 41),95.4
+2012-05-01,B42000,Anläggningsarbeten (SNI 42),93.8
+2012-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93.3
+2012-05-01,BBYG,Byggverksamhet (SNI 41-43),93
+2012-06-01,B41000,Byggande av hus (SNI 41),91.2
+2012-06-01,B42000,Anläggningsarbeten (SNI 42),97.9
+2012-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.6
+2012-06-01,BBYG,Byggverksamhet (SNI 41-43),92
+2012-07-01,B41000,Byggande av hus (SNI 41),89
+2012-07-01,B42000,Anläggningsarbeten (SNI 42),90.6
+2012-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93.4
+2012-07-01,BBYG,Byggverksamhet (SNI 41-43),91.7
+2012-08-01,B41000,Byggande av hus (SNI 41),91.9
+2012-08-01,B42000,Anläggningsarbeten (SNI 42),95.9
+2012-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.3
+2012-08-01,BBYG,Byggverksamhet (SNI 41-43),92.4
+2012-09-01,B41000,Byggande av hus (SNI 41),92
+2012-09-01,B42000,Anläggningsarbeten (SNI 42),92.6
+2012-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.8
+2012-09-01,BBYG,Byggverksamhet (SNI 41-43),89.8
+2012-10-01,B41000,Byggande av hus (SNI 41),87
+2012-10-01,B42000,Anläggningsarbeten (SNI 42),87.8
+2012-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.2
+2012-10-01,BBYG,Byggverksamhet (SNI 41-43),87.6
+2012-11-01,B41000,Byggande av hus (SNI 41),87.8
+2012-11-01,B42000,Anläggningsarbeten (SNI 42),81.6
+2012-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),83.7
+2012-11-01,BBYG,Byggverksamhet (SNI 41-43),83.8
+2012-12-01,B41000,Byggande av hus (SNI 41),85.6
+2012-12-01,B42000,Anläggningsarbeten (SNI 42),84.3
+2012-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),83.4
+2012-12-01,BBYG,Byggverksamhet (SNI 41-43),83.2
+2013-01-01,B41000,Byggande av hus (SNI 41),86.8
+2013-01-01,B42000,Anläggningsarbeten (SNI 42),80.8
+2013-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.7
+2013-01-01,BBYG,Byggverksamhet (SNI 41-43),88.4
+2013-02-01,B41000,Byggande av hus (SNI 41),86.5
+2013-02-01,B42000,Anläggningsarbeten (SNI 42),79.1
+2013-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.2
+2013-02-01,BBYG,Byggverksamhet (SNI 41-43),87.2
+2013-03-01,B41000,Byggande av hus (SNI 41),88.6
+2013-03-01,B42000,Anläggningsarbeten (SNI 42),80
+2013-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91
+2013-03-01,BBYG,Byggverksamhet (SNI 41-43),87.8
+2013-04-01,B41000,Byggande av hus (SNI 41),88.4
+2013-04-01,B42000,Anläggningsarbeten (SNI 42),80.5
+2013-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.2
+2013-04-01,BBYG,Byggverksamhet (SNI 41-43),86.8
+2013-05-01,B41000,Byggande av hus (SNI 41),91.3
+2013-05-01,B42000,Anläggningsarbeten (SNI 42),87.1
+2013-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.3
+2013-05-01,BBYG,Byggverksamhet (SNI 41-43),89.2
+2013-06-01,B41000,Byggande av hus (SNI 41),89.1
+2013-06-01,B42000,Anläggningsarbeten (SNI 42),87.2
+2013-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.1
+2013-06-01,BBYG,Byggverksamhet (SNI 41-43),89.2
+2013-07-01,B41000,Byggande av hus (SNI 41),89.8
+2013-07-01,B42000,Anläggningsarbeten (SNI 42),88.3
+2013-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.8
+2013-07-01,BBYG,Byggverksamhet (SNI 41-43),87.9
+2013-08-01,B41000,Byggande av hus (SNI 41),88.6
+2013-08-01,B42000,Anläggningsarbeten (SNI 42),84.7
+2013-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.1
+2013-08-01,BBYG,Byggverksamhet (SNI 41-43),87.4
+2013-09-01,B41000,Byggande av hus (SNI 41),88.2
+2013-09-01,B42000,Anläggningsarbeten (SNI 42),86.2
+2013-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.3
+2013-09-01,BBYG,Byggverksamhet (SNI 41-43),89.5
+2013-10-01,B41000,Byggande av hus (SNI 41),90.3
+2013-10-01,B42000,Anläggningsarbeten (SNI 42),87.6
+2013-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.1
+2013-10-01,BBYG,Byggverksamhet (SNI 41-43),88.2
+2013-11-01,B41000,Byggande av hus (SNI 41),90.8
+2013-11-01,B42000,Anläggningsarbeten (SNI 42),97.3
+2013-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.2
+2013-11-01,BBYG,Byggverksamhet (SNI 41-43),90.2
+2013-12-01,B41000,Byggande av hus (SNI 41),94.9
+2013-12-01,B42000,Anläggningsarbeten (SNI 42),93.9
+2013-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.6
+2013-12-01,BBYG,Byggverksamhet (SNI 41-43),93.4
+2014-01-01,B41000,Byggande av hus (SNI 41),94.4
+2014-01-01,B42000,Anläggningsarbeten (SNI 42),95.7
+2014-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.2
+2014-01-01,BBYG,Byggverksamhet (SNI 41-43),93
+2014-02-01,B41000,Byggande av hus (SNI 41),98.1
+2014-02-01,B42000,Anläggningsarbeten (SNI 42),99.7
+2014-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.1
+2014-02-01,BBYG,Byggverksamhet (SNI 41-43),93.3
+2014-03-01,B41000,Byggande av hus (SNI 41),95.5
+2014-03-01,B42000,Anläggningsarbeten (SNI 42),93.5
+2014-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),95.4
+2014-03-01,BBYG,Byggverksamhet (SNI 41-43),94.6
+2014-04-01,B41000,Byggande av hus (SNI 41),95.3
+2014-04-01,B42000,Anläggningsarbeten (SNI 42),95.3
+2014-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),95.7
+2014-04-01,BBYG,Byggverksamhet (SNI 41-43),95.4
+2014-05-01,B41000,Byggande av hus (SNI 41),100.5
+2014-05-01,B42000,Anläggningsarbeten (SNI 42),96.1
+2014-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93.7
+2014-05-01,BBYG,Byggverksamhet (SNI 41-43),95.9
+2014-06-01,B41000,Byggande av hus (SNI 41),106.8
+2014-06-01,B42000,Anläggningsarbeten (SNI 42),92.4
+2014-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),95.2
+2014-06-01,BBYG,Byggverksamhet (SNI 41-43),98.1
+2014-07-01,B41000,Byggande av hus (SNI 41),104.1
+2014-07-01,B42000,Anläggningsarbeten (SNI 42),93.1
+2014-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.3
+2014-07-01,BBYG,Byggverksamhet (SNI 41-43),99.2
+2014-08-01,B41000,Byggande av hus (SNI 41),102.5
+2014-08-01,B42000,Anläggningsarbeten (SNI 42),98.8
+2014-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),98.4
+2014-08-01,BBYG,Byggverksamhet (SNI 41-43),99.8
+2014-09-01,B41000,Byggande av hus (SNI 41),104.2
+2014-09-01,B42000,Anläggningsarbeten (SNI 42),92.7
+2014-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),96.3
+2014-09-01,BBYG,Byggverksamhet (SNI 41-43),98.4
+2014-10-01,B41000,Byggande av hus (SNI 41),103.8
+2014-10-01,B42000,Anläggningsarbeten (SNI 42),96.3
+2014-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),95.7
+2014-10-01,BBYG,Byggverksamhet (SNI 41-43),98.1
+2014-11-01,B41000,Byggande av hus (SNI 41),106.5
+2014-11-01,B42000,Anläggningsarbeten (SNI 42),87.1
+2014-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.7
+2014-11-01,BBYG,Byggverksamhet (SNI 41-43),99.4
+2014-12-01,B41000,Byggande av hus (SNI 41),108.8
+2014-12-01,B42000,Anläggningsarbeten (SNI 42),85.6
+2014-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),95.4
+2014-12-01,BBYG,Byggverksamhet (SNI 41-43),99.6
+2015-01-01,B41000,Byggande av hus (SNI 41),108.1
+2015-01-01,B42000,Anläggningsarbeten (SNI 42),93
+2015-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94.1
+2015-01-01,BBYG,Byggverksamhet (SNI 41-43),98.7
+2015-02-01,B41000,Byggande av hus (SNI 41),105.9
+2015-02-01,B42000,Anläggningsarbeten (SNI 42),100.4
+2015-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.2
+2015-02-01,BBYG,Byggverksamhet (SNI 41-43),96.8
+2015-03-01,B41000,Byggande av hus (SNI 41),103.5
+2015-03-01,B42000,Anläggningsarbeten (SNI 42),97.9
+2015-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92
+2015-03-01,BBYG,Byggverksamhet (SNI 41-43),95.1
+2015-04-01,B41000,Byggande av hus (SNI 41),109.2
+2015-04-01,B42000,Anläggningsarbeten (SNI 42),102.2
+2015-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93.8
+2015-04-01,BBYG,Byggverksamhet (SNI 41-43),99.2
+2015-05-01,B41000,Byggande av hus (SNI 41),102.4
+2015-05-01,B42000,Anläggningsarbeten (SNI 42),96.7
+2015-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99.4
+2015-05-01,BBYG,Byggverksamhet (SNI 41-43),100.2
+2015-06-01,B41000,Byggande av hus (SNI 41),101.2
+2015-06-01,B42000,Anläggningsarbeten (SNI 42),98.6
+2015-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101
+2015-06-01,BBYG,Byggverksamhet (SNI 41-43),100.6
+2015-07-01,B41000,Byggande av hus (SNI 41),104.6
+2015-07-01,B42000,Anläggningsarbeten (SNI 42),98.3
+2015-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.2
+2015-07-01,BBYG,Byggverksamhet (SNI 41-43),103.5
+2015-08-01,B41000,Byggande av hus (SNI 41),106.5
+2015-08-01,B42000,Anläggningsarbeten (SNI 42),99.5
+2015-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.5
+2015-08-01,BBYG,Byggverksamhet (SNI 41-43),102.9
+2015-09-01,B41000,Byggande av hus (SNI 41),107.2
+2015-09-01,B42000,Anläggningsarbeten (SNI 42),107.9
+2015-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.5
+2015-09-01,BBYG,Byggverksamhet (SNI 41-43),104.9
+2015-10-01,B41000,Byggande av hus (SNI 41),110.2
+2015-10-01,B42000,Anläggningsarbeten (SNI 42),102.6
+2015-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.7
+2015-10-01,BBYG,Byggverksamhet (SNI 41-43),110.4
+2015-11-01,B41000,Byggande av hus (SNI 41),111
+2015-11-01,B42000,Anläggningsarbeten (SNI 42),105.5
+2015-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),109.7
+2015-11-01,BBYG,Byggverksamhet (SNI 41-43),110.2
+2015-12-01,B41000,Byggande av hus (SNI 41),110.3
+2015-12-01,B42000,Anläggningsarbeten (SNI 42),111.2
+2015-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.9
+2015-12-01,BBYG,Byggverksamhet (SNI 41-43),107.7
+2016-01-01,B41000,Byggande av hus (SNI 41),109
+2016-01-01,B42000,Anläggningsarbeten (SNI 42),105.4
+2016-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),104
+2016-01-01,BBYG,Byggverksamhet (SNI 41-43),106.1
+2016-02-01,B41000,Byggande av hus (SNI 41),107.5
+2016-02-01,B42000,Anläggningsarbeten (SNI 42),106.4
+2016-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),107.7
+2016-02-01,BBYG,Byggverksamhet (SNI 41-43),107.7
+2016-03-01,B41000,Byggande av hus (SNI 41),108.7
+2016-03-01,B42000,Anläggningsarbeten (SNI 42),102.5
+2016-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.6
+2016-03-01,BBYG,Byggverksamhet (SNI 41-43),108.6
+2016-04-01,B41000,Byggande av hus (SNI 41),107.8
+2016-04-01,B42000,Anläggningsarbeten (SNI 42),109.6
+2016-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111.9
+2016-04-01,BBYG,Byggverksamhet (SNI 41-43),110.7
+2016-05-01,B41000,Byggande av hus (SNI 41),111.1
+2016-05-01,B42000,Anläggningsarbeten (SNI 42),105.4
+2016-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),105.8
+2016-05-01,BBYG,Byggverksamhet (SNI 41-43),108.4
+2016-06-01,B41000,Byggande av hus (SNI 41),112.7
+2016-06-01,B42000,Anläggningsarbeten (SNI 42),104.5
+2016-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),104.4
+2016-06-01,BBYG,Byggverksamhet (SNI 41-43),108.1
+2016-07-01,B41000,Byggande av hus (SNI 41),109.6
+2016-07-01,B42000,Anläggningsarbeten (SNI 42),106.9
+2016-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.5
+2016-07-01,BBYG,Byggverksamhet (SNI 41-43),109.3
+2016-08-01,B41000,Byggande av hus (SNI 41),108.9
+2016-08-01,B42000,Anläggningsarbeten (SNI 42),104.2
+2016-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.1
+2016-08-01,BBYG,Byggverksamhet (SNI 41-43),108.9
+2016-09-01,B41000,Byggande av hus (SNI 41),110
+2016-09-01,B42000,Anläggningsarbeten (SNI 42),100.9
+2016-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111.1
+2016-09-01,BBYG,Byggverksamhet (SNI 41-43),111.1
+2016-10-01,B41000,Byggande av hus (SNI 41),110.6
+2016-10-01,B42000,Anläggningsarbeten (SNI 42),104.5
+2016-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.8
+2016-10-01,BBYG,Byggverksamhet (SNI 41-43),109.7
+2016-11-01,B41000,Byggande av hus (SNI 41),113.2
+2016-11-01,B42000,Anläggningsarbeten (SNI 42),103.2
+2016-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111.6
+2016-11-01,BBYG,Byggverksamhet (SNI 41-43),111.6
+2016-12-01,B41000,Byggande av hus (SNI 41),108.7
+2016-12-01,B42000,Anläggningsarbeten (SNI 42),104.9
+2016-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),113.3
+2016-12-01,BBYG,Byggverksamhet (SNI 41-43),112.3
+2017-01-01,B41000,Byggande av hus (SNI 41),110.3
+2017-01-01,B42000,Anläggningsarbeten (SNI 42),100.7
+2017-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.3
+2017-01-01,BBYG,Byggverksamhet (SNI 41-43),112.6
+2017-02-01,B41000,Byggande av hus (SNI 41),116.5
+2017-02-01,B42000,Anläggningsarbeten (SNI 42),102.9
+2017-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),112.8
+2017-02-01,BBYG,Byggverksamhet (SNI 41-43),113.9
+2017-03-01,B41000,Byggande av hus (SNI 41),114.5
+2017-03-01,B42000,Anläggningsarbeten (SNI 42),118
+2017-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.8
+2017-03-01,BBYG,Byggverksamhet (SNI 41-43),115.9
+2017-04-01,B41000,Byggande av hus (SNI 41),114.2
+2017-04-01,B42000,Anläggningsarbeten (SNI 42),98.5
+2017-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.4
+2017-04-01,BBYG,Byggverksamhet (SNI 41-43),114.1
+2017-05-01,B41000,Byggande av hus (SNI 41),118.8
+2017-05-01,B42000,Anläggningsarbeten (SNI 42),104.1
+2017-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),116.7
+2017-05-01,BBYG,Byggverksamhet (SNI 41-43),117.9
+2017-06-01,B41000,Byggande av hus (SNI 41),115.6
+2017-06-01,B42000,Anläggningsarbeten (SNI 42),102.9
+2017-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.5
+2017-06-01,BBYG,Byggverksamhet (SNI 41-43),114.8
+2017-07-01,B41000,Byggande av hus (SNI 41),111.3
+2017-07-01,B42000,Anläggningsarbeten (SNI 42),103.8
+2017-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.5
+2017-07-01,BBYG,Byggverksamhet (SNI 41-43),113.3
+2017-08-01,B41000,Byggande av hus (SNI 41),118.8
+2017-08-01,B42000,Anläggningsarbeten (SNI 42),101.7
+2017-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),115.3
+2017-08-01,BBYG,Byggverksamhet (SNI 41-43),115.8
+2017-09-01,B41000,Byggande av hus (SNI 41),115.4
+2017-09-01,B42000,Anläggningsarbeten (SNI 42),103.7
+2017-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),118
+2017-09-01,BBYG,Byggverksamhet (SNI 41-43),117.1
+2017-10-01,B41000,Byggande av hus (SNI 41),117.2
+2017-10-01,B42000,Anläggningsarbeten (SNI 42),105.7
+2017-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),117.7
+2017-10-01,BBYG,Byggverksamhet (SNI 41-43),117.6
+2017-11-01,B41000,Byggande av hus (SNI 41),115.2
+2017-11-01,B42000,Anläggningsarbeten (SNI 42),104.4
+2017-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),115.8
+2017-11-01,BBYG,Byggverksamhet (SNI 41-43),115.4
+2017-12-01,B41000,Byggande av hus (SNI 41),114.9
+2017-12-01,B42000,Anläggningsarbeten (SNI 42),100.4
+2017-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),115.1
+2017-12-01,BBYG,Byggverksamhet (SNI 41-43),115.3
+2018-01-01,B41000,Byggande av hus (SNI 41),111.2
+2018-01-01,B42000,Anläggningsarbeten (SNI 42),111.9
+2018-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),116.3
+2018-01-01,BBYG,Byggverksamhet (SNI 41-43),115.7
+2018-02-01,B41000,Byggande av hus (SNI 41),107.9
+2018-02-01,B42000,Anläggningsarbeten (SNI 42),102.2
+2018-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),116.9
+2018-02-01,BBYG,Byggverksamhet (SNI 41-43),113.5
+2018-03-01,B41000,Byggande av hus (SNI 41),112.4
+2018-03-01,B42000,Anläggningsarbeten (SNI 42),102.1
+2018-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.3
+2018-03-01,BBYG,Byggverksamhet (SNI 41-43),113.8
+2018-04-01,B41000,Byggande av hus (SNI 41),114.5
+2018-04-01,B42000,Anläggningsarbeten (SNI 42),106
+2018-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),116.8
+2018-04-01,BBYG,Byggverksamhet (SNI 41-43),116.3
+2018-05-01,B41000,Byggande av hus (SNI 41),106.7
+2018-05-01,B42000,Anläggningsarbeten (SNI 42),108.7
+2018-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),116.8
+2018-05-01,BBYG,Byggverksamhet (SNI 41-43),114.3
+2018-06-01,B41000,Byggande av hus (SNI 41),105.5
+2018-06-01,B42000,Anläggningsarbeten (SNI 42),108.9
+2018-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),114.7
+2018-06-01,BBYG,Byggverksamhet (SNI 41-43),111.8
+2018-07-01,B41000,Byggande av hus (SNI 41),105.9
+2018-07-01,B42000,Anläggningsarbeten (SNI 42),102.8
+2018-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),113.9
+2018-07-01,BBYG,Byggverksamhet (SNI 41-43),110.5
+2018-08-01,B41000,Byggande av hus (SNI 41),105.8
+2018-08-01,B42000,Anläggningsarbeten (SNI 42),105.7
+2018-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),112.4
+2018-08-01,BBYG,Byggverksamhet (SNI 41-43),110.6
+2018-09-01,B41000,Byggande av hus (SNI 41),106
+2018-09-01,B42000,Anläggningsarbeten (SNI 42),99.9
+2018-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.6
+2018-09-01,BBYG,Byggverksamhet (SNI 41-43),107.9
+2018-10-01,B41000,Byggande av hus (SNI 41),101.8
+2018-10-01,B42000,Anläggningsarbeten (SNI 42),98.4
+2018-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.8
+2018-10-01,BBYG,Byggverksamhet (SNI 41-43),107.1
+2018-11-01,B41000,Byggande av hus (SNI 41),98
+2018-11-01,B42000,Anläggningsarbeten (SNI 42),102
+2018-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),107.5
+2018-11-01,BBYG,Byggverksamhet (SNI 41-43),103.8
+2018-12-01,B41000,Byggande av hus (SNI 41),98.8
+2018-12-01,B42000,Anläggningsarbeten (SNI 42),100.9
+2018-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111.1
+2018-12-01,BBYG,Byggverksamhet (SNI 41-43),107.5
+2019-01-01,B41000,Byggande av hus (SNI 41),101
+2019-01-01,B42000,Anläggningsarbeten (SNI 42),101.7
+2019-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106.9
+2019-01-01,BBYG,Byggverksamhet (SNI 41-43),104.6
+2019-02-01,B41000,Byggande av hus (SNI 41),100.6
+2019-02-01,B42000,Anläggningsarbeten (SNI 42),101.7
+2019-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),112.7
+2019-02-01,BBYG,Byggverksamhet (SNI 41-43),108.4
+2019-03-01,B41000,Byggande av hus (SNI 41),100.4
+2019-03-01,B42000,Anläggningsarbeten (SNI 42),103
+2019-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),107.5
+2019-03-01,BBYG,Byggverksamhet (SNI 41-43),105.1
+2019-04-01,B41000,Byggande av hus (SNI 41),101.4
+2019-04-01,B42000,Anläggningsarbeten (SNI 42),100.4
+2019-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106
+2019-04-01,BBYG,Byggverksamhet (SNI 41-43),104.6
+2019-05-01,B41000,Byggande av hus (SNI 41),102
+2019-05-01,B42000,Anläggningsarbeten (SNI 42),100.4
+2019-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106
+2019-05-01,BBYG,Byggverksamhet (SNI 41-43),104.3
+2019-06-01,B41000,Byggande av hus (SNI 41),99.5
+2019-06-01,B42000,Anläggningsarbeten (SNI 42),99.8
+2019-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),111
+2019-06-01,BBYG,Byggverksamhet (SNI 41-43),106.7
+2019-07-01,B41000,Byggande av hus (SNI 41),100.6
+2019-07-01,B42000,Anläggningsarbeten (SNI 42),101.2
+2019-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.5
+2019-07-01,BBYG,Byggverksamhet (SNI 41-43),102.1
+2019-08-01,B41000,Byggande av hus (SNI 41),98.6
+2019-08-01,B42000,Anläggningsarbeten (SNI 42),100.9
+2019-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.3
+2019-08-01,BBYG,Byggverksamhet (SNI 41-43),105.1
+2019-09-01,B41000,Byggande av hus (SNI 41),99.8
+2019-09-01,B42000,Anläggningsarbeten (SNI 42),104.2
+2019-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),105.5
+2019-09-01,BBYG,Byggverksamhet (SNI 41-43),104
+2019-10-01,B41000,Byggande av hus (SNI 41),99.8
+2019-10-01,B42000,Anläggningsarbeten (SNI 42),107.2
+2019-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),112.1
+2019-10-01,BBYG,Byggverksamhet (SNI 41-43),108
+2019-11-01,B41000,Byggande av hus (SNI 41),101.4
+2019-11-01,B42000,Anläggningsarbeten (SNI 42),101.9
+2019-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106
+2019-11-01,BBYG,Byggverksamhet (SNI 41-43),104.1
+2019-12-01,B41000,Byggande av hus (SNI 41),101.7
+2019-12-01,B42000,Anläggningsarbeten (SNI 42),96.4
+2019-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),100.4
+2019-12-01,BBYG,Byggverksamhet (SNI 41-43),101.2
+2020-01-01,B41000,Byggande av hus (SNI 41),101.1
+2020-01-01,B42000,Anläggningsarbeten (SNI 42),96.7
+2020-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),109.5
+2020-01-01,BBYG,Byggverksamhet (SNI 41-43),105.8
+2020-02-01,B41000,Byggande av hus (SNI 41),99.8
+2020-02-01,B42000,Anläggningsarbeten (SNI 42),103.4
+2020-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.2
+2020-02-01,BBYG,Byggverksamhet (SNI 41-43),101.5
+2020-03-01,B41000,Byggande av hus (SNI 41),98.2
+2020-03-01,B42000,Anläggningsarbeten (SNI 42),95.8
+2020-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102
+2020-03-01,BBYG,Byggverksamhet (SNI 41-43),101.2
+2020-04-01,B41000,Byggande av hus (SNI 41),90.5
+2020-04-01,B42000,Anläggningsarbeten (SNI 42),91.6
+2020-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94
+2020-04-01,BBYG,Byggverksamhet (SNI 41-43),92.1
+2020-05-01,B41000,Byggande av hus (SNI 41),86
+2020-05-01,B42000,Anläggningsarbeten (SNI 42),87.4
+2020-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),85.2
+2020-05-01,BBYG,Byggverksamhet (SNI 41-43),85
+2020-06-01,B41000,Byggande av hus (SNI 41),83.9
+2020-06-01,B42000,Anläggningsarbeten (SNI 42),93.8
+2020-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.3
+2020-06-01,BBYG,Byggverksamhet (SNI 41-43),86.8
+2020-07-01,B41000,Byggande av hus (SNI 41),89.2
+2020-07-01,B42000,Anläggningsarbeten (SNI 42),90.3
+2020-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.2
+2020-07-01,BBYG,Byggverksamhet (SNI 41-43),89.6
+2020-08-01,B41000,Byggande av hus (SNI 41),90.4
+2020-08-01,B42000,Anläggningsarbeten (SNI 42),90.7
+2020-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.7
+2020-08-01,BBYG,Byggverksamhet (SNI 41-43),89.8
+2020-09-01,B41000,Byggande av hus (SNI 41),84
+2020-09-01,B42000,Anläggningsarbeten (SNI 42),93.9
+2020-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.8
+2020-09-01,BBYG,Byggverksamhet (SNI 41-43),89.2
+2020-10-01,B41000,Byggande av hus (SNI 41),88.2
+2020-10-01,B42000,Anläggningsarbeten (SNI 42),98.6
+2020-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.7
+2020-10-01,BBYG,Byggverksamhet (SNI 41-43),87.7
+2020-11-01,B41000,Byggande av hus (SNI 41),91.9
+2020-11-01,B42000,Anläggningsarbeten (SNI 42),94.9
+2020-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94.3
+2020-11-01,BBYG,Byggverksamhet (SNI 41-43),92.8
+2020-12-01,B41000,Byggande av hus (SNI 41),91.4
+2020-12-01,B42000,Anläggningsarbeten (SNI 42),105.8
+2020-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.2
+2020-12-01,BBYG,Byggverksamhet (SNI 41-43),91.4
+2021-01-01,B41000,Byggande av hus (SNI 41),91.7
+2021-01-01,B42000,Anläggningsarbeten (SNI 42),101.5
+2021-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.9
+2021-01-01,BBYG,Byggverksamhet (SNI 41-43),89.6
+2021-02-01,B41000,Byggande av hus (SNI 41),94.7
+2021-02-01,B42000,Anläggningsarbeten (SNI 42),98.7
+2021-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.1
+2021-02-01,BBYG,Byggverksamhet (SNI 41-43),91.9
+2021-03-01,B41000,Byggande av hus (SNI 41),96.2
+2021-03-01,B42000,Anläggningsarbeten (SNI 42),98
+2021-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.9
+2021-03-01,BBYG,Byggverksamhet (SNI 41-43),93.4
+2021-04-01,B41000,Byggande av hus (SNI 41),99.4
+2021-04-01,B42000,Anläggningsarbeten (SNI 42),99.1
+2021-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.2
+2021-04-01,BBYG,Byggverksamhet (SNI 41-43),97.6
+2021-05-01,B41000,Byggande av hus (SNI 41),106.6
+2021-05-01,B42000,Anläggningsarbeten (SNI 42),101.9
+2021-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99.5
+2021-05-01,BBYG,Byggverksamhet (SNI 41-43),102.2
+2021-06-01,B41000,Byggande av hus (SNI 41),108.4
+2021-06-01,B42000,Anläggningsarbeten (SNI 42),102.4
+2021-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.6
+2021-06-01,BBYG,Byggverksamhet (SNI 41-43),105.1
+2021-07-01,B41000,Byggande av hus (SNI 41),106.2
+2021-07-01,B42000,Anläggningsarbeten (SNI 42),101.6
+2021-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),107.9
+2021-07-01,BBYG,Byggverksamhet (SNI 41-43),107.2
+2021-08-01,B41000,Byggande av hus (SNI 41),105.1
+2021-08-01,B42000,Anläggningsarbeten (SNI 42),105.4
+2021-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),106.5
+2021-08-01,BBYG,Byggverksamhet (SNI 41-43),106.6
+2021-09-01,B41000,Byggande av hus (SNI 41),109.5
+2021-09-01,B42000,Anläggningsarbeten (SNI 42),102.5
+2021-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),105.4
+2021-09-01,BBYG,Byggverksamhet (SNI 41-43),106.9
+2021-10-01,B41000,Byggande av hus (SNI 41),111.6
+2021-10-01,B42000,Anläggningsarbeten (SNI 42),100.6
+2021-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),109.6
+2021-10-01,BBYG,Byggverksamhet (SNI 41-43),109.7
+2021-11-01,B41000,Byggande av hus (SNI 41),108.7
+2021-11-01,B42000,Anläggningsarbeten (SNI 42),104.7
+2021-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.4
+2021-11-01,BBYG,Byggverksamhet (SNI 41-43),109.4
+2021-12-01,B41000,Byggande av hus (SNI 41),107.2
+2021-12-01,B42000,Anläggningsarbeten (SNI 42),98.8
+2021-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),107
+2021-12-01,BBYG,Byggverksamhet (SNI 41-43),107.1
+2022-01-01,B41000,Byggande av hus (SNI 41),110.9
+2022-01-01,B42000,Anläggningsarbeten (SNI 42),100.5
+2022-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),110.5
+2022-01-01,BBYG,Byggverksamhet (SNI 41-43),110.6
+2022-02-01,B41000,Byggande av hus (SNI 41),110.2
+2022-02-01,B42000,Anläggningsarbeten (SNI 42),105.4
+2022-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.3
+2022-02-01,BBYG,Byggverksamhet (SNI 41-43),108.2
+2022-03-01,B41000,Byggande av hus (SNI 41),109.7
+2022-03-01,B42000,Anläggningsarbeten (SNI 42),101.3
+2022-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),108.2
+2022-03-01,BBYG,Byggverksamhet (SNI 41-43),108.9
+2022-04-01,B41000,Byggande av hus (SNI 41),108.9
+2022-04-01,B42000,Anläggningsarbeten (SNI 42),94.5
+2022-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),105.2
+2022-04-01,BBYG,Byggverksamhet (SNI 41-43),105.4
+2022-05-01,B41000,Byggande av hus (SNI 41),104.1
+2022-05-01,B42000,Anläggningsarbeten (SNI 42),99.7
+2022-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),105.2
+2022-05-01,BBYG,Byggverksamhet (SNI 41-43),105.4
+2022-06-01,B41000,Byggande av hus (SNI 41),106.6
+2022-06-01,B42000,Anläggningsarbeten (SNI 42),97.6
+2022-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.6
+2022-06-01,BBYG,Byggverksamhet (SNI 41-43),103.1
+2022-07-01,B41000,Byggande av hus (SNI 41),106.3
+2022-07-01,B42000,Anläggningsarbeten (SNI 42),106.7
+2022-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.2
+2022-07-01,BBYG,Byggverksamhet (SNI 41-43),103.4
+2022-08-01,B41000,Byggande av hus (SNI 41),103.9
+2022-08-01,B42000,Anläggningsarbeten (SNI 42),107.5
+2022-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.6
+2022-08-01,BBYG,Byggverksamhet (SNI 41-43),102.9
+2022-09-01,B41000,Byggande av hus (SNI 41),104
+2022-09-01,B42000,Anläggningsarbeten (SNI 42),100.8
+2022-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.4
+2022-09-01,BBYG,Byggverksamhet (SNI 41-43),103.9
+2022-10-01,B41000,Byggande av hus (SNI 41),99.4
+2022-10-01,B42000,Anläggningsarbeten (SNI 42),108.1
+2022-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.5
+2022-10-01,BBYG,Byggverksamhet (SNI 41-43),101.5
+2022-11-01,B41000,Byggande av hus (SNI 41),100.9
+2022-11-01,B42000,Anläggningsarbeten (SNI 42),102.3
+2022-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99.4
+2022-11-01,BBYG,Byggverksamhet (SNI 41-43),100
+2022-12-01,B41000,Byggande av hus (SNI 41),98.4
+2022-12-01,B42000,Anläggningsarbeten (SNI 42),104.5
+2022-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.5
+2022-12-01,BBYG,Byggverksamhet (SNI 41-43),99.8
+2023-01-01,B41000,Byggande av hus (SNI 41),92.3
+2023-01-01,B42000,Anläggningsarbeten (SNI 42),105.7
+2023-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99
+2023-01-01,BBYG,Byggverksamhet (SNI 41-43),97.8
+2023-02-01,B41000,Byggande av hus (SNI 41),92.8
+2023-02-01,B42000,Anläggningsarbeten (SNI 42),101.4
+2023-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),96.1
+2023-02-01,BBYG,Byggverksamhet (SNI 41-43),94.6
+2023-03-01,B41000,Byggande av hus (SNI 41),92.4
+2023-03-01,B42000,Anläggningsarbeten (SNI 42),104.7
+2023-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94.9
+2023-03-01,BBYG,Byggverksamhet (SNI 41-43),94.7
+2023-04-01,B41000,Byggande av hus (SNI 41),93.1
+2023-04-01,B42000,Anläggningsarbeten (SNI 42),109.6
+2023-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91
+2023-04-01,BBYG,Byggverksamhet (SNI 41-43),92
+2023-05-01,B41000,Byggande av hus (SNI 41),95.4
+2023-05-01,B42000,Anläggningsarbeten (SNI 42),107.3
+2023-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94.2
+2023-05-01,BBYG,Byggverksamhet (SNI 41-43),96.2
+2023-06-01,B41000,Byggande av hus (SNI 41),91.5
+2023-06-01,B42000,Anläggningsarbeten (SNI 42),103.8
+2023-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.1
+2023-06-01,BBYG,Byggverksamhet (SNI 41-43),89.3
+2023-07-01,B41000,Byggande av hus (SNI 41),91
+2023-07-01,B42000,Anläggningsarbeten (SNI 42),97.4
+2023-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),83.3
+2023-07-01,BBYG,Byggverksamhet (SNI 41-43),86.2
+2023-08-01,B41000,Byggande av hus (SNI 41),93.5
+2023-08-01,B42000,Anläggningsarbeten (SNI 42),99.5
+2023-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),85.2
+2023-08-01,BBYG,Byggverksamhet (SNI 41-43),88.3
+2023-09-01,B41000,Byggande av hus (SNI 41),90.8
+2023-09-01,B42000,Anläggningsarbeten (SNI 42),105.2
+2023-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),85.6
+2023-09-01,BBYG,Byggverksamhet (SNI 41-43),88.6
+2023-10-01,B41000,Byggande av hus (SNI 41),91.1
+2023-10-01,B42000,Anläggningsarbeten (SNI 42),92.1
+2023-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),86.3
+2023-10-01,BBYG,Byggverksamhet (SNI 41-43),87.7
+2023-11-01,B41000,Byggande av hus (SNI 41),86.9
+2023-11-01,B42000,Anläggningsarbeten (SNI 42),100.3
+2023-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87
+2023-11-01,BBYG,Byggverksamhet (SNI 41-43),87.8
+2023-12-01,B41000,Byggande av hus (SNI 41),85
+2023-12-01,B42000,Anläggningsarbeten (SNI 42),97.6
+2023-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),92.1
+2023-12-01,BBYG,Byggverksamhet (SNI 41-43),89.5
+2024-01-01,B41000,Byggande av hus (SNI 41),88.3
+2024-01-01,B42000,Anläggningsarbeten (SNI 42),87.5
+2024-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.5
+2024-01-01,BBYG,Byggverksamhet (SNI 41-43),87.6
+2024-02-01,B41000,Byggande av hus (SNI 41),89.7
+2024-02-01,B42000,Anläggningsarbeten (SNI 42),109.5
+2024-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.1
+2024-02-01,BBYG,Byggverksamhet (SNI 41-43),89.6
+2024-03-01,B41000,Byggande av hus (SNI 41),88.7
+2024-03-01,B42000,Anläggningsarbeten (SNI 42),96.8
+2024-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),86.3
+2024-03-01,BBYG,Byggverksamhet (SNI 41-43),87.4
+2024-04-01,B41000,Byggande av hus (SNI 41),89.9
+2024-04-01,B42000,Anläggningsarbeten (SNI 42),108.1
+2024-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.7
+2024-04-01,BBYG,Byggverksamhet (SNI 41-43),90.9
+2024-05-01,B41000,Byggande av hus (SNI 41),88.8
+2024-05-01,B42000,Anläggningsarbeten (SNI 42),103.9
+2024-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),86.8
+2024-05-01,BBYG,Byggverksamhet (SNI 41-43),89.2
+2024-06-01,B41000,Byggande av hus (SNI 41),91
+2024-06-01,B42000,Anläggningsarbeten (SNI 42),108.5
+2024-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.2
+2024-06-01,BBYG,Byggverksamhet (SNI 41-43),91.4
+2024-07-01,B41000,Byggande av hus (SNI 41),90.7
+2024-07-01,B42000,Anläggningsarbeten (SNI 42),107.1
+2024-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.2
+2024-07-01,BBYG,Byggverksamhet (SNI 41-43),92.1
+2024-08-01,B41000,Byggande av hus (SNI 41),93
+2024-08-01,B42000,Anläggningsarbeten (SNI 42),113.9
+2024-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.3
+2024-08-01,BBYG,Byggverksamhet (SNI 41-43),91.7
+2024-09-01,B41000,Byggande av hus (SNI 41),90.5
+2024-09-01,B42000,Anläggningsarbeten (SNI 42),106.8
+2024-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),85.7
+2024-09-01,BBYG,Byggverksamhet (SNI 41-43),87.9
+2024-10-01,B41000,Byggande av hus (SNI 41),88
+2024-10-01,B42000,Anläggningsarbeten (SNI 42),103.8
+2024-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),88.6
+2024-10-01,BBYG,Byggverksamhet (SNI 41-43),88.8
+2024-11-01,B41000,Byggande av hus (SNI 41),94.2
+2024-11-01,B42000,Anläggningsarbeten (SNI 42),104.8
+2024-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),84.8
+2024-11-01,BBYG,Byggverksamhet (SNI 41-43),89.3
+2024-12-01,B41000,Byggande av hus (SNI 41),93.9
+2024-12-01,B42000,Anläggningsarbeten (SNI 42),106.5
+2024-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),82.6
+2024-12-01,BBYG,Byggverksamhet (SNI 41-43),86.5
+2025-01-01,B41000,Byggande av hus (SNI 41),95.6
+2025-01-01,B42000,Anläggningsarbeten (SNI 42),102.8
+2025-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),89.4
+2025-01-01,BBYG,Byggverksamhet (SNI 41-43),92.7
+2025-02-01,B41000,Byggande av hus (SNI 41),94.6
+2025-02-01,B42000,Anläggningsarbeten (SNI 42),101.4
+2025-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),86.6
+2025-02-01,BBYG,Byggverksamhet (SNI 41-43),89.4
+2025-03-01,B41000,Byggande av hus (SNI 41),97.1
+2025-03-01,B42000,Anläggningsarbeten (SNI 42),106.9
+2025-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),87.4
+2025-03-01,BBYG,Byggverksamhet (SNI 41-43),91.2
+2025-04-01,B41000,Byggande av hus (SNI 41),97
+2025-04-01,B42000,Anläggningsarbeten (SNI 42),99.4
+2025-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),93
+2025-04-01,BBYG,Byggverksamhet (SNI 41-43),94.2
+2025-05-01,B41000,Byggande av hus (SNI 41),97.6
+2025-05-01,B42000,Anläggningsarbeten (SNI 42),97.5
+2025-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.8
+2025-05-01,BBYG,Byggverksamhet (SNI 41-43),98.3
+2025-06-01,B41000,Byggande av hus (SNI 41),96.1
+2025-06-01,B42000,Anläggningsarbeten (SNI 42),99
+2025-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.4
+2025-06-01,BBYG,Byggverksamhet (SNI 41-43),95.6
+2025-07-01,B41000,Byggande av hus (SNI 41),97.6
+2025-07-01,B42000,Anläggningsarbeten (SNI 42),101.2
+2025-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),90.7
+2025-07-01,BBYG,Byggverksamhet (SNI 41-43),93.9
+2025-08-01,B41000,Byggande av hus (SNI 41),95.1
+2025-08-01,B42000,Anläggningsarbeten (SNI 42),99.6
+2025-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.3
+2025-08-01,BBYG,Byggverksamhet (SNI 41-43),96.6
+2025-09-01,B41000,Byggande av hus (SNI 41),95.1
+2025-09-01,B42000,Anläggningsarbeten (SNI 42),97.1
+2025-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94.6
+2025-09-01,BBYG,Byggverksamhet (SNI 41-43),94.7
+2025-10-01,B41000,Byggande av hus (SNI 41),98.1
+2025-10-01,B42000,Anläggningsarbeten (SNI 42),102.1
+2025-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),94.1
+2025-10-01,BBYG,Byggverksamhet (SNI 41-43),95.9
+2025-11-01,B41000,Byggande av hus (SNI 41),99.5
+2025-11-01,B42000,Anläggningsarbeten (SNI 42),96.5
+2025-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),101.9
+2025-11-01,BBYG,Byggverksamhet (SNI 41-43),100.9
+2025-12-01,B41000,Byggande av hus (SNI 41),97.8
+2025-12-01,B42000,Anläggningsarbeten (SNI 42),112
+2025-12-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.3
+2025-12-01,BBYG,Byggverksamhet (SNI 41-43),97.7
+2026-01-01,B41000,Byggande av hus (SNI 41),97
+2026-01-01,B42000,Anläggningsarbeten (SNI 42),105.7
+2026-01-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),91.5
+2026-01-01,BBYG,Byggverksamhet (SNI 41-43),94.8
+2026-02-01,B41000,Byggande av hus (SNI 41),95.6
+2026-02-01,B42000,Anläggningsarbeten (SNI 42),102.3
+2026-02-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),100.9
+2026-02-01,BBYG,Byggverksamhet (SNI 41-43),98.5
+2026-03-01,B41000,Byggande av hus (SNI 41),94.8
+2026-03-01,B42000,Anläggningsarbeten (SNI 42),99
+2026-03-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),105.4
+2026-03-01,BBYG,Byggverksamhet (SNI 41-43),101.1
+2026-04-01,B41000,Byggande av hus (SNI 41),93.8
+2026-04-01,B42000,Anläggningsarbeten (SNI 42),100.5
+2026-04-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),99.8
+2026-04-01,BBYG,Byggverksamhet (SNI 41-43),97.5
+2026-05-01,B41000,Byggande av hus (SNI 41),94.7
+2026-05-01,B42000,Anläggningsarbeten (SNI 42),101.7
+2026-05-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),96.3
+2026-05-01,BBYG,Byggverksamhet (SNI 41-43),96.7
+2026-06-01,B41000,Byggande av hus (SNI 41),93.1
+2026-06-01,B42000,Anläggningsarbeten (SNI 42),97.2
+2026-06-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),97.3
+2026-06-01,BBYG,Byggverksamhet (SNI 41-43),95
+2026-07-01,B41000,Byggande av hus (SNI 41),93.3
+2026-07-01,B42000,Anläggningsarbeten (SNI 42),100.4
+2026-07-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),98.4
+2026-07-01,BBYG,Byggverksamhet (SNI 41-43),97.2
+2026-08-01,B41000,Byggande av hus (SNI 41),94.1
+2026-08-01,B42000,Anläggningsarbeten (SNI 42),101.7
+2026-08-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),96.6
+2026-08-01,BBYG,Byggverksamhet (SNI 41-43),96.1
+2026-09-01,B41000,Byggande av hus (SNI 41),96.2
+2026-09-01,B42000,Anläggningsarbeten (SNI 42),109.1
+2026-09-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.1
+2026-09-01,BBYG,Byggverksamhet (SNI 41-43),101.1
+2026-10-01,B41000,Byggande av hus (SNI 41),93.6
+2026-10-01,B42000,Anläggningsarbeten (SNI 42),109
+2026-10-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),103.4
+2026-10-01,BBYG,Byggverksamhet (SNI 41-43),101.1
+2026-11-01,B41000,Byggande av hus (SNI 41),94.5
+2026-11-01,B42000,Anläggningsarbeten (SNI 42),112.8
+2026-11-01,B43000,Specialiserad bygg- och anläggningsverksamhet (SNI 43),102.7
+2026-11-01,BBYG,Byggverksamhet (SNI 41-43),101.3

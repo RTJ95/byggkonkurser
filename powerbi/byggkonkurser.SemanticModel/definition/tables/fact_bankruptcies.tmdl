@@ -1,0 +1,63 @@
+table fact_bankruptcies
+	lineageTag: fb36623a-beea-4c37-a2e1-bd8e0c791b4c
+
+	column month_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 48b0331e-f96e-459b-bdd5-75df9d73bbb1
+		summarizeBy: none
+		sourceColumn: month_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column region_code
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ff3e96c-2689-4f73-a094-8a3a7e086e94
+		summarizeBy: none
+		sourceColumn: region_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_form_code
+		dataType: string
+		lineageTag: d5e108e7-9d74-4f23-8097-b687b166ffeb
+		summarizeBy: none
+		sourceColumn: legal_form_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_class_code
+		dataType: string
+		lineageTag: b26a693f-29b7-4aca-ad1b-7f134ff710ed
+		summarizeBy: none
+		sourceColumn: size_class_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column bankruptcies
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f8660dd-5268-496d-b991-762c5fe67d2f
+		summarizeBy: sum
+		sourceColumn: bankruptcies
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_bankruptcies = m
+		mode: import
+		source =
+				let
+				    Källa = Excel.Workbook(File.Contents("C:\Users\Robin\Desktop\byggkonkurser\powerbi\byggkonkurser_powerbi.xlsx"), null, true),
+				    fact_bankruptcies_Sheet = Källa{[Item="fact_bankruptcies",Kind="Sheet"]}[Data],
+				    #"Upphöjda rubriker" = Table.PromoteHeaders(fact_bankruptcies_Sheet, [PromoteAllScalars=true]),
+				    #"Ändrad typ" = Table.TransformColumnTypes(#"Upphöjda rubriker",{{"month_date", type date}, {"region_code", Int64.Type}, {"legal_form_code", type text}, {"size_class_code", type text}, {"bankruptcies", Int64.Type}})
+				in
+				    #"Ändrad typ"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigering
+

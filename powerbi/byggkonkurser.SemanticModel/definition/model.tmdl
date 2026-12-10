@@ -1,0 +1,30 @@
+model Model
+	culture: sv-SE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: sv-SE
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["analysis_counties","analysis_lead_lag","dim_date","dim_house_type","dim_legal_form","dim_region","fact_bankruptcies","fact_construction_monthly","fact_construction_quarterly","fact_housing_starts","dim_size_class","_Mått"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table analysis_counties
+ref table analysis_lead_lag
+ref table dim_date
+ref table dim_house_type
+ref table dim_legal_form
+ref table dim_region
+ref table fact_bankruptcies
+ref table fact_construction_monthly
+ref table fact_construction_quarterly
+ref table fact_housing_starts
+ref table dim_size_class
+ref table _Mått
+
+ref cultureInfo sv-SE
+
