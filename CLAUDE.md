@@ -1,6 +1,6 @@
 # Byggkonkurser – instruktioner för Claude Code
 
-BI-portföljprojekt av Robin Johansson: konkurser i svenska byggbranschen (SNI 41–43) 2009–idag och hur de hänger ihop med styrränta, byggkostnader, bostadsbyggande och Konjunkturinstitutets barometer.
+BI-portföljprojekt: konkurser i svenska byggbranschen (SNI 41–43) 2009–idag och hur de hänger ihop med styrränta, byggkostnader, bostadsbyggande och Konjunkturinstitutets barometer.
 
 ## Struktur
 - `src/fetch_data.py` – hämtar 7 dataset från Tillväxtanalys, SCB (PxWebApi v2), Riksbanken och Konjunkturinstitutet → `data/raw/*.csv`
@@ -45,4 +45,3 @@ Mörkblå `#14213D` (rubrikrad) · orange `#F26B1D` (det viktigaste) · blå `#3
 ## Arbetssätt
 - Börja med en plan och fråga innan stora ändringar i datamodellen.
 - Kontrollera siffror mot källan: med data t.o.m. okt 2026 ska *Byggkonkurser 12 mån* = 1 902 och *Förändring 12 mån %* = −4,6 %.
-- Robin lär sig – förklara kort *varför*, inte bara *vad*.
